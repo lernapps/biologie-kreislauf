@@ -1,7 +1,7 @@
 ---
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
-archetype: null
+archetype: explainer
 phase: explore
 prePushFailures: 0
 failedChecks: {}
@@ -20,15 +20,42 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende der Klassen 5-6 verfolgen mit zwei Figuren (Sauerstoff-Teilchen und Nährstoff-Teilchen aus #410) den Weg von der Atemluft durch Lunge, Blut und Herz bis zur Muskelzelle. Sie deuten Puls- und Atemwerte und erklären, warum Rauchen schadet und warum der Körper bei Anstrengung schneller atmet.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer`: Seiten erklären mit Bildern und Modellen, dazwischen Übungen; `quiz` hat keine Erklärung, `interactive` ist für ein eigenes Spielmodell. Interaktives (Lungenmodell, Herz als Pumpe, Reise der Teilchen, Pulsdiagramm) sind Vue-Komponenten im Explainer. (Vorgabe des Issues #411.)
+- Strang `biologie/mensch`, nur Welle 1 (5-6), Branch `work`, nie Push auf `main`. Nur Deutsch, keine Sprachausgabe.
+- Zwei Kapitel, sechs Seiten, eine je Baustein, nach Schritt der Karte: Kapitel 1 `atmung-und-gasaustausch` (1), `rauchen` (2), `oberflaechenvergroesserung` (3); Kapitel 2 `blut` (3), `herz-und-blutkreislauf` (4), `koerperliche-belastung` (5). Von außen gebraucht: `verdauungsorgane` (#410) und `zellatmung` (#405): je eine Sammel-Wiederholung (`recap`) am Kapitelanfang.
+- Körperumriss aus #410 (Komponente und Zeichnung kopiert, Herkunft im Dateikopf) mit den Ebenen `atmung` und `kreislauf`; Farben und Muster eigen, ids gehen an den Orchestrator.
+- Figuren: Klasse 6b (Jona, Selin, Mia, Frau Berg) und das Nährstoff-Teilchen aus #410; neu das Sauerstoff-Teilchen. Der Sporttag geht weiter.
+- Vorhandenes vor Neuem (Nachtrag 3): Lunge, Alveolen, Herz, Blutbestandteile, Doppelkreislauf, Darmzotte, Venenklappe aus freien Zeichnungen (`.vibe/research/bilderliste.md`), Beschriftung über `labelled-figure`. Fable zeichnet nur: Gasaustausch in der Alveole, Lungenmodell Ein-/Ausatmen, Handtuch/Papier-Vergleich, klar rot/blauer Doppelkreislauf, Pulstasten (kein Foto), Sauerstoff-Teilchen, sachliches Raucherlunge-Schema. Grund: keine brauchbare freie Vorlage (englisch, zu dicht, Ekelbild, Baby statt Kind). Geprüfte Vorlagen: siehe Bilderliste.
+- 3D aus BodyParts3D (Nachtrag 6): Herz und Lunge mit Bronchien, vereinfacht. Lizenz laut Archivseite CC BY 4.0 (nicht CC BY-SA 2.1 JP): beim Bau neu prüfen und so nachweisen.
+- Versuch Puls messen: Anleitung mit Sicherheitshinweis; die Übung nutzt erfundene Werte.
+- (guess) Zahlen gerundet: Ruhepuls „etwa 70 bis 100 pro Minute“ (Klexikon 100-150 zu hoch), Lungenbläschen „etwa 300 Millionen“, Fläche „rund 100 m²“ (Quellen 70-140 m²).
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+**Strang** `biologie/mensch`, Stufe 5-6. Kompetenzen (ids, Sätze der Karte, nicht umformuliert):
+1. Kapitel Atmen und Gasaustausch: `atmung-und-gasaustausch` (Schritt 1), `rauchen` (2), `oberflaechenvergroesserung` (3, braucht `verdauungsorgane`).
+2. Kapitel Blut, Herz und Kreislauf: `blut` (3), `herz-und-blutkreislauf` (4), `koerperliche-belastung` (5, braucht `zellatmung`).
+Recap: Kapitel 1 `verdauungsorgane` (Darmzotte); Kapitel 2 `verdauungsorgane`, `zellatmung` (nur: Muskelzelle holt mit Sauerstoff Energie aus Nährstoffen).
+
+**Wie Lernende dorthin kommen / Fehlvorstellung (Rückmeldung fängt sie):**
+- atmung-und-gasaustausch: Lungenmodell bedienen, Weg der Luft am Bild; „Wir atmen nur Sauerstoff ein und nur CO2 aus“ (Ausatemluft hat noch etwa 17 % Sauerstoff), „Lunge bläht sich selbst auf“ (Zwerchfell und Rippen), „Sauerstoff geht direkt in die Muskeln“.
+- rauchen: Modell mit Flimmerhärchen und Teer, Fall; „Rauchen schadet nur der Lunge“ (auch Kreislauf), „Filter machen es harmlos“; Hilfsangebote sachlich, Sucht nur Verweis auf #412.
+- oberflaechenvergroesserung: Papier zerknüllen, Handtuch, Zahlenvergleich; „große Fläche heißt großes Organ“; „mehr Fläche = mehr Austausch“ ohne Grund.
+- blut: Bestandteile und Aufgaben; „Blut in Venen ist blau“, „rote Blutzellen sind Kugeln mit Kern“, „Blut verbraucht sich“.
+- herz-und-blutkreislauf: Reise der Teilchen, Herz als zwei Pumpen; „Arterie = sauerstoffreich“ (Lungenarterie), „Herz sitzt links“, „Blut fließt nur einmal herum / verschwindet im Gewebe“.
+- koerperliche-belastung: Puls messen (Anleitung), Diagramm mit erfundenen Werten deuten; „Herz schlägt schneller, weil es müde ist/weil man Angst hat“; „mehr Atmen heißt mehr Luft im Blut ohne Bedarf“; Verbindung zur Zelle (Bedarf an Sauerstoff und Nährstoffen).
+
+**Wie Lernende üben (Muster Biologie):** `labelled-figure` + `matching`, `ordering` („ordering+“ vermerkt), `single-choice`/`multiple-choice` mit Fällen, `true-false` mit Grund, `number` und `generated` (Atemzüge pro Minute, Puls aus 15 s, Fläche), Komponenten (Lungenmodell, Herz-Pumpe, Reise, Pulsdiagramm).
+
+**Umfang:** Drin: Atemweg, Lungenbläschen, Gasaustausch, Oberflächenvergrößerung, Rauchen als Schaden an Lunge und Kreislauf, Blutbestandteile, Herz, Gefäße, doppelter Kreislauf, Puls und Atmung bei Belastung. Draußen: Verdauung (#410), Zellatmung als Vorgang (#405, nur „wofür die Muskelzelle Sauerstoff braucht“), Sucht im Gehirn (#412), Abwehr im Blut (#414; weiße Blutkörperchen nur benannt), Krankheiten. Einheiten mit Leerzeichen, Dezimalkomma. Nur Deutsch.
+
+**Quellen (geöffnet; Einzelheiten, Widersprüche und Ungeprüftes in `.vibe/research/fakten.md`):** Klexikon (Lunge, Atmung, Blut, Herz, Blutkreislauf, Puls), DKFZ, rauchfrei-info.de (BIÖG), Lungeninformationsdienst, lernhelfer, Elsevier, ADAC/dm (Ruhepuls), Wikipedia nur Zahlen. Bilder: `.vibe/research/bilderliste.md`.
+
+**Ungeprüft:** Länderlehrpläne, Herzwanddicke in mm, Pulswelle und Kapillarwand als Beleg, Erholungszeit des Pulses bei Kindern, Sicherheit Kalkwasser (nicht in der App; Spiegelversuch statt dessen), Fehlvorstellungen nur aus Klasse-8-Studie und Lehrererfahrung; Commons-Lizenzen großteils nur über Klexikon-Spiegel gelesen (je Datei vor dem Einbau auf Commons prüfen); Smithsonian 3D 403.
 
 ## Explore
 
@@ -51,13 +78,15 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 - [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
 - [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-<!-- archetype: explore -->
+- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+      archetype" under the topic "Look and feel" of "Answers".
 - [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
 - [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-<!-- archetype: explore-structure -->
+- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+      skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
 - [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
 - [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
@@ -91,10 +120,11 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-<archetype>-design` says, and write the result under
+- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
 - [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-<!-- archetype: plan -->
+- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+      opening task, the change of activity, the reward, the story.
 - [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
@@ -109,7 +139,9 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- archetype: content-method -->
+<!-- An explainer: per figure, model and component its learning action in two to four sentences
+(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
+page, which a link. -->
 
 ## Code
 
@@ -121,11 +153,14 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 ### Tasks
 
 - [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
-      `npx --no -- lernapps create --archetype <archetype>`.
+      `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-<!-- archetype: code-start -->
+- [ ] Load skill `lernapps-explainer`.
+- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+      skill `lernapps-explainer` names for this app's content.
+- [ ] Decide whether the app needs `scope`, as "`scope`" in
+      `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 <!-- tasks: pattern: the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
@@ -149,7 +184,8 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Tasks
 
-<!-- archetype: commit-start -->
+- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+      decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask

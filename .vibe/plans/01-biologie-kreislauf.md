@@ -75,21 +75,21 @@ Recap: Kapitel 1 `verdauungsorgane` (Darmzotte); Kapitel 2 `verdauungsorgane`, `
       assignment. A subject without a map: skip this task and say so.
 - [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -99,17 +99,16 @@ Recap: Kapitel 1 `verdauungsorgane` (Darmzotte); Kapitel 2 `verdauungsorgane`, `
 
 <!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: Ich verstehe, wie Luft in die Lunge und Sauerstoff ins Blut kommt, wie das Blut mit dem Herzen Sauerstoff und Nährstoffe zu jeder Zelle bringt, warum Rauchen schadet und wie der Körper auf Anstrengung reagiert. (Issue #411, Leitidee.)
+- Learners: Biologie, Klasse 5-6 (Welle 1), 10 bis 12 Jahre. Vorwissen: Verdauung und Körperumriss aus #410, Zellatmung nur als Verweis.
+- Model and focus: Muster sind biologie-koerper, -pflanzen, -zelle, -sexualitaet. Wichtig: Struktur und Funktion, Hinsehen, Funktionsmodelle, anspruchsvolle Übungen. (Orchestrator-Auftrag.)
+- Hurdles: Fehlvorstellungen siehe Notes. Versuch: Puls und Atemfrequenz messen, Lungenmodell aus Flasche und Ballons.
+- Content: Texte und Übungen schreibt die Session aus geöffneten Quellen; Zeichnungen und 3D bearbeitet ein Fable-Agent.
+- Amount: 2 Kapitel, 6 Bausteine, 6 Seiten (Welle 1). Spätere Stufen kommen als Inkrement.
+- Languages: nur Deutsch.
+- Look and feel: fixed by the archetype.
+- Terms: KMK/Lernlandkarte; Vermutung, Variable, Kontrolle, Ergebnis; Atemfrequenz, Puls, Lungenbläschen, Gasaustausch, Arterie, Vene, Kapillare.
+- Finding the app: offen; der Katalogeintrag kommt vom Orchestrator.
 
 ## Plan
 

@@ -1,0 +1,182 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gasaustausch in den Lungenbläschen
+description: "Erklären, wie in den Lungenbläschen Sauerstoff ins Blut und Kohlenstoffdioxid in die Luft kommt."
+competencies: [atmung-und-gasaustausch]
+scope: |
+  Die etwa 300 Millionen Lungenbläschen bieten viel Fläche für den Gasaustausch. Ihre Wand ist hauchdünn, und ein Netz feiner Blutgefäße, die Kapillaren, umgibt sie. Sauerstoff geht aus der Luft ins Blut, Kohlenstoffdioxid aus dem Blut in die Luft. Teilchen verteilen sich von selbst und gehen im Mittel dorthin, wo weniger von ihnen sind. Einatemluft hat etwa 21 % Sauerstoff und etwa 0,04 % Kohlenstoffdioxid, Ausatemluft etwa 17 % Sauerstoff und etwa 4 % Kohlenstoffdioxid.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Das Sauerstoff-Teilchen ist mit Mias Atemluft in ein Lungenbläschen gekommen. Wie kommt es von der Luft ins Blut?
+          Nach dieser Seite kannst du erklären, wie in den Lungenbläschen Sauerstoff ins Blut und Kohlenstoffdioxid in die
+          Luft kommt. Dafür brauchst du den Weg der Luft von der letzten Seite.
+  - type: section
+    id: erklaerung
+    title: Was in den Lungenbläschen geschieht
+    blocks:
+      - type: text
+        text: |
+          Die Lungenbläschen sind winzige Blasen, jede etwa 0,2 mm groß. Es gibt etwa 300 Millionen. So viele kleine Blasen
+          haben zusammen viel Wand auf wenig Raum, und nur durch die Wand kann Sauerstoff ins Blut gehen. Die Wand ist
+          hauchdünn, nur etwa ein Tausendstel Millimeter. Um jedes Bläschen liegt ein Netz aus feinsten Blutgefäßen, den
+          **Kapillaren**. Auch ihre Wand ist hauchdünn. Das Netz bringt viel Blut dicht an die Luft.
+      - type: labelled-figure
+        image: images/alveole-gasaustausch.svg
+        alt: "Ein Lungenbläschen mit einem Netz feiner Blutgefäße. 1 Lungenbläschen, die große helle Blase. 2 Kapillare, das helle rote Gefäß rechts, durch das das Blut die Lunge verlässt. 3 Sauerstoff-Teilchen, die blauen Kreise, die aus der Blase in das Gefäß wandern. 4 Kohlenstoffdioxid-Teilchen, die grauen Rauten, die aus dem Gefäß in die Blase wandern. Oben rechts zeigt eine Lupe die Wand von Nahem."
+        caption: "Gasaustausch im Lungenbläschen. Das dunkle Gefäß links bringt Blut aus dem Körper, es hat wenig Sauerstoff. Das hellrote Gefäß rechts bringt das Blut zurück, es hat viel Sauerstoff. Die Lupe zeigt die Wand von Nahem. Folge den Pfeilen."
+        legend: true
+        labels:
+          - { marker: "1", x: 51.3, y: 40.5, text: Lungenbläschen }
+          - { marker: "2", x: 79.7, y: 72.1, text: Kapillare }
+          - { marker: "3", x: 52.2, y: 57, text: Sauerstoff-Teilchen }
+          - { marker: "4", x: 33.4, y: 56.5, text: Kohlenstoffdioxid-Teilchen }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Zwischen Luft und Blut liegen nur zwei hauchdünne Wände, darum ist der Weg für die kleinen Teilchen kurz. In der
+          Luft des Bläschens gibt es viel Sauerstoff, im ankommenden Blut wenig. Teilchen verteilen sich von selbst, so wie
+          sich ein Duft im Zimmer ausbreitet: Im Mittel gehen sie dorthin, wo weniger von ihnen sind. Die Sauerstoff-Teilchen
+          gehen also ins Blut. Mit dem Kohlenstoffdioxid ist es umgekehrt: Es geht aus dem Blut in die Luft des Bläschens
+          und wird ausgeatmet. Der Vergleich mit dem Duft passt nur zum Teil: Teilchen haben kein Ziel, sie stoßen nur
+          herum. Diesen **Gasaustausch** siehst du auch an den Zahlen der Luft.
+      - type: note
+        title: Was in der Luft steckt, etwa in Prozent
+        blocks:
+          - type: text
+            text: |
+              - **Einatemluft:** etwa 21 % Sauerstoff und etwa 0,04 % Kohlenstoffdioxid
+              - **Ausatemluft:** etwa 17 % Sauerstoff und etwa 4 % Kohlenstoffdioxid
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Du atmest nicht nur Sauerstoff ein und nur Kohlenstoffdioxid aus. Luft ist ein Gemisch aus mehreren Gasen.
+              Beim Atmen ändern sich nur die Anteile.
+      - type: definition
+        term: Kapillare
+        explanation: Eine Kapillare ist ein sehr feines Blutgefäß mit hauchdünner Wand. Durch sie wird Sauerstoff aufgenommen oder abgegeben.
+      - type: definition
+        term: Gasaustausch
+        explanation: Beim Gasaustausch geht Sauerstoff aus der Luft ins Blut und Kohlenstoffdioxid aus dem Blut in die Luft.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: wege-zuordnen
+        text: Ordne zu, was im Lungenbläschen geschieht.
+        pairs:
+          - left: Sauerstoff-Teilchen (blauer Kreis)
+            right: geht aus der Luft ins Blut
+          - left: Kohlenstoffdioxid-Teilchen (graue Raute)
+            right: geht aus dem Blut in die Luft
+          - left: Blut, das ins Bläschen-Netz kommt
+            right: hat wenig Sauerstoff
+          - left: Blut, das die Lunge verlässt
+            right: hat viel Sauerstoff
+        explanation: Zwei Gase tauschen die Seiten. Das Blut nimmt Sauerstoff auf und gibt Kohlenstoffdioxid ab.
+      - type: number
+        id: aufgenommen
+        text: "Von 100 Teilen Luft sind beim Einatmen 21 Teile Sauerstoff, beim Ausatmen 17 Teile. Wie viele Teile Sauerstoff hat der Körper aus 100 Teilen Luft aufgenommen?"
+        answer: 4
+        tolerance: 0
+        unit: Teile
+        mistakes:
+          - answer: 17
+            message: 17 Teile sind der Sauerstoff, der in der Ausatemluft bleibt. Gefragt ist, wie viel der Körper aufgenommen hat, also der Unterschied.
+          - answer: 38
+            message: Du hast die beiden Werte addiert. Aufgenommen ist, was beim Ausatmen fehlt, also der Unterschied.
+          - answer: 21
+            message: 21 Teile sind der Sauerstoff in der Einatemluft. Davon kommt ein Teil wieder heraus.
+        explanation: 21 Teile minus 17 Teile sind 4 Teile. Das hat der Körper aus 100 Teilen Luft aufgenommen.
+      - type: single-choice
+        id: tuete-deuten
+        text: "Ein Kind atmet in einem Versuch einige Minuten lang nur die Luft aus einer geschlossenen Tüte ein und aus. Messwerte der Luft in der Tüte: am Anfang 21 % Sauerstoff und 0,04 % Kohlenstoffdioxid, nach drei Minuten 14 % Sauerstoff und 6 % Kohlenstoffdioxid. Was sagen die Zahlen?"
+        options:
+          - text: Die Tüte stellt aus der Atemluft Kohlenstoffdioxid her und verbraucht dabei Sauerstoff.
+            correct: false
+            info: Eine Tüte tut nichts mit Gasen. Die Änderung kommt vom Kind, das atmet.
+          - text: "Die Lunge tauscht Gase aus: Der Körper nimmt das eine auf und gibt das andere ab."
+            correct: true
+            info: Das ist der Gasaustausch. Die Tüte verliert Sauerstoff und gewinnt Kohlenstoffdioxid, weil die Lunge beides tauscht.
+          - text: Der Körper verbraucht Sauerstoff, aber Kohlenstoffdioxid bleibt in der Lunge liegen.
+            correct: false
+            info: Das Kohlenstoffdioxid geht aus dem Blut in die Luft und wird ausgeatmet. Darum steigt sein Anteil in der Tüte.
+          - text: Die Zahlen sind Messfehler, denn die Luft in der Tüte bleibt die ganze Zeit gleich.
+            correct: false
+            info: Die Zahlen unterscheiden sich stark. Sie zeigen, dass sich die Luft in der Tüte verändert hat.
+        explanation: Das Kind nimmt Sauerstoff auf und gibt Kohlenstoffdioxid ab. Darum sinkt der Sauerstoffanteil in der Tüte und der Anteil an Kohlenstoffdioxid steigt.
+      - type: single-choice
+        id: richtung-warum
+        text: "Warum wandern Sauerstoff-Teilchen aus dem Lungenbläschen ins Blut und nicht aus dem Blut ins Bläschen?"
+        options:
+          - text: Die Teilchen werden von den Kapillaren angesaugt wie von einem Staubsauger.
+            correct: false
+            info: Die Kapillaren saugen nichts an. Die Teilchen verteilen sich von selbst, weil sie herumstoßen.
+          - text: Das Lungenbläschen drückt die Teilchen durch seine Wand ins Blut.
+            correct: false
+            info: Die Wand drückt nichts. Sie ist nur so dünn, dass die Teilchen hindurchkommen.
+          - text: Im ankommenden Blut gibt es weniger von ihnen als in der Luft.
+            correct: true
+            info: Teilchen gehen im Mittel dorthin, wo weniger von ihnen sind. Das Blut kommt aus dem Körper und hat wenig Sauerstoff.
+          - text: Sie wollen zum Herzen, und das Blut zeigt ihnen den Weg.
+            correct: false
+            info: Teilchen haben kein Ziel. Sie bewegen sich zufällig und verteilen sich dabei.
+        explanation: Sauerstoff geht dorthin, wo weniger davon ist. Das ist im ankommenden Blut der Fall, weil der Körper den Sauerstoff verbraucht hat.
+      - type: single-choice
+        id: bild-deuten
+        text: "Im Bild zeigen in der Lupe die Pfeile an den blauen Kreisen von der Luft zum Blut und die Pfeile an den grauen Rauten vom Blut zur Luft. Was bedeutet das?"
+        material:
+          - type: figure
+            image: images/alveole-gasaustausch.svg
+            alt: "Ein Lungenbläschen mit einem Netz feiner Blutgefäße. Blaue Kreise wandern aus der Blase ins Blut, graue Rauten aus dem Blut in die Blase. Oben rechts zeigt eine Lupe die Wand von Nahem."
+            caption: Ein Lungenbläschen mit Blutgefäßen und einer Lupe auf die Wand.
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        options:
+          - text: Sauerstoff wandert hin und her, bis am Ende alles im Blut gelandet ist.
+            correct: false
+            info: Die Kreise zeigen nur den Weg ins Blut. Die Rauten sind ein anderes Gas.
+          - text: Das Blut fließt in beide Richtungen zugleich durch das Lungenbläschen.
+            correct: false
+            info: Die Pfeile zeigen Teilchen, nicht den Blutstrom. Das Blut strömt in einer Richtung durch die Kapillare.
+          - text: Die Luft selbst strömt durch die Wand ins Blut und wieder zurück.
+            correct: false
+            info: Es gehen nur einzelne Teilchen durch die Wand, nicht die Luft als Ganzes.
+          - text: Zwei Teilchenarten gehen in entgegengesetzte Richtungen durch die Wand.
+            correct: true
+            info: Die blauen Kreise sind Sauerstoff und gehen ins Blut, die grauen Rauten sind Kohlenstoffdioxid und gehen in die Luft.
+        explanation: Zwei Gase tauschen die Seiten. Das nennt man Gasaustausch.
+      - type: single-choice
+        id: fluessigkeit
+        text: "Bei einer Lungenentzündung füllen sich einige Lungenbläschen mit Flüssigkeit. Warum bekommt ein Mensch dann zu wenig Sauerstoff ins Blut, obwohl er schnell atmet?"
+        options:
+          - text: Die Luftröhre wird durch die Flüssigkeit verengt, und es kommt keine Luft mehr in die Lunge.
+            correct: false
+            info: Die Luftröhre liegt weit vor den Bläschen. Die Luft kommt weiter bis in die Lunge, nur nicht in die gefüllten Bläschen.
+          - text: Die Luft erreicht die Wand der gefüllten Bläschen nicht, darum geht dort nichts ins Blut.
+            correct: true
+            info: Der Gasaustausch geht nur durch die Wand. Ist das Bläschen voll Flüssigkeit, kommt keine frische Luft an diese Wand.
+          - text: Das Zwerchfell kann sich nicht mehr bewegen, darum strömt keine Luft ein.
+            correct: false
+            info: Das Zwerchfell arbeitet weiter. Das Problem liegt weiter hinten, in den Bläschen selbst.
+          - text: Schnelleres Atmen bringt zwar mehr Luft, aber die Kapillaren nehmen den Sauerstoff nicht mehr auf.
+            correct: false
+            info: Die Kapillaren sind in Ordnung. Sie bekommen nur in den gefüllten Bläschen keinen Sauerstoff, weil er dort nicht ankommt.
+        explanation: Sauerstoff geht nur dort ins Blut, wo frische Luft an die dünne Wand der Bläschen kommt. Schneller atmen hilft in gefüllten Bläschen nicht.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Das Sauerstoff-Teilchen ist im Blut angekommen. Mia atmet wieder ruhig. Im Rauch einer Zigarette stecken aber
+          Stoffe, die diesen Weg stören. Das ist das Thema der nächsten Seite.

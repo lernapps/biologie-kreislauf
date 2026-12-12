@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "strand": "biologie/mensch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "atmen/start/",
+      "title": "Das brauchst du hier",
+      "recap": "biologie/verdauungsorgane"
+    },
+    {
+      "path": "atmen/atmung-und-gasaustausch/",
+      "title": "Der Weg der Luft",
+      "competencies": [
+        "atmung-und-gasaustausch"
+      ]
+    },
+    {
+      "path": "atmen/gasaustausch/",
+      "title": "Gasaustausch in den Lungenbläschen",
+      "competencies": [
+        "atmung-und-gasaustausch"
+      ]
+    },
+    {
+      "path": "atmen/rauchen/",
+      "title": "Was Rauch in Lunge und Kreislauf anrichtet",
+      "competencies": [
+        "rauchen"
+      ]
+    },
+    {
+      "path": "atmen/oberflaechenvergroesserung/",
+      "title": "Viel Fläche auf wenig Raum",
+      "competencies": [
+        "oberflaechenvergroesserung"
+      ]
+    },
+    {
+      "path": "blut-und-kreislauf/start/",
+      "title": "Das brauchst du hier",
+      "recap": "biologie/zellatmung"
+    },
+    {
+      "path": "blut-und-kreislauf/blut/",
+      "title": "Was im Blut steckt und was es transportiert",
+      "competencies": [
+        "blut"
+      ]
+    },
+    {
+      "path": "blut-und-kreislauf/herz-und-blutkreislauf/",
+      "title": "Das Herz als Pumpe",
+      "competencies": [
+        "herz-und-blutkreislauf"
+      ]
+    },
+    {
+      "path": "blut-und-kreislauf/kreislauf/",
+      "title": "Gefäße und der doppelte Kreislauf",
+      "competencies": [
+        "herz-und-blutkreislauf"
+      ]
+    },
+    {
+      "path": "blut-und-kreislauf/koerperliche-belastung/",
+      "title": "Puls und Atmung bei Anstrengung",
+      "competencies": [
+        "koerperliche-belastung"
+      ]
+    }
+  ]
+}

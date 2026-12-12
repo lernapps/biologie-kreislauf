@@ -102,7 +102,7 @@ blocks:
         explanation: Die Muskeln brauchen beim Laufen mehr Sauerstoff. Darum wird mehr aus der Luft ins Blut aufgenommen und die Ausatemluft hat weniger davon.
       - type: single-choice
         id: tuete-deuten
-        text: "In einem Labor-Versuch mit Aufsicht atmet ein Mensch mehrere Minuten lang die Luft aus einem geschlossenen Beutel ein und aus. Gemessen wird die Luft im Beutel: am Anfang 21 % Sauerstoff und 0,04 % Kohlenstoffdioxid, nach drei Minuten 14 % und 6 %. Mach diesen Versuch nie selbst, er ist gefährlich. Was sagen die Zahlen?"
+        text: "In einem Labor-Versuch mit Aufsicht (die Werte hier sind erfunden) atmet ein Mensch mehrere Minuten lang die Luft aus einem geschlossenen Beutel ein und aus. Gemessen wird die Luft im Beutel: am Anfang 21 % Sauerstoff und 0,04 % Kohlenstoffdioxid, nach drei Minuten 14 % und 6 %. Mach diesen Versuch nie selbst, er ist gefährlich. Was sagen die Zahlen?"
         options:
           - text: Der Beutel stellt aus der Atemluft Kohlenstoffdioxid her und verbraucht dabei Sauerstoff.
             correct: false
@@ -119,21 +119,21 @@ blocks:
         explanation: Der Mensch nimmt Sauerstoff auf und gibt Kohlenstoffdioxid ab. Darum sinkt der Sauerstoffanteil im Beutel und der Anteil an Kohlenstoffdioxid steigt.
       - type: single-choice
         id: richtung-warum
-        text: "Das Blut bringt Sauerstoff zu einer Muskelzelle, und der Sauerstoff geht aus dem Blut in die Zelle. Warum in diese Richtung und nicht zurück?"
+        text: "Warum geht Kohlenstoffdioxid im Lungenbläschen aus dem Blut in die Luft und nicht umgekehrt?"
         options:
-          - text: Die Muskelzelle saugt den Sauerstoff an wie ein Staubsauger.
+          - text: Die Luft im Bläschen saugt es an wie ein kleiner Staubsauger.
             correct: false
-            info: Die Zelle saugt nichts an. Die Teilchen verteilen sich von selbst, weil sie herumstoßen.
-          - text: Das Blut drückt den Sauerstoff mit Kraft durch die Wand in die Zelle.
+            info: Die Luft saugt nichts an. Die Teilchen verteilen sich von selbst, weil sie herumstoßen.
+          - text: Die Wand des Bläschens drückt es kräftig nach außen hinaus.
             correct: false
-            info: Das Blut drückt nichts durch die Wand. Die Wand ist nur so dünn, dass die Teilchen hindurchkommen.
-          - text: Der Sauerstoff will zur Zelle, weil er dort gebraucht wird.
+            info: Die Wand drückt nichts. Sie ist nur so dünn, dass die Teilchen hindurchkommen.
+          - text: Es will ausgeatmet werden, weil es dem Körper sonst schadet.
             correct: false
-            info: Teilchen haben kein Ziel. Sie bewegen sich zufällig und verteilen sich dabei.
-          - text: Er wird dort laufend verbraucht, darum ist weniger da als im Blut.
+            info: Teilchen haben kein Ziel und keinen Willen. Sie verteilen sich dorthin, wo weniger von ihnen sind.
+          - text: Im ankommenden Blut ist mehr davon als in der Luft dort.
             correct: true
-            info: Teilchen gehen im Mittel dorthin, wo weniger von ihnen sind. Die Zelle verbraucht Sauerstoff, darum ist dort weniger.
-        explanation: Sauerstoff geht dorthin, wo weniger davon ist. In der Zelle ist es wenig, weil sie ihn verbraucht.
+            info: Teilchen gehen im Mittel dorthin, wo weniger von ihnen sind. Im ankommenden Blut ist viel Kohlenstoffdioxid, in der Luft des Bläschens wenig.
+        explanation: Kohlenstoffdioxid geht dorthin, wo weniger davon ist. Im ankommenden Blut ist viel, in der Luft des Bläschens wenig.
       - type: single-choice
         id: bild-deuten
         text: "Eine Mitschülerin zeichnet das Lungenbläschen und lässt beide Gase in dieselbe Richtung wandern, von der Luft zum Blut. Was ist daran falsch?"

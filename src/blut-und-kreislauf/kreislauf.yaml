@@ -122,7 +122,7 @@ blocks:
         explanation: Arterien führen vom Herzen weg, Venen zum Herzen hin. Das sagt nichts über den Sauerstoff.
       - type: single-choice
         id: venenklappen
-        text: "Wenn du lange stehst, sammelt sich das Blut in den Beinen nicht einfach unten. Was sorgt dafür, dass es in den Beinvenen nach oben zum Herzen fließt?"
+        text: "Du gehst eine Weile spazieren. Was sorgt dafür, dass das Blut in den Beinvenen nach oben zum Herzen fließt und nicht nach unten zurücksackt?"
         options:
           - text: Die Venenwände sind sehr kräftig und pumpen das Blut selbst nach oben.
             correct: false
@@ -169,11 +169,11 @@ blocks:
           - Linke Kammer
           - Aorta
           - Körper mit den Kapillaren
-          - Hohlvene
+          - Hohlvene und rechter Vorhof
           - Rechte Kammer
           - Lungenarterie
           - Lunge
-          - Lungenvenen
+          - Lungenvenen und linker Vorhof
         explanation: Aus der linken Kammer geht es in den Körper, zurück zum rechten Vorhof, durch die rechte Kammer in die Lunge und über die Lungenvenen wieder zur linken Seite.
   - type: section
     id: ausblick

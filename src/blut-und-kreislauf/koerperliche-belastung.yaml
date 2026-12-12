@@ -3,7 +3,7 @@ title: Puls und Atmung bei Anstrengung
 description: "Puls und Atemfrequenz in Ruhe und bei Belastung messen und die Unterschiede mit dem Bedarf der Zellen an Sauerstoff und Nährstoffen erklären."
 competencies: [koerperliche-belastung]
 scope: |
-  Den Puls fühlt man am Handgelenk oder am Hals: Bei jedem Herzschlag drückt das Herz Blut in die Arterien, und ihre Wand dehnt sich kurz. Man zählt zum Beispiel 15 Sekunden und rechnet mal 4. Kinder haben in Ruhe etwa 70 bis 110 Schläge pro Minute, von Kind zu Kind verschieden. Die Atemfrequenz in Ruhe liegt bei Kindern bei etwa 15 bis 25 Atemzügen pro Minute. Bei Anstrengung steigen Puls und Atemfrequenz. Die Muskelzellen arbeiten mehr, holen mit Sauerstoff mehr Energie aus Nährstoffen und geben mehr Kohlenstoffdioxid ab. Das Blut muss mehr Sauerstoff und Nährstoffe bringen und mehr Kohlenstoffdioxid abholen, darum schlägt das Herz schneller, und die Atmung wird schneller und tiefer. Nach der Anstrengung sinkt der Puls wieder. Wer regelmäßig trainiert, hat oft einen niedrigeren Ruhepuls, weil das Herz pro Schlag mehr Blut pumpt.
+  Den Puls fühlt man am Handgelenk oder am Hals: Bei jedem Herzschlag drückt das Herz Blut in die Arterien, und ihre Wand dehnt sich kurz. Man zählt zum Beispiel 15 Sekunden und rechnet mal 4. Kinder haben in Ruhe etwa 70 bis 110 Schläge pro Minute, von Kind zu Kind verschieden. Die Atemfrequenz in Ruhe liegt bei Kindern bei etwa 17 bis 25 Atemzügen pro Minute. Bei Anstrengung steigen Puls und Atemfrequenz. Die Muskelzellen arbeiten mehr, holen mit Sauerstoff mehr Energie aus Nährstoffen und geben mehr Kohlenstoffdioxid ab. Das Blut muss mehr Sauerstoff und Nährstoffe bringen und mehr Kohlenstoffdioxid abholen, darum schlägt das Herz schneller, und die Atmung wird schneller und tiefer. Nach der Anstrengung sinkt der Puls wieder. Wer regelmäßig trainiert, hat oft einen niedrigeren Ruhepuls, weil das Herz pro Schlag mehr Blut pumpt.
 blocks:
   - type: section
     id: ziel
@@ -196,7 +196,7 @@ blocks:
             info: Die Lunge pumpt kein Blut. Das Herz pumpt, und es schlägt schneller, weil der Bedarf der Zellen steigt.
           - text: Das Blut wird bei Anstrengung mehr, und das Herz hat dann mehr zu tun.
             correct: false
-            info: Die Blutmenge bleibt gleich. Das Herz pumpt nur öfter.
+            info: Die Blutmenge bleibt gleich. Das Herz schlägt häufiger, damit mehr Blut pro Minute ankommt.
           - text: Die Muskeln brauchen mehr Sauerstoff, das Blut muss mehr liefern.
             correct: true
             info: Bei Anstrengung holen die Muskelzellen mehr Energie aus Nährstoffen. Dafür brauchen sie mehr Sauerstoff, den das Blut bringt.

@@ -173,10 +173,10 @@ def main():
     baum = (teile["FMA26661"] | teile["FMA26662"]) - haupt_r - haupt_l
 
     roh = {
-        "Luftroehre": (fuege(teile["FMA7394"]), 3000),
-        "Hauptbronchus_rechts": (fuege(haupt_r), 1800),
-        "Hauptbronchus_links": (fuege(haupt_l), 1800),
-        "Bronchialbaum": (fuege(baum), 26000),
+        "Luftroehre": (fuege(teile["FMA7394"]), 1400),
+        "Hauptbronchus_rechts": (fuege(haupt_r), 900),
+        "Hauptbronchus_links": (fuege(haupt_l), 900),
+        "Bronchialbaum": (fuege(baum), 16000),
         "Zwerchfell": (fuege(teile["FMA13295"]), 6000),
     }
     zw_pts = punkte(*roh["Zwerchfell"][0], abstand=1.5)
@@ -185,7 +185,7 @@ def main():
     zf = zf[(zv[zf][:, :, 2] >= ZWERCHFELL_AB).any(axis=1)]
     zv = zv.copy()
     zv[:, 2] = np.maximum(zv[:, 2], ZWERCHFELL_AB)  # gerader Schnittrand
-    roh["Zwerchfell"] = ((zv, zf), 6000)
+    roh["Zwerchfell"] = ((zv, zf), 1500)
     fertig = {}
     for name, ((v, f), ziel) in roh.items():
         v, f = aufraeumen(v, f)
@@ -194,7 +194,7 @@ def main():
     for name, fma, seite in (("Lunge_rechts", "FMA7309", "rechts"), ("Lunge_links", "FMA7310", "links")):
         v, f = fuege(teile[fma])
         hv, hf = huelle(punkte(v, f), zw_pts, seite)
-        hv, hf = vereinfache(hv, hf, 5000)
+        hv, hf = vereinfache(hv, hf, 1500)
         hv, hf = aufraeumen(hv, hf)
         hv = glaetten(hv, hf)
         if volumen(hv, hf) < 0:

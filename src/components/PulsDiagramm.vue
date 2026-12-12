@@ -168,7 +168,7 @@ const ticksX = computed(() => minuteTicks(a.value).map((value) => ({ value, x: x
 
 .puls-phase {
   fill: var(--page-text);
-  font-size: 21px;
+  font-size: 17px;
   font-weight: 600;
 }
 

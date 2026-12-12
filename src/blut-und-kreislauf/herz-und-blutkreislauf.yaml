@@ -49,12 +49,12 @@ blocks:
       - type: text
         text: |
           Das Herz ist eine Pumpe. Es ist kein Hohlraum aus Knochen, sondern ein Muskel. Im Modell siehst du die Räume und
-          Klappen. Die Herzwand ist durchsichtig, damit du hineinsehen kannst. „Rechts“ und „links“ meint die Seiten des
+          Klappen. Die Herzwand ist durchsichtig, damit du hineinsehen kannst. Die Klappen liegen zwischen den Räumen und sind verdeckt: Blende im Modell die Räume aus, dann siehst du sie. „Rechts“ und „links“ meint die Seiten des
           Körpers: Die rechte Herzhälfte liegt im Bild links.
       - type: labelled-figure
         image: images/modell-herz.png
-        alt: "Das Herz von vorn, die Wand durchsichtig. 1 Rechter Vorhof, im Bild links oben, violett. 2 Rechte Kammer, im Bild links unten, dunkelviolett. 3 Linker Vorhof, rötlich, nur klein hinter dem Lungenarterienstamm zu sehen. 4 Linke Kammer, rot, im Bild rechts. 5 Aorta, der rote Bogen oben. 6 Lungenarterie, der violette Stamm. 7 Lungenvenen, rote Äste rechts. 8 Obere Hohlvene, violett, links oben. 9 Untere Hohlvene, unten links. 10 Segelklappe rechts. 11 Segelklappe links. 12 Taschenklappe der Lungenarterie. 13 Taschenklappe der Aorta."
-        caption: "Das Herz im Modell. Rot ist Blut mit viel Sauerstoff, violett Blut mit wenig. Die Wand ist durchsichtig, die Klappen sind cremefarben. Blende im Modell die Räume aus, dann siehst du die Klappen."
+        alt: "Das Herz von vorn, die Wand durchsichtig. 1 Rechter Vorhof, im Bild links oben, violett. 2 Rechte Kammer, im Bild links unten, dunkelviolett. 3 Linker Vorhof, rötlich, nur klein hinter dem Lungenarterienstamm zu sehen. 4 Linke Kammer, rot, im Bild rechts. 5 Aorta, der rote Bogen oben. 6 Lungenarterie, der blauviolette Stamm. 7 Lungenvenen, rote Äste rechts. 8 Obere Hohlvene, violett, links oben. 9 Untere Hohlvene, unten links. 10 Segelklappe rechts. 11 Segelklappe links. 12 Taschenklappe der Lungenarterie. 13 Taschenklappe der Aorta."
+        caption: "Das Herz im Modell. Die Farben zeigen nur, was zusammengehört: Rot steht für Blut mit viel Sauerstoff, Blauviolett für Blut mit wenig. Echtes Blut ist nie blau. Die Wand ist durchsichtig, die Klappen sind cremefarben."
         legend: true
         model: models/herz.glb
         labels:
@@ -108,28 +108,37 @@ blocks:
         blocks:
           - type: text
             text: |
-              - **Herzmuskel:** ein Hohlmuskel, etwa so groß wie deine Faust → zieht sich zusammen und pumpt Blut, weil ein
-                Muskel das kann. Er arbeitet dein Leben lang ohne Pause.
-              - **Vorhöfe (zwei):** kleinere Räume oben → nehmen das Blut auf und geben es an die Kammern weiter, weil sie wie
-                Sammelbecken vor den Kammern liegen.
-              - **Kammern (zwei):** größere Räume unten mit dicker Wand → pumpen das Blut mit Kraft aus dem Herzen, weil die
-                Wand aus viel Muskel besteht. Die linke Kammer hat die dickere Wand, weil sie das Blut durch den ganzen Körper
+              - **Herzmuskel:** ein Hohlmuskel, etwa so groß wie deine Faust → pumpt Blut, weil er sich zusammenzieht und die Räume im Herzen dabei kleiner werden. Das Blut wird so hinausgedrückt. Er arbeitet dein Leben lang ohne Pause.
+              - **Vorhöfe (zwei):** kleinere Räume oben → nehmen das Blut aus Lunge und Körper auf und geben es an die Kammern weiter. Ihre Wand ist dünn, weil sie das Blut nur ein kurzes Stück in die Kammer schieben müssen.
+              - **Kammern (zwei):** größere Räume unten mit dicker Wand → pumpen das Blut mit Kraft aus dem Herzen, weil ihre dicke Wand aus viel Muskel besteht und weit hinausdrücken kann. Die linke Kammer hat die dickere Wand, weil sie das Blut durch den ganzen Körper
                 drücken muss. Die rechte pumpt es nur zur Lunge.
               - **Scheidewand:** eine Wand mitten durchs Herz → trennt die rechte von der linken Hälfte, sodass sich Blut
                 mit wenig und mit viel Sauerstoff nicht mischen, weil sie keine Öffnung hat. So arbeitet das Herz wie zwei
                 Pumpen nebeneinander.
-              - **Herzklappen (vier):** dünne Taschen oder Segel zwischen Vorhof und Kammer und zwischen Kammer und Arterie →
+              - **Herzklappen (vier):** Segelklappen (zwischen Vorhof und Kammer) und Taschenklappen (zwischen Kammer und Arterie), dünne Segel und Taschen →
                 lassen das Blut nur in eine Richtung fließen, wie Ventile, weil sie sich nur in Fließrichtung öffnen und beim
                 Zurückfließen zuschlagen.
-              - **Große Gefäße:** Hohlvenen bringen das Blut vom Körper zum rechten Vorhof, die Lungenarterie bringt es von der
+              - **Große Gefäße** (Arterie heißt: Gefäß vom Herzen weg, Vene: Gefäß zum Herzen hin): Hohlvenen bringen das Blut vom Körper zum rechten Vorhof, die Lungenarterie bringt es von der
                 rechten Kammer zur Lunge, die Lungenvenen bringen es von der Lunge zum linken Vorhof, und die Aorta bringt es von
                 der linken Kammer in den Körper.
       - type: text
         text: |
-          Dein Herz schlägt in Ruhe etwa 70 bis 110 Mal in der Minute, bei jedem Schlag pumpt es etwa 70 ml Blut.
+          Dein Herz schlägt in Ruhe etwa 70 bis 110 Mal in der Minute, von Kind zu Kind verschieden. Bei einem Erwachsenen pumpt es mit jedem Schlag etwa 70 ml Blut.
       - type: definition
         term: Herz
         explanation: Das Herz ist ein Hohlmuskel, der das Blut durch den Körper pumpt. Es hat zwei Vorhöfe und zwei Kammern.
+      - type: definition
+        term: Vorhof
+        explanation: Ein Vorhof ist einer der zwei kleineren Räume oben im Herzen. Er nimmt Blut auf und gibt es an die Kammer weiter.
+      - type: definition
+        term: Kammer
+        explanation: Eine Kammer ist einer der zwei großen Räume unten im Herzen. Sie pumpt das Blut mit Kraft aus dem Herzen.
+      - type: definition
+        term: Scheidewand
+        explanation: Die Scheidewand ist die Wand mitten im Herzen. Sie trennt die rechte von der linken Hälfte.
+      - type: definition
+        term: Aorta
+        explanation: Die Aorta ist die größte Arterie. Sie führt das Blut aus der linken Kammer in den Körper.
       - type: definition
         term: Herzklappe
         explanation: Eine Herzklappe ist ein Ventil im Herzen. Sie lässt das Blut nur in eine Richtung fließen.
@@ -170,17 +179,17 @@ blocks:
           - text: Es fließt mehr Blut in den Körper, weil nichts mehr den Weg bremst.
             correct: false
             info: Die Klappe bremst nicht, sie verhindert das Zurückfließen. Ohne sie geht ein Teil des Blutes zurück und fehlt im Körper.
-          - text: Es ändert sich nichts, denn Klappen sind bloß Zierde.
+          - text: Das Blut fließt im Herzen in die andere Richtung, aber das Herz arbeitet wie vorher.
             correct: false
-            info: Klappen sind wichtige Ventile. Ohne sie würde das Blut vor und zurück schwappen.
+            info: Nur ein Teil des Blutes fließt zurück. Das Herz muss darum mehr arbeiten, es arbeitet nicht wie vorher.
         explanation: Die Klappen halten das Blut auf seinem Weg. Eine undichte Klappe lässt Blut zurück, das Herz muss mehr pumpen.
       - type: single-choice
         id: scheidewand-loch
         text: "Bei manchen Menschen hat die Scheidewand zwischen den Kammern von Geburt an ein kleines Loch. Was bedeutet das für das Blut?"
         options:
-          - text: Sauerstoffreiches und sauerstoffarmes Blut vermischen sich etwas.
+          - text: Blut kann auf die andere Herzseite fließen und sich mischen.
             correct: true
-            info: Die Scheidewand trennt die beiden Seiten. Mit einem Loch fließt Blut hinüber, und im Körper kommt weniger Sauerstoff an.
+            info: Die Scheidewand trennt die beiden Seiten. Mit einem Loch fließt Blut hinüber, und das belastet das Herz.
           - text: Das Blut fließt dann schneller und kräftiger durch den ganzen Körper.
             correct: false
             info: Das Loch macht das Blut nicht schneller. Es lässt Blut von einer Seite auf die andere.
@@ -189,25 +198,25 @@ blocks:
             info: Aufnehmen können sie es weiter. Das Loch ändert nur, wohin ein Teil fließt.
           - text: Die Lunge bekommt dann gar kein Blut mehr aus dem Herzen.
             correct: false
-            info: Die Lunge bekommt weiter Blut aus der rechten Kammer. Ein Teil davon geht nur den falschen Weg.
-        explanation: Die Scheidewand hält sauerstoffreiches und sauerstoffarmes Blut getrennt. Ein Loch mischt sie.
+            info: Die Lunge bekommt weiter Blut aus der rechten Kammer. Ein Teil geht nur einen anderen Weg.
+        explanation: Die Scheidewand hält die beiden Seiten des Herzens getrennt. Ein Loch lässt Blut hinüberfließen.
       - type: single-choice
         id: linke-wand
-        text: "Die Wand der linken Herzkammer ist dicker als die der rechten. Was ist der Grund?"
+        text: "Bei einem Menschen ist das Blut über Jahre schwer durch den Körper zu drücken, zum Beispiel wegen sehr enger Gefäße. Was geschieht wahrscheinlich mit der Wand seiner linken Kammer?"
         options:
-          - text: Sie drückt das Blut durch den ganzen Körper, die rechte nur zur Lunge.
+          - text: Sie wird dünner, weil sie sich schont.
+            correct: false
+            info: Ein Muskel, der mehr arbeiten muss, wird kräftiger und nicht dünner. Das kennst du vom Arm oder Bein.
+          - text: Sie bleibt gleich, denn die Herzwand wächst nicht mit.
+            correct: false
+            info: Herzmuskel passt sich an, wie andere Muskeln. Bei mehr Arbeit wird er kräftiger.
+          - text: Sie wird dicker, wie ein Muskel, der viel arbeiten muss.
             correct: true
-            info: Der Weg durch den Körper ist länger und hat mehr Widerstand. Dafür braucht die linke Kammer mehr Muskel.
-          - text: Die linke Seite des Herzens liegt weiter hinten und braucht dort mehr Schutz.
+            info: Die linke Kammer drückt das Blut durch den Körper. Muss sie mehr Kraft aufbringen, wird ihre Wand dicker.
+          - text: Die rechte Kammer übernimmt die Arbeit, und die linke wird kleiner.
             correct: false
-            info: Die Wanddicke hat mit dem Schutz nichts zu tun. Sie hängt davon ab, wie viel Kraft die Kammer aufbringen muss.
-          - text: Die rechte Kammer ist schwächer, weil sie ein Rest ist.
-            correct: false
-            info: Die rechte Kammer ist nicht schwächer, aber sie pumpt nur durch die kurze Strecke zur Lunge.
-          - text: Dort fließt Blut mit wenig Sauerstoff, das mehr Platz braucht.
-            correct: false
-            info: Die Menge ist rechts und links gleich. Die Wanddicke kommt von der Arbeit, nicht vom Sauerstoff.
-        explanation: Die Wand einer Kammer ist so dick, wie es ihre Arbeit verlangt.
+            info: Die rechte Kammer pumpt nur zur Lunge. Sie kann die Arbeit der linken nicht übernehmen.
+        explanation: Die Wand einer Kammer ist so dick, wie es ihre Arbeit verlangt. Mehr Arbeit macht sie dicker.
   - type: section
     id: ausblick
     title: Wie es weitergeht

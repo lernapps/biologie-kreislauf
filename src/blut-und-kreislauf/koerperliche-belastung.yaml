@@ -12,7 +12,7 @@ blocks:
       - type: text
         text: |
           Zum Schluss des Sporttags setzen sich die Kinder auf die Bank. Frau Berg hat eine Stoppuhr und sagt: „Fühlt euren
-          Puls, und dann hüpfen wir und fühlen noch einmal.“ Das Sauerstoff-Teilchen sitzt auf Mias Schulter und schaut zu.
+          Puls, und dann hüpfen wir und fühlen noch einmal.“ Das Sauerstoff-Teilchen schaut von Mias Schulter zu. So haben wir es gezeichnet, damit du es siehst. In Wirklichkeit reist es im Blut.
           Nach dieser Seite kannst du Puls und Atemfrequenz in Ruhe und bei Anstrengung messen und erklären, warum sie sich
           ändern. Dafür brauchst du, was Blut und Herz tun, und wozu die Zellen Sauerstoff und Nährstoffe brauchen.
       - type: figure
@@ -58,8 +58,7 @@ blocks:
         text: |
           Was du am Handgelenk fühlst, ist der **Puls**. Bei jedem Herzschlag drückt das Herz Blut in die Arterien, und ihre
           Wand dehnt sich kurz. Ein Puls ist also ein Herzschlag. Kinder haben in Ruhe etwa 70 bis 110 Schläge pro Minute, von
-          Kind zu Kind verschieden. Die **Atemfrequenz** ist die Zahl der Atemzüge pro Minute. Sie liegt bei Kindern in Ruhe
-          bei etwa 15 bis 25.
+          Kind zu Kind verschieden. Die **Atemfrequenz** ist die Zahl der Atemzüge pro Minute. Sie liegt bei Kindern in Ruhe bei etwa 17 bis 25.
       - type: text
         text: |
           Das Diagramm zeigt zwei erfundene Kinder, A und B. Sie sitzen in Ruhe, bewegen sich zwei Minuten lang (von Minute
@@ -112,8 +111,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Puls und Atmung steigen nicht, weil Herz und Lunge „müde“ werden. Sie steigen, weil die Zellen mehr Sauerstoff und
-              Nährstoffe brauchen.
+              Puls und Atemfrequenz zählt man immer pro Minute. Zählt man nur kurz, rechnet man auf eine Minute um.
   - type: section
     id: uebung
     title: Aufgaben
@@ -121,9 +119,9 @@ blocks:
       - type: generated
         id: puls-berechnen
         given:
-          n: { int: [17, 38] }
+          n: { int: [17, 28] }
         task:
-          text: "Jona zählt auf der Bank 15 Sekunden lang seine Pulsschläge und kommt auf {{n}}. Wie hoch ist sein Puls pro Minute?"
+          text: "Jona sitzt ruhig auf der Bank und zählt 15 Sekunden lang seine Pulsschläge und kommt auf {{n}}. Wie hoch ist sein Puls pro Minute?"
         answer:
           value: "n * 4"
           compare: { number: { format: integer, unit: Schläge pro Minute } }
@@ -186,15 +184,23 @@ blocks:
             correct: false
             info: Bei Minute 9 stimmt es auch, aber da ist es nicht zum ersten Mal. Schon bei Minute 8 ist der Puls im Bereich.
         explanation: Bei Minute 7 sind es 96, bei Minute 8 sind es 88. Erst bei Minute 8 liegt Kind A höchstens 5 über seinem Ruhewert.
-      - type: ordering
-        id: kette
-        text: "Bring die Kette in die richtige Reihenfolge: Was geschieht nacheinander, wenn du dich anstrengst?"
-        items:
-          - Die Muskelzellen arbeiten mehr
-          - Sie brauchen mehr Sauerstoff und Nährstoffe
-          - Herz und Atmung werden schneller
-          - Das Blut bringt mehr Sauerstoff und Nährstoffe zu den Muskeln
-        explanation: Der Bedarf der Muskelzellen löst die Kette aus. Herz und Atmung antworten darauf.
+      - type: single-choice
+        id: herz-schneller
+        text: "Nach dem Hüpfen schlägt Selins Herz schneller. Was ist der Grund?"
+        options:
+          - text: Das Herz ist müde geworden und stolpert deshalb vor sich hin.
+            correct: false
+            info: Ein müdes Herz schlüge nicht schneller. Es schlägt schneller, weil mehr gebraucht wird.
+          - text: Die Lunge pumpt das Blut dann kräftiger durch den Körper.
+            correct: false
+            info: Die Lunge pumpt kein Blut. Das Herz pumpt, und es schlägt schneller, weil der Bedarf der Zellen steigt.
+          - text: Das Blut wird bei Anstrengung mehr, und das Herz hat dann mehr zu tun.
+            correct: false
+            info: Die Blutmenge bleibt gleich. Das Herz pumpt nur öfter.
+          - text: Die Muskeln brauchen mehr Sauerstoff, das Blut muss mehr liefern.
+            correct: true
+            info: Bei Anstrengung holen die Muskelzellen mehr Energie aus Nährstoffen. Dafür brauchen sie mehr Sauerstoff, den das Blut bringt.
+        explanation: Bei Anstrengung brauchen die Muskelzellen mehr Sauerstoff und Nährstoffe. Das Herz schlägt schneller, damit das Blut sie schneller liefert.
       - type: single-choice
         id: herz-allein
         text: "Angenommen, bei Anstrengung würde nur das Herz schneller schlagen, die Atmung aber gleich bleiben. Was wäre wahrscheinlich die Folge?"
@@ -218,7 +224,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Du hast Mias Sporttag von der Atmung bis zur Muskelzelle begleitet. Du kannst jetzt:
+          Das Sauerstoff-Teilchen hat es geschafft: Es ist in einer Muskelzelle in Mias Bein angekommen und trifft dort das Nährstoff-Teilchen. Mit dem Sauerstoff holt die Zelle Energie aus dem Nährstoff. Du hast den Weg von der Atmung bis zur Muskelzelle begleitet. Du kannst jetzt:
           - den Weg der Luft bis in die Lungenbläschen beschreiben und den Gasaustausch erklären,
           - erklären, warum Rauch Lunge und Kreislauf schadet,
           - erklären, warum Lunge und Darm viel Oberfläche auf wenig Raum haben,

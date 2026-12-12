@@ -7,9 +7,9 @@ scope: |
 blocks:
   - type: text
     text: |
-      Auf einer der nächsten Seiten vergleichst du die Lunge mit dem Darm. Dafür brauchst du diesen Baustein:
-      **Verdauungsorgane**. Ich kann den Weg der Nahrung durch die Verdauungsorgane beschreiben und erklären, was in jedem
-      Organ geschieht.
+      Auf einer der nächsten Seiten vergleichst du die Lunge mit dem Darm. Dafür brauchst du, was du über die Verdauungsorgane weißt. Kannst du das schon? Ich kann den Weg der Nahrung durch die Verdauungsorgane beschreiben und erklären, was in jedem Organ geschieht.
+
+      Zur Erinnerung: Die Nahrung wandert durch Mund, Speiseröhre, Magen, Dünndarm und Dickdarm. Im Dünndarm gehen die Nährstoffe ins Blut über. Seine Innenwand hat viele kleine Finger, die Darmzotten.
   - type: self-test
     question: Wo gehen die Nährstoffe aus dem Essen ins Blut über?
     options:

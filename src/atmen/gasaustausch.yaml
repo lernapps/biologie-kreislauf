@@ -21,9 +21,8 @@ blocks:
       - type: text
         text: |
           Die Lungenbläschen sind winzige Blasen, jede etwa 0,2 mm groß. Es gibt etwa 300 Millionen. So viele kleine Blasen
-          haben zusammen viel Wand auf wenig Raum, und nur durch die Wand kann Sauerstoff ins Blut gehen. Die Wand ist
-          hauchdünn, nur etwa ein Tausendstel Millimeter. Um jedes Bläschen liegt ein Netz aus feinsten Blutgefäßen, den
-          **Kapillaren**. Auch ihre Wand ist hauchdünn. Das Netz bringt viel Blut dicht an die Luft.
+          haben zusammen viel Wand auf wenig Raum, und nur durch die Wand kann Sauerstoff ins Blut gehen. Die Wand ist hauchdünn. Um jedes Bläschen liegt ein Netz aus feinsten Blutgefäßen, den
+          **Kapillaren**. Auch ihre Wand ist hauchdünn. Beide Wände zusammen sind nur etwa ein Tausendstel Millimeter dick. Das Netz bringt viel Blut dicht an die Luft.
       - type: labelled-figure
         image: images/alveole-gasaustausch.svg
         alt: "Ein Lungenbläschen mit einem Netz feiner Blutgefäße. 1 Lungenbläschen, die große helle Blase. 2 Kapillare, das helle rote Gefäß rechts, durch das das Blut die Lunge verlässt. 3 Sauerstoff-Teilchen, die blauen Kreise, die aus der Blase in das Gefäß wandern. 4 Kohlenstoffdioxid-Teilchen, die grauen Rauten, die aus dem Gefäß in die Blase wandern. Oben rechts zeigt eine Lupe die Wand von Nahem."
@@ -42,8 +41,7 @@ blocks:
           Zwischen Luft und Blut liegen nur zwei hauchdünne Wände, darum ist der Weg für die kleinen Teilchen kurz. In der
           Luft des Bläschens gibt es viel Sauerstoff, im ankommenden Blut wenig. Teilchen verteilen sich von selbst, so wie
           sich ein Duft im Zimmer ausbreitet: Im Mittel gehen sie dorthin, wo weniger von ihnen sind. Die Sauerstoff-Teilchen
-          gehen also ins Blut. Mit dem Kohlenstoffdioxid ist es umgekehrt: Es geht aus dem Blut in die Luft des Bläschens
-          und wird ausgeatmet. Der Vergleich mit dem Duft passt nur zum Teil: Teilchen haben kein Ziel, sie stoßen nur
+          gehen also ins Blut. Mit dem Kohlenstoffdioxid ist es umgekehrt: Das Blut kommt von den Zellen und hat viel davon, die Luft des Bläschens hat wenig. Es geht aus dem Blut in die Luft des Bläschens und wird ausgeatmet. Der Vergleich mit dem Duft passt nur zum Teil: Teilchen haben kein Ziel, sie stoßen nur
           herum. Diesen **Gasaustausch** siehst du auch an den Zahlen der Luft.
       - type: note
         title: Was in der Luft steckt, etwa in Prozent
@@ -58,10 +56,13 @@ blocks:
           - type: text
             text: |
               Du atmest nicht nur Sauerstoff ein und nur Kohlenstoffdioxid aus. Luft ist ein Gemisch aus mehreren Gasen.
-              Beim Atmen ändern sich nur die Anteile.
+              Beim Atmen ändern sich nur die Anteile. Die Prozentzahlen ergeben nicht 100, weil den größten Teil der Luft ein anderes Gas ausmacht, der Stickstoff. Er spielt beim Atmen kaum eine Rolle.
       - type: definition
         term: Kapillare
         explanation: Eine Kapillare ist ein sehr feines Blutgefäß mit hauchdünner Wand. Durch sie wird Sauerstoff aufgenommen oder abgegeben.
+      - type: definition
+        term: Kohlenstoffdioxid
+        explanation: Kohlenstoffdioxid ist ein Gas. Der Körper bildet es, wenn die Zellen Energie gewinnen. Das Blut bringt es zur Lunge, und wir atmen es aus.
       - type: definition
         term: Gasaustausch
         explanation: Beim Gasaustausch geht Sauerstoff aus der Luft ins Blut und Kohlenstoffdioxid aus dem Blut in die Luft.
@@ -82,57 +83,60 @@ blocks:
           - left: Blut, das die Lunge verlässt
             right: hat viel Sauerstoff
         explanation: Zwei Gase tauschen die Seiten. Das Blut nimmt Sauerstoff auf und gibt Kohlenstoffdioxid ab.
-      - type: number
-        id: aufgenommen
-        text: "Von 100 Teilen Luft sind beim Einatmen 21 Teile Sauerstoff, beim Ausatmen 17 Teile. Wie viele Teile Sauerstoff hat der Körper aus 100 Teilen Luft aufgenommen?"
-        answer: 4
-        tolerance: 0
-        unit: Teile
-        mistakes:
-          - answer: 17
-            message: 17 Teile sind der Sauerstoff, der in der Ausatemluft bleibt. Gefragt ist, wie viel der Körper aufgenommen hat, also der Unterschied.
-          - answer: 38
-            message: Du hast die beiden Werte addiert. Aufgenommen ist, was beim Ausatmen fehlt, also der Unterschied.
-          - answer: 21
-            message: 21 Teile sind der Sauerstoff in der Einatemluft. Davon kommt ein Teil wieder heraus.
-        explanation: 21 Teile minus 17 Teile sind 4 Teile. Das hat der Körper aus 100 Teilen Luft aufgenommen.
+      - type: single-choice
+        id: rennen-deuten
+        text: "Messwerte der Ausatemluft eines erfundenen Kindes: In Ruhe sind es 17 % Sauerstoff, nach einem schnellen Lauf 15 %. Was sagt der Unterschied?"
+        options:
+          - text: Beim Laufen kommt weniger Luft in die Lunge hinein als im Sitzen.
+            correct: false
+            info: Beim Laufen atmet man mehr Luft ein, nicht weniger. Der Unterschied kommt aus der Aufnahme.
+          - text: Der Körper nimmt dann mehr davon auf, darum bleibt weniger übrig.
+            correct: true
+            info: Die Muskeln brauchen mehr, und das Blut nimmt mehr aus der Atemluft mit. In der Ausatemluft ist dann weniger.
+          - text: Die Lunge verbraucht beim Laufen den Sauerstoff selbst.
+            correct: false
+            info: Die Lunge nimmt den Sauerstoff nur auf und gibt ihn weiter ans Blut. Verbraucht wird er in den Zellen.
+          - text: Beim Laufen entsteht in der Lunge neuer Sauerstoff.
+            correct: false
+            info: Sauerstoff wird im Körper nicht gebildet. Er kommt nur aus der Atemluft.
+        explanation: Die Muskeln brauchen beim Laufen mehr Sauerstoff. Darum wird mehr aus der Luft ins Blut aufgenommen und die Ausatemluft hat weniger davon.
       - type: single-choice
         id: tuete-deuten
-        text: "Ein Kind atmet in einem Versuch einige Minuten lang nur die Luft aus einer geschlossenen Tüte ein und aus. Messwerte der Luft in der Tüte: am Anfang 21 % Sauerstoff und 0,04 % Kohlenstoffdioxid, nach drei Minuten 14 % Sauerstoff und 6 % Kohlenstoffdioxid. Was sagen die Zahlen?"
+        text: "In einem Labor-Versuch mit Aufsicht atmet ein Mensch mehrere Minuten lang die Luft aus einem geschlossenen Beutel ein und aus. Gemessen wird die Luft im Beutel: am Anfang 21 % Sauerstoff und 0,04 % Kohlenstoffdioxid, nach drei Minuten 14 % und 6 %. Mach diesen Versuch nie selbst, er ist gefährlich. Was sagen die Zahlen?"
         options:
-          - text: Die Tüte stellt aus der Atemluft Kohlenstoffdioxid her und verbraucht dabei Sauerstoff.
+          - text: Der Beutel stellt aus der Atemluft Kohlenstoffdioxid her und verbraucht dabei Sauerstoff.
             correct: false
-            info: Eine Tüte tut nichts mit Gasen. Die Änderung kommt vom Kind, das atmet.
-          - text: "Die Lunge tauscht Gase aus: Der Körper nimmt das eine auf und gibt das andere ab."
-            correct: true
-            info: Das ist der Gasaustausch. Die Tüte verliert Sauerstoff und gewinnt Kohlenstoffdioxid, weil die Lunge beides tauscht.
+            info: Ein Beutel tut nichts mit Gasen. Die Änderung kommt vom Menschen, der atmet.
           - text: Der Körper verbraucht Sauerstoff, aber Kohlenstoffdioxid bleibt in der Lunge liegen.
             correct: false
-            info: Das Kohlenstoffdioxid geht aus dem Blut in die Luft und wird ausgeatmet. Darum steigt sein Anteil in der Tüte.
-          - text: Die Zahlen sind Messfehler, denn die Luft in der Tüte bleibt die ganze Zeit gleich.
+            info: Das Kohlenstoffdioxid geht aus dem Blut in die Luft und wird ausgeatmet. Darum steigt sein Anteil im Beutel.
+          - text: "Die Lunge tauscht Gase aus: Der Körper nimmt das eine auf und gibt das andere ab."
+            correct: true
+            info: Das ist der Gasaustausch. Die Luft im Beutel verliert Sauerstoff und gewinnt Kohlenstoffdioxid, weil die Lunge beides tauscht.
+          - text: Die Zahlen sind Messfehler, denn die Luft im Beutel bleibt die ganze Zeit gleich.
             correct: false
-            info: Die Zahlen unterscheiden sich stark. Sie zeigen, dass sich die Luft in der Tüte verändert hat.
-        explanation: Das Kind nimmt Sauerstoff auf und gibt Kohlenstoffdioxid ab. Darum sinkt der Sauerstoffanteil in der Tüte und der Anteil an Kohlenstoffdioxid steigt.
+            info: Die Zahlen unterscheiden sich stark. Sie zeigen, dass sich die Luft im Beutel verändert hat.
+        explanation: Der Mensch nimmt Sauerstoff auf und gibt Kohlenstoffdioxid ab. Darum sinkt der Sauerstoffanteil im Beutel und der Anteil an Kohlenstoffdioxid steigt.
       - type: single-choice
         id: richtung-warum
-        text: "Warum wandern Sauerstoff-Teilchen aus dem Lungenbläschen ins Blut und nicht aus dem Blut ins Bläschen?"
+        text: "Das Blut bringt Sauerstoff zu einer Muskelzelle, und der Sauerstoff geht aus dem Blut in die Zelle. Warum in diese Richtung und nicht zurück?"
         options:
-          - text: Die Teilchen werden von den Kapillaren angesaugt wie von einem Staubsauger.
+          - text: Die Muskelzelle saugt den Sauerstoff an wie ein Staubsauger.
             correct: false
-            info: Die Kapillaren saugen nichts an. Die Teilchen verteilen sich von selbst, weil sie herumstoßen.
-          - text: Das Lungenbläschen drückt die Teilchen durch seine Wand ins Blut.
+            info: Die Zelle saugt nichts an. Die Teilchen verteilen sich von selbst, weil sie herumstoßen.
+          - text: Das Blut drückt den Sauerstoff mit Kraft durch die Wand in die Zelle.
             correct: false
-            info: Die Wand drückt nichts. Sie ist nur so dünn, dass die Teilchen hindurchkommen.
-          - text: Im ankommenden Blut gibt es weniger von ihnen als in der Luft.
-            correct: true
-            info: Teilchen gehen im Mittel dorthin, wo weniger von ihnen sind. Das Blut kommt aus dem Körper und hat wenig Sauerstoff.
-          - text: Sie wollen zum Herzen, und das Blut zeigt ihnen den Weg.
+            info: Das Blut drückt nichts durch die Wand. Die Wand ist nur so dünn, dass die Teilchen hindurchkommen.
+          - text: Der Sauerstoff will zur Zelle, weil er dort gebraucht wird.
             correct: false
             info: Teilchen haben kein Ziel. Sie bewegen sich zufällig und verteilen sich dabei.
-        explanation: Sauerstoff geht dorthin, wo weniger davon ist. Das ist im ankommenden Blut der Fall, weil der Körper den Sauerstoff verbraucht hat.
+          - text: Er wird dort laufend verbraucht, darum ist weniger da als im Blut.
+            correct: true
+            info: Teilchen gehen im Mittel dorthin, wo weniger von ihnen sind. Die Zelle verbraucht Sauerstoff, darum ist dort weniger.
+        explanation: Sauerstoff geht dorthin, wo weniger davon ist. In der Zelle ist es wenig, weil sie ihn verbraucht.
       - type: single-choice
         id: bild-deuten
-        text: "Im Bild zeigen in der Lupe die Pfeile an den blauen Kreisen von der Luft zum Blut und die Pfeile an den grauen Rauten vom Blut zur Luft. Was bedeutet das?"
+        text: "Eine Mitschülerin zeichnet das Lungenbläschen und lässt beide Gase in dieselbe Richtung wandern, von der Luft zum Blut. Was ist daran falsch?"
         material:
           - type: figure
             image: images/alveole-gasaustausch.svg
@@ -142,19 +146,19 @@ blocks:
             author: Oliver Jägle
             licence: CC-BY-SA-4.0
         options:
-          - text: Sauerstoff wandert hin und her, bis am Ende alles im Blut gelandet ist.
-            correct: false
-            info: Die Kreise zeigen nur den Weg ins Blut. Die Rauten sind ein anderes Gas.
-          - text: Das Blut fließt in beide Richtungen zugleich durch das Lungenbläschen.
-            correct: false
-            info: Die Pfeile zeigen Teilchen, nicht den Blutstrom. Das Blut strömt in einer Richtung durch die Kapillare.
-          - text: Die Luft selbst strömt durch die Wand ins Blut und wieder zurück.
-            correct: false
-            info: Es gehen nur einzelne Teilchen durch die Wand, nicht die Luft als Ganzes.
-          - text: Zwei Teilchenarten gehen in entgegengesetzte Richtungen durch die Wand.
+          - text: Kohlenstoffdioxid geht entgegengesetzt, vom Blut in die Luft.
             correct: true
-            info: Die blauen Kreise sind Sauerstoff und gehen ins Blut, die grauen Rauten sind Kohlenstoffdioxid und gehen in die Luft.
-        explanation: Zwei Gase tauschen die Seiten. Das nennt man Gasaustausch.
+            info: Im Bild gehen die Rauten vom Blut in die Blase. Kohlenstoffdioxid wird ausgeatmet.
+          - text: Es dürfen gar keine Gase durch die Wand gehen.
+            correct: false
+            info: Durch die hauchdünne Wand gehen beide Gase. Das ist der Gasaustausch.
+          - text: Die Pfeile müssten das Blut zeigen, nicht die Gase.
+            correct: false
+            info: Die Pfeile zeigen den Weg der Gase durch die Wand. Das Blut strömt in der Kapillare.
+          - text: Die Gase gehen nicht durch die Wand, sondern durch die Bronchien.
+            correct: false
+            info: In den Bronchien strömt die Luft hinein. Der Austausch mit dem Blut geschieht durch die Wand des Bläschens.
+        explanation: Zwei Gase tauschen die Seiten. Sauerstoff geht ins Blut, Kohlenstoffdioxid in die Luft.
       - type: single-choice
         id: fluessigkeit
         text: "Bei einer Lungenentzündung füllen sich einige Lungenbläschen mit Flüssigkeit. Warum bekommt ein Mensch dann zu wenig Sauerstoff ins Blut, obwohl er schnell atmet?"

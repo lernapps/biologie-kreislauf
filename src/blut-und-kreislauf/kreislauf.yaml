@@ -54,11 +54,11 @@ blocks:
         text: |
           Das Blut fließt nicht einmal durch den Körper und ist dann weg. Es fließt im **Kreis**. Dieser Kreis hat zwei
           Schleifen, die sich im Herzen treffen: einmal durch die Lunge und einmal durch den Körper. Darum spricht man vom
-          **doppelten Kreislauf**. Folge den Pfeilen im Bild: Dicke durchgezogene Linien sind Blut mit viel Sauerstoff, gestrichelte
+          **doppelten Kreislauf**. Das Herz ist hier von vorn gezeichnet: Die rechte Herzhälfte liegt im Bild links, die linke im Bild rechts. Folge den Pfeilen im Bild: Dicke durchgezogene Linien sind Blut mit viel Sauerstoff, gestrichelte
           Linien Blut mit wenig.
       - type: labelled-figure
         image: images/doppelkreislauf.svg
-        alt: "Das Schema des doppelten Kreislaufs. In der Mitte das Herz mit linker und rechter Hälfte. 1 Lunge, links im Bild. 2 Körper mit Kopf und Muskel, rechts im Bild. 3 Lungenarterie, gestrichelt, vom Herzen zur Lunge. 4 Lungenvenen, durchgezogen, von der Lunge zum Herzen. 5 Aorta, durchgezogen, vom Herzen zum Körper. 6 Hohlvene, gestrichelt, vom Körper zum Herzen."
+        alt: "Das Schema des doppelten Kreislaufs. In der Mitte das Herz mit linker und rechter Hälfte. 1 Lunge, links im Bild. 2 Körper mit Kopf und Muskel, rechts im Bild. 3 Lungenarterie, gestrichelt, vom Herzen zur Lunge. 4 Lungenvenen, durchgezogen, von der Lunge zum Herzen. 5 Aorta, durchgezogen, vom Herzen zum Körper. 6 Hohlvene, gestrichelt, vom Körper zum Herzen. 7 Rechte Herzhälfte, im Bild links, violett. 8 Linke Herzhälfte, im Bild rechts, rötlich."
         caption: Der Weg des Blutes. Durchgezogen ist Blut mit viel Sauerstoff, gestrichelt Blut mit wenig. Die Pfeile zeigen die Fließrichtung.
         legend: true
         labels:
@@ -68,6 +68,8 @@ blocks:
           - { marker: "4", x: 34, y: 22, text: Lungenvenen }
           - { marker: "5", x: 69, y: 59, text: Aorta }
           - { marker: "6", x: 44, y: 14, text: Hohlvene }
+          - { marker: "7", x: 44, y: 46, text: Rechte Herzhälfte }
+          - { marker: "8", x: 56, y: 46, text: Linke Herzhälfte }
         source: eigene Zeichnung
         author: Oliver Jägle
         licence: CC-BY-SA-4.0
@@ -103,20 +105,20 @@ blocks:
     blocks:
       - type: single-choice
         id: lungenarterie
-        text: "Die Lungenarterie führt Blut mit wenig Sauerstoff. Warum heißt sie trotzdem Arterie?"
+        text: "Ein Forscher untersucht zwei Gefäße. Gefäß A führt vom Herzen weg und enthält Blut mit wenig Sauerstoff. Gefäß B führt zum Herzen hin und enthält Blut mit viel Sauerstoff. Wie heißen sie?"
         options:
-          - text: Arterien sind die Gefäße, in denen das Blut hell ist.
+          - text: A ist eine Vene, B eine Arterie, denn Arterien haben das hellere Blut.
             correct: false
-            info: Die Farbe oder der Sauerstoff sagen nichts über den Namen. Eine Arterie führt das Blut vom Herzen weg.
-          - text: Sie bringt das Blut vom Herzen weg, nur diese Richtung zählt.
+            info: Die Farbe oder der Sauerstoff sagen nichts über den Namen. Eine Arterie führt vom Herzen weg.
+          - text: A ist eine Arterie, B eine Vene.
             correct: true
-            info: Arterie bedeutet Richtung vom Herzen weg. Die Lungenarterie führt aus der rechten Kammer zur Lunge.
-          - text: Ihre Wand ist so dünn wie die einer Vene.
+            info: Arterie heißt vom Herzen weg, Vene zum Herzen hin. A ist die Lungenarterie, B eine Lungenvene.
+          - text: Beide sind Venen, denn Sauerstoff macht ein Gefäß zur Vene.
             correct: false
-            info: Auch Arterien haben dicke Wände. Der Name kommt von der Richtung, nicht von der Wand.
-          - text: Sie liegt am nächsten an der Lunge und führt darum Sauerstoff.
+            info: Sauerstoff macht ein Gefäß weder zur Arterie noch zur Vene. Nur die Richtung zählt.
+          - text: Beide sind Arterien, weil sie mit der Lunge zu tun haben.
             correct: false
-            info: Die Lungenarterie führt Blut mit wenig Sauerstoff zur Lunge. Dort nimmt es erst welchen auf.
+            info: Zur Lunge gehören Lungenarterie und Lungenvenen. Die Richtung des Blutes entscheidet über den Namen.
         explanation: Arterien führen vom Herzen weg, Venen zum Herzen hin. Das sagt nichts über den Sauerstoff.
       - type: single-choice
         id: venenklappen
@@ -179,5 +181,4 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die beiden Teilchen sind einmal um den ganzen Kreislauf gefahren. Jetzt bringt das Blut sie zur Muskelzelle. Wie viel
-          sie dort brauchen, hängt davon ab, wie sehr sich der Muskel anstrengt. Das zeigt die letzte Seite.
+          Auf ihrer Reise durch den Körper kommen die beiden Teilchen auch an einer Muskelzelle vorbei. Wie viel die Zelle von ihnen braucht, hängt davon ab, wie sehr sich der Muskel anstrengt. Das zeigt die letzte Seite.

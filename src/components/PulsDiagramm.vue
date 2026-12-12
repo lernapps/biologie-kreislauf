@@ -46,19 +46,19 @@ const ticksX = computed(() => minuteTicks(a.value).map((value) => ({ value, x: x
           :height="frame.bottom - frame.top"
           :class="b.shade ? 'puls-band-a' : 'puls-band-b'"
         />
-        <text :x="b.x + b.width / 2" :y="frame.top + 14" text-anchor="middle" class="puls-phase">{{ b.label }}</text>
+        <text :x="b.x + b.width / 2" :y="frame.top + 22" text-anchor="middle" class="puls-phase">{{ b.label }}</text>
       </g>
       <g v-for="t in ticksY" :key="`y${t.value}`">
         <line :x1="frame.left" :x2="frame.right" :y1="t.y" :y2="t.y" class="puls-raster" />
-        <text :x="frame.left - 8" :y="t.y + 4" text-anchor="end" class="puls-zahl">{{ t.value }}</text>
+        <text :x="frame.left - 8" :y="t.y + 7" text-anchor="end" class="puls-zahl">{{ t.value }}</text>
       </g>
       <g v-for="t in ticksX" :key="`x${t.value}`">
         <line :x1="t.x" :x2="t.x" :y1="frame.bottom" :y2="frame.bottom + 6" class="puls-achse" />
-        <text :x="t.x" :y="frame.bottom + 20" text-anchor="middle" class="puls-zahl">{{ t.value }}</text>
+        <text :x="t.x" :y="frame.bottom + 26" text-anchor="middle" class="puls-zahl">{{ t.value }}</text>
       </g>
       <line :x1="frame.left" :x2="frame.right" :y1="frame.bottom" :y2="frame.bottom" class="puls-achse" />
       <line :x1="frame.left" :x2="frame.left" :y1="frame.top" :y2="frame.bottom" class="puls-achse" />
-      <text :x="(frame.left + frame.right) / 2" y="334" text-anchor="middle" class="puls-titel">{{ minuteAxis }}</text>
+      <text :x="(frame.left + frame.right) / 2" y="350" text-anchor="middle" class="puls-titel">{{ minuteAxis }}</text>
       <text
         x="14"
         :y="(frame.top + frame.bottom) / 2"
@@ -157,18 +157,18 @@ const ticksX = computed(() => minuteTicks(a.value).map((value) => ({ value, x: x
 
 .puls-zahl {
   fill: var(--page-text);
-  font-size: 14px;
+  font-size: 21px;
 }
 
 .puls-titel {
   fill: var(--page-text);
-  font-size: 15px;
+  font-size: 22px;
   font-weight: 600;
 }
 
 .puls-phase {
   fill: var(--page-text);
-  font-size: 14px;
+  font-size: 21px;
   font-weight: 600;
 }
 
@@ -226,5 +226,28 @@ const ticksX = computed(() => minuteTicks(a.value).map((value) => ({ value, x: x
   border: 1px solid var(--page-border);
   padding: 0.25rem 0.75rem;
   text-align: right;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .puls-linie-a {
+    stroke: #ff9a80;
+  }
+
+  :root:not([data-theme="light"]) .puls-punkt-a {
+    fill: #ff9a80;
+  }
+
+  :root:not([data-theme="light"]) .puls-linie-b {
+    stroke: #8cc8ff;
+  }
+
+  :root:not([data-theme="light"]) .puls-punkt-b {
+    fill: #8cc8ff;
+  }
+
+  :root:not([data-theme="light"]) .puls-band-a,
+  :root:not([data-theme="light"]) .puls-band-b {
+    opacity: 0.18;
+  }
 }
 </style>

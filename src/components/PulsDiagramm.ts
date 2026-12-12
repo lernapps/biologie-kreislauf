@@ -10,7 +10,7 @@ export interface Point {
 }
 
 /** The frame of the diagram inside the viewBox. */
-export const frame = { left: 64, right: 620, top: 24, bottom: 290 } as const;
+export const frame = { left: 88, right: 620, top: 24, bottom: 290 } as const;
 
 /** The limits of the axes: minutes and beats per minute. */
 export interface Axes {

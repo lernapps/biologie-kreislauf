@@ -12,7 +12,7 @@ blocks:
       - type: text
         text: |
           Das Sauerstoff-Teilchen ist aus der Lunge ins Blut gekommen. Dort trifft es das goldbraune **Nährstoff-Teilchen**,
-          das aus Jonas Pausenbrot stammt und im Dünndarm ins Blut gegangen ist. Beide wollen zur Muskelzelle. Nach dieser
+          das aus Jonas Pausenbrot stammt. Jona hat es in der Pause gegessen, und im Dünndarm ist ein Nährstoff daraus ins Blut gegangen. Beide wollen zur Muskelzelle. Nach dieser
           Seite kannst du beschreiben, woraus Blut besteht, und erklären, wie es Nährstoffe, Sauerstoff und
           Kohlenstoffdioxid im Körper transportiert.
       - type: figure
@@ -29,12 +29,11 @@ blocks:
       - type: text
         text: |
           Das Bild zeigt einen kleinen Ausschnitt aus einem Blutgefäß, stark vergrößert. Blut sieht aus der Ferne rot und
-          gleichmäßig aus. Schau genau hin: Wie viele verschiedene Sorten von Teilen kannst du zählen? Du musst nichts
-          eingeben. Die Antwort steht gleich im Text.
+          gleichmäßig aus. Schau genau hin: Was ist rot? Was ist groß und hell mit einem dunklen Fleck in der Mitte? Was ist winzig und orange? Du musst nichts eingeben. Die Antworten stehen gleich im Text.
       - type: labelled-figure
         image: images/blut-bestandteile.svg
         alt: "Ein Ausschnitt aus einem Blutgefäß. 1 Blutplasma, die helle gelbliche Flüssigkeit. 2 rote Blutkörperchen, die vielen eingedellten roten Scheiben. 3 weiße Blutkörperchen, die größeren rundlichen Zellen mit Zellkern. 4 Blutplättchen, die sehr kleinen orangen Teile."
-        caption: "Blut unter dem Mikroskop (gezeichnet). Die Teile sind unterschiedlich groß: Die roten Blutkörperchen sind etwa 7,5 µm groß, das ist weniger als ein Zehntel Millimeter."
+        caption: "Blut unter dem Mikroskop (gezeichnet). Die Teile sind unterschiedlich groß: Die roten Blutkörperchen sind etwa 7,5 µm groß. Ein µm ist ein Tausendstel Millimeter."
         legend: true
         labels:
           - { marker: "1", x: 78, y: 49, text: Blutplasma }
@@ -56,18 +55,15 @@ blocks:
             Wärme, weil sich diese Stoffe in der Flüssigkeit mitnehmen lassen. Dort fährt das Nährstoff-Teilchen mit.
           - **Rote Blutkörperchen:** kleine Scheiben, in der Mitte eingedellt, ohne Zellkern, voll mit **Hämoglobin**, einem
             roten, eisenhaltigen Farbstoff → bringen Sauerstoff aus der Lunge zu allen Zellen, weil sich der Sauerstoff am
-            Hämoglobin festhält. Weil der Zellkern fehlt, ist viel Platz für Hämoglobin, und die Delle macht die Scheibe
-            biegsam, sodass sie auch durch sehr enge Gefäße passt. In einem Tropfen Blut von der Größe eines Stecknadelkopfs
-            sind etwa fünf Millionen rote Blutkörperchen. Das Sauerstoff-Teilchen sitzt auf einem von ihnen.
-          - **Weiße Blutkörperchen:** größer und rundlich, mit Zellkern → schützen den Körper vor Krankheitserregern. Wie die
+            Hämoglobin festhält. Weil der Zellkern fehlt, ist viel Platz für Hämoglobin. Die Delle gibt der Scheibe viel Oberfläche, sodass der Sauerstoff schnell hinein- und hinausgeht, und macht sie biegsam, sodass sie auch durch sehr enge Gefäße passt. In einem Würfelchen Blut mit 1 mm Kantenlänge sind etwa fünf Millionen rote Blutkörperchen. Das Sauerstoff-Teilchen sitzt auf einem von ihnen.
+          - **Weiße Blutkörperchen:** größer und rundlich, mit Zellkern (der Steuerzentrale der Zelle) → schützen den Körper vor Krankheitserregern. Wie die
             Abwehr genau abläuft, gehört nicht in diese App.
           - **Blutplättchen:** sehr kleine Zellbruchstücke → verschließen Wunden, weil sie sich bei einer Verletzung an der
             Wunde zusammenlagern und das Blut dort gerinnt. Es entsteht ein Schorf.
       - type: text
         text: |
           Das Blut ist so ein Lieferdienst. Es nimmt Sauerstoff in der Lunge auf und bringt ihn zu allen Zellen. Es nimmt
-          Nährstoffe im Dünndarm auf und bringt sie auch dorthin. Auf dem Rückweg holt es Kohlenstoffdioxid von den Zellen
-          und bringt es zur Lunge. Dort wird es ausgeatmet. Blut mit viel Sauerstoff ist hellrot, Blut mit weniger
+          Nährstoffe im Dünndarm auf und bringt sie auch dorthin. In den Muskeln gibt es weniger Sauerstoff als im Blut. Darum geht er dort vom Hämoglobin in die Zellen, so wie im Lungenbläschen, nur in die andere Richtung. Auf dem Rückweg holt das Blut Kohlenstoffdioxid von den Zellen und bringt es zur Lunge. Dort wird es ausgeatmet. Blut mit viel Sauerstoff ist hellrot, Blut mit weniger
           Sauerstoff ist dunkler rot. Blut ist nie blau. Adern sehen nur durch die Haut bläulich aus.
       - type: definition
         term: Blutplasma
@@ -75,6 +71,9 @@ blocks:
       - type: definition
         term: Rote Blutkörperchen
         explanation: Rote Blutkörperchen sind eingedellte rote Scheiben im Blut. Sie tragen den Sauerstoff.
+      - type: definition
+        term: Zellkern
+        explanation: Der Zellkern ist der Teil einer Zelle, in dem die Bauanleitung der Zelle steckt. Rote Blutkörperchen haben keinen.
       - type: definition
         term: Hämoglobin
         explanation: Hämoglobin ist der rote, eisenhaltige Farbstoff in den roten Blutkörperchen. Er hält den Sauerstoff fest.
@@ -108,32 +107,32 @@ blocks:
           - machen das Blut flüssig
         explanation: Jeder Teil des Blutes hat seine Aufgabe. Rote tragen Sauerstoff, Plasma die Nährstoffe, Plättchen verschließen Wunden, weiße schützen.
       - type: single-choice
-        id: teilchen-mitfahrt
-        text: "Die zwei kleinen Figuren reisen mit dem Blut. Wo fährt jede mit?"
+        id: sauerstoff-abgabe
+        text: "Im Blut hat das Hämoglobin Sauerstoff festgehalten. In einem Bein-Muskel gibt es den Sauerstoff wieder ab. Warum geht er dort aus dem Blut in die Muskelzellen?"
         options:
-          - text: Beide schwimmen frei in der gelblichen Flüssigkeit zwischen den Blutzellen.
-            correct: false
-            info: Die goldbraune Figur schwimmt in der Flüssigkeit, aber der Sauerstoff hält sich am Hämoglobin der roten Blutkörperchen fest.
-          - text: Beide sitzen auf je einem roten Blutkörperchen und halten sich fest.
-            correct: false
-            info: Nur der Sauerstoff sitzt am Hämoglobin der roten Blutkörperchen. Nährstoffe schwimmen im Plasma.
-          - text: Die blaue sitzt auf einem roten Blutkörperchen, die goldbraune schwimmt.
+          - text: Dort ist weniger davon da als im ankommenden Blut.
             correct: true
-            info: Der Sauerstoff wird am Hämoglobin festgehalten. Nährstoffe fahren in der Flüssigkeit, dem Plasma, mit.
-          - text: Die goldbraune sitzt auf einem Blutplättchen, die blaue schwimmt im Plasma.
+            info: Teilchen gehen im Mittel dorthin, wo weniger von ihnen sind. Die Zellen verbrauchen laufend Sauerstoff.
+          - text: Das Hämoglobin gibt ihn ab, weil es ihn nicht mehr festhalten mag.
             correct: false
-            info: Die Blutplättchen sind für Wunden da. Mit dem Transport haben sie nichts zu tun.
-        explanation: Rote Blutkörperchen tragen den Sauerstoff, das Plasma trägt die Nährstoffe.
+            info: Das Hämoglobin hat keinen Willen. Der Sauerstoff geht, weil er sich dorthin verteilt, wo weniger da ist.
+          - text: Die roten Blutkörperchen platzen in den Muskeln und lassen ihn frei.
+            correct: false
+            info: Die roten Blutkörperchen bleiben ganz und fahren weiter. Sie geben den Sauerstoff nur ab.
+          - text: Das Herz drückt ihn bei einem Schlag mit Kraft in die Zellen.
+            correct: false
+            info: Das Herz pumpt das Blut. Der Sauerstoff geht von selbst durch die dünne Wand in die Zellen.
+        explanation: Sauerstoff geht dorthin, wo weniger davon ist. In den Muskelzellen ist es wenig, weil sie ihn verbrauchen.
       - type: single-choice
         id: hoehe
         text: "Ein Mensch hat zu wenig Hämoglobin im Blut. Er ist schnell müde und bekommt schon bei leichter Anstrengung Atemnot. Wie kommt das?"
         options:
-          - text: Sein Blut kann weniger Sauerstoff zu den Zellen bringen.
-            correct: true
-            info: Das Hämoglobin hält den Sauerstoff fest. Ist weniger da, kommt weniger Sauerstoff in den Muskeln an.
           - text: Seine Lunge nimmt weniger Luft auf als die anderer.
             correct: false
             info: Die Lunge kann normal arbeiten. Es fehlt am Träger im Blut, nicht an der Luft.
+          - text: Sein Blut kann weniger Sauerstoff zu den Zellen bringen.
+            correct: true
+            info: Das Hämoglobin hält den Sauerstoff fest. Ist weniger da, kommt weniger Sauerstoff in den Muskeln an.
           - text: Sein Blut ist zu dünn und läuft deshalb zu schnell durch die Gefäße.
             correct: false
             info: Es geht nicht um Tempo oder Dünne, sondern um den Träger für den Sauerstoff.
@@ -142,27 +141,39 @@ blocks:
             info: Das Kohlenstoffdioxid ist nicht das Problem. Es fehlt Sauerstoff in den Zellen.
         explanation: Ohne genug Hämoglobin trägt das Blut weniger Sauerstoff. Die Muskeln bekommen zu wenig und ermüden schnell.
       - type: single-choice
-        id: schnittwunde
-        text: "Selin schürft sich beim Sport das Knie auf, und es blutet etwas. Nach einigen Minuten hört es von selbst auf. Was ist geschehen?"
+        id: plaettchen-fehlen
+        text: "Ein Kind hat zu wenig Blutplättchen im Blut. Was fällt wahrscheinlich nach einem kleinen Kratzer auf?"
         options:
-          - text: Die roten Blutkörperchen haben die Wunde zugenäht.
+          - text: Es blutet erst später, weil die Gefäßwand dicker wird.
             correct: false
-            info: Rote Blutkörperchen tragen Sauerstoff. Für die Wunde sind die Blutplättchen da.
-          - text: Die weißen Blutkörperchen haben die Wunde verschlossen und gerinnen dabei.
-            correct: false
-            info: Weiße Blutkörperchen schützen vor Keimen. Verschließen und Gerinnen übernehmen die Blutplättchen.
-          - text: Das Blutplasma ist verdunstet, und das Blut ist deshalb weg.
-            correct: false
-            info: Dann bliebe die Wunde offen. Gestillt wird die Blutung durch den Verschluss der Wunde.
-          - text: Blutplättchen lagerten sich an der Wunde an, das Blut gerann dort.
+            info: Die Gefäßwand wird nicht dicker. Wenn Plättchen fehlen, schließt sich die Wunde nur langsam.
+          - text: Es blutet länger als bei anderen, weil sich die Wunde schlechter verschließt.
             correct: true
-            info: Die Plättchen und das geronnene Blut bilden einen Pfropf. Später wird daraus ein Schorf.
-        explanation: Blutplättchen verschließen kleine Wunden, und das Blut gerinnt dort.
-      - type: true-false
-        id: blaues-blut
-        text: "Das Blut in den Adern ist blau, weil es seinen Sauerstoff schon abgegeben hat."
-        answer: false
-        explanation: Blut ist nie blau. Mit weniger Sauerstoff ist es nur dunkler rot. Adern sehen durch die Haut nur bläulich aus.
+            info: Die Plättchen lagern sich an der Wunde zusammen. Fehlen sie, dauert es länger, bis das Blut gerinnt.
+          - text: Es blutet gar nicht, weil weniger Blut da ist.
+            correct: false
+            info: Wunde und Blutmenge hängen nicht so zusammen. Es blutet, aber der Verschluss dauert länger.
+          - text: Die Wunde verheilt schneller, weil die weißen Blutkörperchen allein arbeiten.
+            correct: false
+            info: Die weißen Blutkörperchen schützen vor Keimen. Verschließen können sie die Wunde nicht.
+        explanation: Plättchen verschließen Wunden. Fehlen sie, dauert es länger, bis die Blutung steht.
+      - type: single-choice
+        id: farbe-adern
+        text: "An Selins Handgelenk sehen die Adern bläulich aus. Als eine Ärztin dort Blut abnimmt, ist es dunkelrot. Wie passt das zusammen?"
+        options:
+          - text: Das Blut wird erst rot, wenn es mit Luft in Berührung kommt.
+            correct: false
+            info: Das Blut ist schon im Körper rot, nur dunkler, wenn wenig Sauerstoff darin ist.
+          - text: In den Adern fließt blaues Blut, das beim Herausnehmen rot wird.
+            correct: false
+            info: Blut ist nie blau. Der bläuliche Eindruck kommt aus der Haut und dem Licht.
+          - text: Das Blut ist rot, nur die Haut davor ändert den Eindruck.
+            correct: true
+            info: Blut ist nie blau. Mit wenig Sauerstoff ist es nur dunkler rot. Das Licht, das durch die Haut kommt, lässt die Adern bläulich wirken.
+          - text: Nur das Blut in den Venen ist blau, in den Arterien ist es rot.
+            correct: false
+            info: Auch in den Venen ist das Blut rot, nur dunkler. Blaues Blut gibt es nicht.
+        explanation: Blut ist immer rot, hell mit viel und dunkler mit wenig Sauerstoff. Adern sehen durch die Haut bläulich aus.
   - type: section
     id: ausblick
     title: Wie es weitergeht

@@ -7,8 +7,9 @@ scope: |
 blocks:
   - type: text
     text: |
-      Auf der letzten Seite dieses Kapitels brauchst du den Baustein **Zellatmung**: Ich kann die Zellatmung als
-      Wortgleichung angeben und erklären, wozu Zellen Sauerstoff und Nährstoffe brauchen.
+      Auf der letzten Seite dieses Kapitels brauchst du die **Zellatmung**. Kannst du das schon? Ich kann die Zellatmung als Wortgleichung angeben und erklären, wozu Zellen Sauerstoff und Nährstoffe brauchen.
+
+      Zur Erinnerung: Traubenzucker + Sauerstoff → Kohlenstoffdioxid + Wasser. Dabei wird Energie frei, die die Zelle zum Arbeiten braucht.
   - type: self-test
     question: Wozu braucht eine Muskelzelle Sauerstoff und Nährstoffe?
     options:

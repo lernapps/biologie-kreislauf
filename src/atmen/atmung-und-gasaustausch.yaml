@@ -11,7 +11,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Klasse 6b hat beim Sporttag den Staffellauf gemacht. Mia kommt als Letzte ins Ziel und ist völlig außer Atem.
+          Die Klasse 6b hat beim Sporttag den Staffellauf gemacht. Jona, Selin und Mia sind elf Jahre alt, ihre Lehrerin ist Frau Berg. Mia kommt als Letzte ins Ziel und ist völlig außer Atem.
           Ein kleines blaues **Sauerstoff-Teilchen** schwebt in ihre Richtung. Teilchen sind winzig kleine Stücke eines
           Stoffes. Die kleine Figur zeigt dir, wie solche Stücke reisen. Nach dieser Seite kannst du den Weg der Luft von der
           Nase bis in die Lungenbläschen beschreiben und erklären, wie die Luft in die Lunge kommt.
@@ -61,8 +61,7 @@ blocks:
         text: |
           Die Atemluft nimmt immer denselben Weg. Du siehst ihn im Modell. Zu jedem Teil steht danach: Bau → Aufgabe, weil …
           Die Luft strömt durch Nase oder Mund in die **Luftröhre**. Die Luftröhre teilt sich in zwei **Hauptbronchien**,
-          eine für jeden **Lungenflügel**. Die Hauptbronchien verzweigen sich immer feiner, wie ein Baum, bis die Äste in
-          winzigen **Lungenbläschen** enden. Das sind kleine Blasen mit dünner Wand. „Rechts“ und „links“ meint hier die Seiten des Körpers: Der rechte Lungenflügel
+          eine für jeden **Lungenflügel**. Die Hauptbronchien verzweigen sich in immer feinere **Bronchien**, wie ein Baum, bis die Äste in winzigen **Lungenbläschen** enden. Das sind kleine Blasen mit dünner Wand. „Rechts“ und „links“ meint hier die Seiten des Körpers: Der rechte Lungenflügel
           liegt im Bild auf der linken Seite.
       - type: labelled-figure
         image: images/modell-lunge.png
@@ -93,14 +92,14 @@ blocks:
                 Röhre offen halten. Knorpel ist fest und gibt trotzdem etwas nach, wie dein Ohr. Ein weicher Schlauch würde
                 beim Einatmen zusammenfallen.
               - **Schleim und Flimmerhärchen:** Die Innenwand der Luftröhre und der Bronchien ist feucht und trägt winzige
-                Härchen → Staub und Keime (winzige Lebewesen, die krank machen können) bleiben im zähen Schleim hängen. Die
-                Härchen schlagen alle Richtung Mund, wie ein Fließband, und schieben den Schleim dorthin. Dort wird er
+                Härchen → Staub und Keime (winzige Lebewesen, die krank machen können) bleiben im zähen Schleim hängen. Die Härchen schlagen alle wie Ruder Richtung Mund und schieben den Schleim dorthin, wie ein Fließband. Dort wird er
                 abgehustet oder verschluckt.
               - **Bronchien:** Äste, die sich immer weiter teilen → bringen die Luft zu allen Lungenbläschen, weil viele
                 feine Äste an Millionen Bläschen kommen, ein einziges dickes Rohr nicht.
               - **Lungenflügel:** weiches, schwammiges Gewebe aus Bronchien, Lungenbläschen und Blutgefäßen → bietet Platz
                 für die Bläschen und dehnt sich leicht, weil es voller Luft und Blut ist. Der linke Flügel ist etwas kleiner,
                 weil das Herz Platz braucht. Die Lunge hat keine Muskeln und kann sich nicht von selbst aufblasen.
+              - **Zwerchfell und Rippenmuskeln:** ein flacher Muskel unter der Lunge und Muskeln zwischen den Rippen → machen beim Einatmen den Brustraum größer, weil sie sich zusammenziehen und dabei Zwerchfell und Brustkorb bewegen. Mehr dazu im nächsten Abschnitt.
   - type: section
     id: einatmen
     title: Wie die Luft in die Lunge kommt
@@ -139,6 +138,12 @@ blocks:
       - type: definition
         term: Luftröhre
         explanation: Die Luftröhre ist das Rohr, das die Luft von Mund und Nase zur Lunge führt. Knorpelspangen halten sie offen.
+      - type: definition
+        term: Bronchien
+        explanation: Bronchien sind die feinen Äste der Luftröhre in der Lunge. Sie enden in den Lungenbläschen.
+      - type: definition
+        term: Lungenflügel
+        explanation: Ein Lungenflügel ist eine Hälfte der Lunge. Es gibt einen rechten und einen linken.
       - type: definition
         term: Hauptbronchien
         explanation: Die Hauptbronchien sind die zwei Äste der Luftröhre. Einer führt in den rechten, einer in den linken Lungenflügel.

@@ -128,7 +128,7 @@ Recap: Kapitel 1 `verdauungsorgane` (Darmzotte); Kapitel 2 `verdauungsorgane`, `
 - [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -198,19 +198,19 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite K1 komplett (Ziel, Einstieg, Erklärung mit Lungenbild, Lungenmodell, 3D-Lunge, Merke, vier bis sechs Übungen mit neuem Fall) und dafür: Körperumriss aus #410 kopieren mit Ebene atmung, Sauerstoff-Teilchen, Lungenzeichnungen (Fable), 3D-Lunge, Tabelle Struktur und Funktion der Seite
+- [ ] Musterseite K1 `atmung-und-gasaustausch` komplett (Ziel, Einstieg, Erklärung mit Lungenbild, Lungenmodell, 3D-Lunge, Merke, vier bis sechs Übungen mit neuem Fall) und dafür: Körperumriss aus #410 kopieren mit Ebene atmung, Sauerstoff-Teilchen, Lungenzeichnungen (Fable), 3D-Lunge, Tabelle Struktur und Funktion der Seite
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Wiederholungsseiten je Kapitel (Recap verdauungsorgane; Recap zellatmung) und beider Kapitel mit Selbsteinschätzung, mit Tutor-Regeln und scope
-- [ ] Seite : Erklärung (Rauch, Flimmerhärchen, Teer, Kohlenmonoxid, Nikotin), Schema (Fable), Fall mit Urteil (open-task), Hilfsangebot, Tabelle Struktur und Funktion
-- [ ] Seite : Komponente FlaechenModell, Vergleich Lunge/Darmzotte/Handtuch, Rechenaufgaben mit typischen Fehlwerten, Tabelle Struktur und Funktion
-- [ ] Seite : Blutbestandteile (freies Bild), Teilchen steigen ein, Übungen mit Fall, Ebene kreislauf im Körperumriss (Fable), Tabelle Struktur und Funktion
-- [ ] Seite : 3D-Herz (BodyParts3D, Klappen mit at:), Komponente Herz-Reise, rot/blauer Doppelkreislauf (Fable), Arterie/Vene/Kapillare, Tabelle Struktur und Funktion
-- [ ] Seite : Versuch Puls messen (Anleitung), Komponente PulsDiagramm mit erfundenen Werten, Rückblick, Tabelle Struktur und Funktion
-- [ ] Content-Guide und Nachweise (LICENSE, LICENSE-CONTENT.md, README, Medienübersicht, Modell-Nachweise) abschließen; Ebenen-ids und Farben des Körperumrisses dem Orchestrator melden
+- [ ] Wiederholungsseiten `start` je Kapitel (Recap verdauungsorgane; Recap zellatmung) und `chapter.yaml` beider Kapitel mit Selbsteinschätzung, `app.yaml` mit Tutor-Regeln und scope
+- [ ] Seite `rauchen`: Erklärung (Rauch, Flimmerhärchen, Teer, Kohlenmonoxid, Nikotin), Schema (Fable), Fall mit Urteil (open-task), Hilfsangebot, Tabelle Struktur und Funktion
+- [ ] Seite `oberflaechenvergroesserung`: Komponente FlaechenModell, Vergleich Lunge/Darmzotte/Handtuch, Rechenaufgaben mit typischen Fehlwerten, Tabelle Struktur und Funktion
+- [ ] Seite `blut`: Blutbestandteile (freies Bild), Teilchen steigen ein, Übungen mit Fall, Ebene kreislauf im Körperumriss (Fable), Tabelle Struktur und Funktion
+- [ ] Seite `herz-und-blutkreislauf`: 3D-Herz (BodyParts3D, Klappen mit at:), Komponente Herz-Reise, rot/blauer Doppelkreislauf (Fable), Arterie/Vene/Kapillare, Tabelle Struktur und Funktion
+- [ ] Seite `koerperliche-belastung`: Versuch Puls messen (Anleitung), Komponente PulsDiagramm mit erfundenen Werten, Rückblick, Tabelle Struktur und Funktion
+- [ ] Content-Guide `app-content` und Nachweise (LICENSE, LICENSE-CONTENT.md, README, Medienübersicht, Modell-Nachweise) abschließen; Ebenen-ids und Farben des Körperumrisses dem Orchestrator melden
 - [ ] Eigenschaftsprüfung aller Übungen per Skript (falsche Antworten aus der richtigen abgeleitet, Position der richtigen Option, Länge, Wörter der Frage); Seiten bei 360 und 1280 px; 3D in vier Drehungen und mit CPU-Drosselung; Prüfer Lernende und Fachprüfer über Musterseite und ganze App mit den Fragen aus Nachtrag 4 und 7
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

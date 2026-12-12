@@ -208,11 +208,11 @@ page, which a link. -->
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die übrigen Seiten folgen dem Muster (Teilung in zwei Seiten inklusive). 3D-Lunge: Z-Anatomy prüfen (Lungenflügel mit Lappen, linker kleiner mit Herzbucht); wenn nicht vorhanden, bleibt die Hülle mit Hinweis im Bildtext. Ebenen-ids, Farben, Muster angenommen. Textmenge: Hinweis darf bleiben, lange Erklärungen als Liste Teil: Bau → Aufgabe, weil unter Zwischenüberschriften. Aufgaben nur abhaken, wenn sie wirklich gelaufen sind. Nach der nächsten Seite misst der Fachprüfer die Übungen beider Musterseiten neu.
 - [x] Wiederholungsseiten `start` je Kapitel (Recap verdauungsorgane; Recap zellatmung) und `chapter.yaml` beider Kapitel mit Selbsteinschätzung, `app.yaml` mit Tutor-Regeln und scope
-- [ ] Seite `rauchen`: Erklärung (Rauch, Flimmerhärchen, Teer, Kohlenmonoxid, Nikotin), Schema (Fable), Fall mit Urteil (open-task), Hilfsangebot, Tabelle Struktur und Funktion
-- [ ] Seite `oberflaechenvergroesserung`: Komponente FlaechenModell, Vergleich Lunge/Darmzotte/Handtuch, Rechenaufgaben mit typischen Fehlwerten, Tabelle Struktur und Funktion
-- [ ] Seite `blut`: Blutbestandteile (freies Bild), Teilchen steigen ein, Übungen mit Fall, Ebene kreislauf im Körperumriss (Fable), Tabelle Struktur und Funktion
-- [ ] Seite `herz-und-blutkreislauf`: 3D-Herz (BodyParts3D, Klappen mit at:), Komponente Herz-Reise, rot/blauer Doppelkreislauf (Fable), Arterie/Vene/Kapillare, Tabelle Struktur und Funktion
-- [ ] Seite `koerperliche-belastung`: Versuch Puls messen (Anleitung), Komponente PulsDiagramm mit erfundenen Werten, Rückblick, Tabelle Struktur und Funktion
+- [x] Seite `rauchen`: Erklärung (Rauch, Flimmerhärchen, Teer, Kohlenmonoxid, Nikotin), Schema (Fable), Fall mit Urteil (open-task), Hilfsangebot, Tabelle Struktur und Funktion
+- [x] Seite `oberflaechenvergroesserung`: Komponente FlaechenModell, Vergleich Lunge/Darmzotte/Handtuch, Rechenaufgaben mit typischen Fehlwerten, Tabelle Struktur und Funktion
+- [x] Seite `blut`: Blutbestandteile (freies Bild), Teilchen steigen ein, Übungen mit Fall, Ebene kreislauf im Körperumriss (Fable), Tabelle Struktur und Funktion
+- [x] Seite `herz-und-blutkreislauf`: 3D-Herz (BodyParts3D, Klappen mit at:), Komponente Herz-Reise, rot/blauer Doppelkreislauf (Fable), Arterie/Vene/Kapillare, Tabelle Struktur und Funktion
+- [x] Seite `koerperliche-belastung`: Versuch Puls messen (Anleitung), Komponente PulsDiagramm mit erfundenen Werten, Rückblick, Tabelle Struktur und Funktion
 - [ ] Content-Guide `app-content` und Nachweise (LICENSE, LICENSE-CONTENT.md, README, Medienübersicht, Modell-Nachweise) abschließen; Ebenen-ids und Farben des Körperumrisses dem Orchestrator melden
 - [ ] Eigenschaftsprüfung aller Übungen per Skript (falsche Antworten aus der richtigen abgeleitet, Position der richtigen Option, Länge, Wörter der Frage); Seiten bei 360 und 1280 px; 3D in vier Drehungen und mit CPU-Drosselung; Prüfer Lernende und Fachprüfer über Musterseite und ganze App mit den Fragen aus Nachtrag 4 und 7
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->

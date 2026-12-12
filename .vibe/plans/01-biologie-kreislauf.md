@@ -207,7 +207,7 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die übrigen Seiten folgen dem Muster (Teilung in zwei Seiten inklusive). 3D-Lunge: Z-Anatomy prüfen (Lungenflügel mit Lappen, linker kleiner mit Herzbucht); wenn nicht vorhanden, bleibt die Hülle mit Hinweis im Bildtext. Ebenen-ids, Farben, Muster angenommen. Textmenge: Hinweis darf bleiben, lange Erklärungen als Liste Teil: Bau → Aufgabe, weil unter Zwischenüberschriften. Aufgaben nur abhaken, wenn sie wirklich gelaufen sind. Nach der nächsten Seite misst der Fachprüfer die Übungen beider Musterseiten neu.
-- [ ] Wiederholungsseiten `start` je Kapitel (Recap verdauungsorgane; Recap zellatmung) und `chapter.yaml` beider Kapitel mit Selbsteinschätzung, `app.yaml` mit Tutor-Regeln und scope
+- [x] Wiederholungsseiten `start` je Kapitel (Recap verdauungsorgane; Recap zellatmung) und `chapter.yaml` beider Kapitel mit Selbsteinschätzung, `app.yaml` mit Tutor-Regeln und scope
 - [ ] Seite `rauchen`: Erklärung (Rauch, Flimmerhärchen, Teer, Kohlenmonoxid, Nikotin), Schema (Fable), Fall mit Urteil (open-task), Hilfsangebot, Tabelle Struktur und Funktion
 - [ ] Seite `oberflaechenvergroesserung`: Komponente FlaechenModell, Vergleich Lunge/Darmzotte/Handtuch, Rechenaufgaben mit typischen Fehlwerten, Tabelle Struktur und Funktion
 - [ ] Seite `blut`: Blutbestandteile (freies Bild), Teilchen steigen ein, Übungen mit Fall, Ebene kreislauf im Körperumriss (Fable), Tabelle Struktur und Funktion

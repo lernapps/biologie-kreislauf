@@ -188,3 +188,13 @@ blocks:
         text: |
           Selin lächelt: Die Lunge ist klein, aber ihre Wand ist riesig. Das Sauerstoff-Teilchen ist im Blut angekommen.
           Im nächsten Kapitel reist es weiter, und es trifft ein anderes Teilchen.
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: |
+          Du hast Mias Atemzug vom Mund bis ins Blut verfolgt. Du kannst jetzt:
+          - den Weg der Luft bis in die Lungenbläschen beschreiben und erklären, wie Sauerstoff ins Blut kommt,
+          - sagen, was Rauch in Lunge und Kreislauf anrichtet,
+          - erklären, warum Lunge und Darm viel Oberfläche auf wenig Raum haben.

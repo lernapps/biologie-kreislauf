@@ -5,3 +5,22 @@ summary: |
   Sauerstoff-Teilchen durch Mund, Luftröhre und Bronchien bis in die Lungenbläschen, erfährst, was Rauch dort anrichtet,
   und siehst, warum Lunge und Darm so viel Oberfläche auf so wenig Raum haben.
 pages: [start, atmung-und-gasaustausch, gasaustausch, rauchen, oberflaechenvergroesserung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /atmen/atmung-und-gasaustausch/#lunge-benennen
+        - /atmen/atmung-und-gasaustausch/#erdnuss
+        - /atmen/atmung-und-gasaustausch/#zwerchfell-gelaehmt
+    - exercises:
+        - /atmen/gasaustausch/#aufgenommen
+        - /atmen/gasaustausch/#tuete-deuten
+        - /atmen/gasaustausch/#fluessigkeit
+    - exercises:
+        - /atmen/rauchen/#husten
+        - /atmen/rauchen/#staffellauf
+        - /atmen/rauchen/#filter
+    - exercises:
+        - /atmen/oberflaechenvergroesserung/#wuerfel-teilen
+        - /atmen/oberflaechenvergroesserung/#wuerfel-teilen
+        - /atmen/oberflaechenvergroesserung/#darm-glatt
+        - /atmen/oberflaechenvergroesserung/#lunge-darm

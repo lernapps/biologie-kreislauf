@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -91,9 +91,10 @@ Recap: Kapitel 1 `verdauungsorgane` (Darmzotte); Kapitel 2 `verdauungsorgane`, `
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, weiter. Herz: Kammern, Vorhöfe, große Gefäße aus BodyParts3D; Klappen als leere Knoten mit at: im Modell; Herz und Lunge in vier Drehungen prüfen, Inneres erkennbar (aufgeschnitten oder halbdurchsichtig). Zahlen mit etwa und Beleg; Ruhepuls mit zweiter Fachquelle prüfen, sonst etwa 70 bis 110. Rauchen sachlich, Schema statt Foto, Fall mit eigenem Urteil, rauchfrei-info.de darf genannt werden. Lizenz jeder Datei auf der Commons-Seite prüfen (Web-Fetch-Agent); Gefäßbild ohne englische Beschriftung.
 
 ### Answers
 
@@ -119,12 +120,12 @@ Recap: Kapitel 1 `verdauungsorgane` (Darmzotte); Kapitel 2 `verdauungsorgane`, `
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
 - [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
@@ -141,6 +142,43 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
+
+**Aufbau und Dateien.** `src/app.yaml` (format 2, strand `biologie/mensch`, `scope`, Tutor-Regeln zu Rauchen und Körper), `src/atmen/` (`chapter.yaml`, `start.yaml` recap, `atmung-und-gasaustausch.yaml`, `rauchen.yaml`, `oberflaechenvergroesserung.yaml`), `src/blut-und-kreislauf/` (`chapter.yaml`, `start.yaml` recap, `blut.yaml`, `herz-und-blutkreislauf.yaml`, `koerperliche-belastung.yaml`), `src/components/`, `src/data/`, `src/images/`, `src/models/`. Feste Abschnitt-ids: `ziel`, `einstieg`, `erklaerung`, optional `versuch`, `merke`, `uebung`, `rueckblick` auf der letzten Seite eines Kapitels. Selbsteinschätzung je Kapitel in `chapter.yaml`.
+
+**Geschichte.** Der Sporttag der Klasse 6b geht weiter (Jona, Selin, Mia, Frau Berg; Nährstoff-Teilchen aus #410). Neu: das Sauerstoff-Teilchen (gleiche Figurenart: Kopf, runder Körper, kein Hals; blau-weißes Bläschen mit Gesicht). Kapitel 1: Nach dem Staffellauf ist Mia außer Atem; das Sauerstoff-Teilchen reist mit der Atemluft in ihre Lunge. Kapitel 2: Beide Teilchen steigen ins Blut und kommen in der Muskelzelle im Bein an; der Sporttag endet mit der Pulsmessung. Rauchen: ein erfundener Fall (Jonas Onkel will aufhören, Frau Berg erklärt die Folgen), niemand aus der Klasse raucht, keine Übung fragt nach eigenem Verhalten.
+
+**Wiederkehrende Bilder.** Körperumriss mit Ebene `atmung` (Lunge, Luftröhre, Bronchien) auf Seite 1, Ebene `kreislauf` (Herz, große Gefäße) ab Seite Blut; wächst von Seite zu Seite und zeigt auf der letzten Seite beide Ebenen mit Lage von Lunge, Herz und Muskel. Die Reise der Teilchen wächst von der Lunge (K1) bis zur Muskelzelle (K2).
+
+**Engagement je Seite** (1 Einstieg · 2 Wechsel · 3 Lohn · 4 Geschichte):
+- Recap K1 `start` (`verdauungsorgane`): kurze Selbstprüfung (Weg der Nahrung, Darmzotte im Bild), keine neue Sache, höchstens zwei Übungen.
+- `atmung-und-gasaustausch`: 1 Hand auf den Brustkorb legen, beim Ein- und Ausatmen beobachten, ohne Erklärung; 2 Bild, Lesen, Lungenmodell bedienen, 3D-Lunge drehen, Luftzahlen deuten; 3 „Du kannst Mias Atemzug erklären“; 4 Mia außer Atem, Sauerstoff-Teilchen tritt ein.
+- `rauchen`: 1 Fall: Jonas Onkel hustet morgens; Bild der Bronchien mit Flimmerhärchen; 2 Schema Gesund/mit Rauch (Zeichnung), Wirkungskette, Urteil am Fall; 3 eigene Abwägung mit Gründen; 4 Frau Berg erklärt dem Sauerstoff-Teilchen, warum der Weg versperrt ist.
+- `oberflaechenvergroesserung`: 1 Papier flach und zerknüllt ausprobieren; 2 Würfel-Teilung (Zahlen), Vergleichsbild Lunge/Darmzotte/Handtuch; 3 „Du kannst erklären, warum Lunge und Darm viel Fläche haben“; 4 das Sauerstoff-Teilchen findet auf kleiner Fläche kaum Platz, auf großer viele Wege.
+- Recap K2 `start` (`zellatmung`): nur „wofür braucht die Muskelzelle Sauerstoff“ (Energie aus Nährstoffen), keine Wortgleichung über das Minimum der Karte hinaus; höchstens zwei Übungen.
+- `blut`: 1 Bild eines Blutausstrichs/Zeichnung: Was schwimmt im Blut?; 2 Zeichnung mit Markern, Tabelle Bestandteil | Aufgabe, Teilchen steigen ein; 3 „Du kannst sagen, was das Blut trägt“; 4 beide Teilchen steigen ein.
+- `herz-und-blutkreislauf`: 1 Faust zeigen: so groß ist das Herz; Puls an der Hand fühlen (nur fühlen, Erklärung später); 2 Herz im Schnitt, 3D-Herz, Komponente Herz-Reise, Kreislauf-Schema; 3 „Du kannst den Weg des Blutes erzählen“; 4 die Teilchen fahren durch beide Schleifen.
+- `koerperliche-belastung`: 1 Versuch zum Mitmachen (Puls in Ruhe und nach 20 Hüpfern zählen); 2 Diagramm mit erfundenen Werten (Komponente), Kette Ursache → Wirkung; 3 Rückblick auf beide Kapitel; 4 das Sauerstoff-Teilchen erreicht die Muskelzelle, Sporttag endet.
+
+**Muster (Übungen).** Kurz je Muster: Name · Kompetenz · Form · Beispiel · Daten.
+- Teile benennen · alle Seiten mit Bild · `labelled-figure` (Legende bei der Erklärung) und `matching` mit `pairsFrom: material`, `legend: false`.
+- Bau → Funktion → Grund (Struktur und Funktion) · alle Seiten · `matching` und `single-choice` mit **neuem Fall** (Beispiele: Luftröhre ohne Knorpelspangen; Vene ohne Klappen; roter Blutkörperchen kleiner und ohne Delle; Herz mit Loch in der Scheidewand).
+- Daten deuten · `atmung` (Einatem-/Ausatemluft), `rauchen` (Atemwegswerte von erfundenen Kindern ohne Bezug auf Verhalten: z. B. Kohlenmonoxid-Werte als Tabelle), `belastung` (Pulsdiagramm) · `single-choice`/`multiple-choice` mit Tabelle als `material`.
+- Rechnen mit typischen Fehlwerten · `oberflaechenvergroesserung` (Würfel), `belastung` (Puls aus 15 s × 4; Fehler: × 2, nicht multipliziert; Atemzüge je Minute) · `number`/`generated` mit `mistakes`.
+- Fehler finden / Fehlvorstellung · `true-false` mit Grund (Arterie = sauerstoffreich; Herz links; Blut in Venen blau; Ausatemluft enthält keinen Sauerstoff; Filter machen Rauchen harmlos; große Fläche = großes Organ).
+- Reihenfolge · Weg der Luft, Weg des Blutes, Kette bei Belastung · `ordering` (`# ordering+`: Bilder und Gruppen später).
+- Urteilen am Fall · `rauchen` · `open-task` mit „Fakt oder Wertung“ und „dafür oder dagegen“; die Fakten kommen aus dem Modell der Seite.
+- Komponenten (je ≤ 20 kB gzip, nur `vue` und Runtime, Herkunft im Dateikopf, Test, statische Form für Leser ohne JavaScript; kein Block kann sie ausdrücken): `Koerperumriss` (kopiert aus #410, neue Ebenen), `Lungenmodell` (Zwerchfell-Regler: Brustraum, Druck, Ballon; zeigt, wo das Modell nicht passt), `TeilchenReise` (kopiert aus #410, Stationen Lunge → Herz → Körper → Muskelzelle; Variante Sauerstoff-Teilchen), `FlaechenModell` (Würfel teilen, Fläche und Volumen), `PulsDiagramm` (Kurve aus erfundenen Messwerten, Punkte ablesen).
+- Versuche (Anleitung, Box `note`): Brustkorb und Atemzüge zählen, Lungenmodell aus Flasche und Ballons, Puls messen in Ruhe und nach Bewegung (Sicherheit: nur leichte Bewegung, wer sich unwohl fühlt, hört auf, kein Wettbewerb, niemand muss seine Werte nennen); keine Daten echter Kinder; keine Tierteile.
+
+**Struktur und Funktion (Nachtrag 7).** Tabelle `.vibe/research/struktur-funktion.md`, je Seite, vor dem Bau der Übungen gefüllt (Teil | Bau | Funktion | Grund | Stelle | Übung); Teile: Luftröhre (Knorpelspangen), Flimmerhärchen und Schleim, Bronchien, Lungenbläschen, Zwerchfell, Rippen, Lungenfell nur genannt; Plasma, rote Blutkörperchen, weiße (nur Abwehr, Verweis #414), Blutplättchen; Herz (Herzmuskel, Vorhöfe, Kammern, Scheidewand, Segel- und Taschenklappen, linke Wand dicker), Arterie, Vene (Klappen), Kapillare. Jede Seite: Text erklärt, dann Übungen; eine Übung je Seite an neuem Fall.
+
+**Bilder.** Vorhandenes zuerst (siehe `.vibe/research/bilderliste.md`): Lunge (`Lungs_diagram_simple.svg`), Alveolen, Blutbestandteile (CC0), Herz (`Heart_diagram-de.svg`, gekürzt), Venenklappe, Darmzotte (Servier), Romanesco/Blumenkohl; Gefäße (Kelvinsong) nur ohne englische Beschriftung. Lizenz jeder Datei vor dem Einbau auf der Commons-Seite prüfen (Web-Fetch-Agent, eine Datei nach der anderen). Fable zeichnet: Ebenen Atmung und Kreislauf im Körperumriss, Sauerstoff-Teilchen und Szenen, Gasaustausch in der Alveole, Lungenmodell Ein/Ausatmen, Raucherlunge-Schema (sachlich), Handtuch/Papier, rot/blauer Doppelkreislauf, Pulstasten (Handgelenk, Zeichnung ohne Person). 3D (Fable bearbeitet BodyParts3D): `herz.glb` (Kammern, Vorhöfe, große Gefäße, Marker für Klappen mit `at:` an leeren Knoten, Vorderwand halb durchsichtig oder aufgeschnitten), `lunge.glb` (Lungenflügel, Luftröhre, Bronchien). Poster = Rendering der ersten Ansicht (Nachtrag 6); je Modell vier Drehungen prüfen. Nachweis `src/models/<name>.yaml` (Lizenz laut Archivseite CC BY 4.0, Bearbeitung CC BY-SA 4.0).
+
+**Wie ein späterer Agent ein Kapitel ergänzt:** Kompetenz aus der Karte, Seite nach Abschnittsfolge oben, Tabelle Struktur und Funktion ergänzen, Übungen nach den Mustern, Körperumriss um eine Ebene erweitern (siehe Figures im Content guide), Prüfungen wie im Content guide.
+
+**Figuren, Modelle, Komponenten: Lernhandlung.** Lungenbild (`labelled-figure`): Lernende suchen die Stationen des Luftwegs und lesen Bau und Aufgabe in der Legende; Lungenmodell: sie ziehen die Gummihaut nach unten und sehen, wie der Ballon größer wird und Luft einströmt; das Modell zeigt nicht Rippen und nicht den Unterdruck genau (steht im Text). Alveolen-Zeichnung: sie verfolgen mit Pfeilen Sauerstoff ins Blut und Kohlenstoffdioxid in die Luft. Flächen-Würfel: sie teilen den Würfel und lesen Fläche und Volumen ab. 3D-Herz und 3D-Lunge: drehen, Teile ausblenden, Marker lesen; Poster = erste Ansicht. Herz-Reise: sie schicken das Teilchen Station für Station und beantworten, was dort geschieht. Pulsdiagramm: sie lesen Ruhe, Spitze und Erholung ab. Alle Bilder: Beschriftung über Marker/Legende, kein Text im SVG.
+
+**Voraussetzungen, die die App nicht übt:** Kapitel 1: `verdauungsorgane` (für `oberflaechenvergroesserung`; Recap-Seite `start` am Kapitelanfang). Kapitel 2: `zellatmung` (für `koerperliche-belastung`; Recap-Seite am Kapitelanfang). Alles andere ist in der App geübt.
 
 ## Code
 
@@ -160,12 +198,21 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite K1 komplett (Ziel, Einstieg, Erklärung mit Lungenbild, Lungenmodell, 3D-Lunge, Merke, vier bis sechs Übungen mit neuem Fall) und dafür: Körperumriss aus #410 kopieren mit Ebene atmung, Sauerstoff-Teilchen, Lungenzeichnungen (Fable), 3D-Lunge, Tabelle Struktur und Funktion der Seite
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Wiederholungsseiten je Kapitel (Recap verdauungsorgane; Recap zellatmung) und beider Kapitel mit Selbsteinschätzung, mit Tutor-Regeln und scope
+- [ ] Seite : Erklärung (Rauch, Flimmerhärchen, Teer, Kohlenmonoxid, Nikotin), Schema (Fable), Fall mit Urteil (open-task), Hilfsangebot, Tabelle Struktur und Funktion
+- [ ] Seite : Komponente FlaechenModell, Vergleich Lunge/Darmzotte/Handtuch, Rechenaufgaben mit typischen Fehlwerten, Tabelle Struktur und Funktion
+- [ ] Seite : Blutbestandteile (freies Bild), Teilchen steigen ein, Übungen mit Fall, Ebene kreislauf im Körperumriss (Fable), Tabelle Struktur und Funktion
+- [ ] Seite : 3D-Herz (BodyParts3D, Klappen mit at:), Komponente Herz-Reise, rot/blauer Doppelkreislauf (Fable), Arterie/Vene/Kapillare, Tabelle Struktur und Funktion
+- [ ] Seite : Versuch Puls messen (Anleitung), Komponente PulsDiagramm mit erfundenen Werten, Rückblick, Tabelle Struktur und Funktion
+- [ ] Content-Guide und Nachweise (LICENSE, LICENSE-CONTENT.md, README, Medienübersicht, Modell-Nachweise) abschließen; Ebenen-ids und Farben des Körperumrisses dem Orchestrator melden
+- [ ] Eigenschaftsprüfung aller Übungen per Skript (falsche Antworten aus der richtigen abgeleitet, Position der richtigen Option, Länge, Wörter der Frage); Seiten bei 360 und 1280 px; 3D in vier Drehungen und mit CPU-Drosselung; Prüfer Lernende und Fachprüfer über Musterseite und ganze App mit den Fragen aus Nachtrag 4 und 7
+<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

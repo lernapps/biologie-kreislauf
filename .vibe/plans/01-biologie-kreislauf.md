@@ -203,7 +203,7 @@ page, which a link. -->
 - [x] Musterseite K1 `atmung-und-gasaustausch` komplett (Ziel, Einstieg, Erklärung mit Lungenbild, Lungenmodell, 3D-Lunge, Merke, vier bis sechs Übungen mit neuem Fall) und dafür: Körperumriss aus #410 kopieren mit Ebene atmung, Sauerstoff-Teilchen, Lungenzeichnungen (Fable), 3D-Lunge, Tabelle Struktur und Funktion der Seite
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Wiederholungsseiten `start` je Kapitel (Recap verdauungsorgane; Recap zellatmung) und `chapter.yaml` beider Kapitel mit Selbsteinschätzung, `app.yaml` mit Tutor-Regeln und scope

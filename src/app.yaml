@@ -27,6 +27,12 @@ sources:
     url: https://www.dkfz.de/de/rauchertelefon/download/FzR_Nikotin.pdf
   - title: BIÖG, Rauchfrei-Info
     url: https://www.rauchfrei-info.de/
+  - title: Wikipedia, Erythrozyt (nur Fakten zu Form und Zellkern)
+    url: https://de.wikipedia.org/wiki/Erythrozyt
+  - title: DocCheck Flexikon, Erythrozyt
+    url: https://flexikon.doccheck.com/de/Erythrozyt
+  - title: DAK, Nikotin
+    url: https://www.dak.de/dak/gesundheit/psychische-gesundheit/sucht/tabak-und-nikotin/nikotin-wirkung-folgen-gefahren_155428
 scope:
   text: |
     Die App führt in die Atmung, das Blut, das Herz und den Kreislauf des Menschen ein. Sie erklärt den Weg der Atemluft bis

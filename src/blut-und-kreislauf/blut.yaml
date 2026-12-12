@@ -12,7 +12,7 @@ blocks:
       - type: text
         text: |
           Das Sauerstoff-Teilchen ist aus der Lunge ins Blut gekommen. Dort trifft es das goldbraune **Nährstoff-Teilchen**,
-          das aus Jonas Pausenbrot stammt. Jona hat es in der Pause gegessen, und im Dünndarm ist ein Nährstoff daraus ins Blut gegangen. Beide wollen zur Muskelzelle. Nach dieser
+          das aus Jonas Pausenbrot stammt. Jona hat Mia in der Pause ein Stück abgegeben, und im Dünndarm ist ein Nährstoff daraus in Mias Blut gegangen. Beide reisen zur Muskelzelle. Nach dieser
           Seite kannst du beschreiben, woraus Blut besteht, und erklären, wie es Nährstoffe, Sauerstoff und
           Kohlenstoffdioxid im Körper transportiert.
       - type: figure
@@ -64,7 +64,7 @@ blocks:
         text: |
           Das Blut ist so ein Lieferdienst. Es nimmt Sauerstoff in der Lunge auf und bringt ihn zu allen Zellen. Es nimmt
           Nährstoffe im Dünndarm auf und bringt sie auch dorthin. In den Muskeln gibt es weniger Sauerstoff als im Blut. Darum geht er dort vom Hämoglobin in die Zellen, so wie im Lungenbläschen, nur in die andere Richtung. Auf dem Rückweg holt das Blut Kohlenstoffdioxid von den Zellen und bringt es zur Lunge. Dort wird es ausgeatmet. Blut mit viel Sauerstoff ist hellrot, Blut mit weniger
-          Sauerstoff ist dunkler rot. Blut ist nie blau. Adern sehen nur durch die Haut bläulich aus.
+          Sauerstoff ist dunkler rot. Blut ist nie blau. In Schaubildern malt man Blut mit wenig Sauerstoff oft blauviolett, das ist nur ein Zeichen. Adern sehen nur durch die Haut bläulich aus.
       - type: definition
         term: Blutplasma
         explanation: Das Blutplasma ist die gelbliche Flüssigkeit im Blut, vor allem Wasser. In ihr schwimmen die Blutzellen.
@@ -74,6 +74,9 @@ blocks:
       - type: definition
         term: Zellkern
         explanation: Der Zellkern ist der Teil einer Zelle, in dem die Bauanleitung der Zelle steckt. Rote Blutkörperchen haben keinen.
+      - type: definition
+        term: Weiße Blutkörperchen
+        explanation: Weiße Blutkörperchen sind größere Blutzellen mit Zellkern. Sie schützen den Körper vor Krankheitserregern.
       - type: definition
         term: Hämoglobin
         explanation: Hämoglobin ist der rote, eisenhaltige Farbstoff in den roten Blutkörperchen. Er hält den Sauerstoff fest.

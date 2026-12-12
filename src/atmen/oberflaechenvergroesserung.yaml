@@ -27,7 +27,7 @@ blocks:
       - type: figure
         image: images/papier-flaeche.svg
         alt: Zwei gleiche Schachteln. In der linken liegt ein Blatt Papier flach, in der rechten ein zerknülltes Blatt. Darunter zeigen zwei gleich große Rechtecke, dass es dasselbe Blatt ist.
-        caption: Dasselbe Blatt in zwei gleichen Schachteln, von der Seite gesehen. Links liegt es flach und ist nur ein dünner Strich, rechts ist es zerknüllt. Schau, wie viel Platz es jeweils braucht.
+        caption: Dasselbe Blatt in zwei gleichen Schachteln, von der Seite gesehen. Links liegt es flach und ist nur ein dünner Strich, rechts ist es zerknüllt. Unten zeigt das Gleichheitszeichen, dass es dieselbe Papierfläche ist. Schau, wie viel Platz es jeweils braucht.
         source: eigene Zeichnung
         author: Oliver Jägle
         licence: CC-BY-SA-4.0
@@ -114,7 +114,7 @@ blocks:
           - left: Dünndarm
             right: Falten mit winzigen Fingern in der Innenwand
           - left: Zerknülltes Papier
-            right: viel Fläche in einer kleinen Schachtel
+            right: dasselbe Blatt braucht zerknüllt weniger Platz
         distractors:
           - eine glatte, harte Wand ohne Falten
         explanation: Blasen, Finger und Falten sind verschiedene Wege zum selben Ziel, viel Fläche auf wenig Raum.

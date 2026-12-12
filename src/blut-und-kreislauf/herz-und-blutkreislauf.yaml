@@ -53,7 +53,7 @@ blocks:
           Körpers: Die rechte Herzhälfte liegt im Bild links.
       - type: labelled-figure
         image: images/modell-herz.png
-        alt: "Das Herz von vorn, die Wand durchsichtig. 1 Rechter Vorhof, im Bild links oben, violett. 2 Rechte Kammer, im Bild links unten, dunkelviolett. 3 Linker Vorhof, rötlich, nur klein hinter dem Lungenarterienstamm zu sehen. 4 Linke Kammer, rot, im Bild rechts. 5 Aorta, der rote Bogen oben. 6 Lungenarterie, der blauviolette Stamm. 7 Lungenvenen, rote Äste rechts. 8 Obere Hohlvene, violett, links oben. 9 Untere Hohlvene, unten links. 10 Segelklappe rechts. 11 Segelklappe links. 12 Taschenklappe der Lungenarterie. 13 Taschenklappe der Aorta."
+        alt: "Das Herz von vorn, die Wand durchsichtig. 1 Rechter Vorhof, im Bild links oben, violett. 2 Rechte Kammer, im Bild links unten, dunkelviolett. 3 Linker Vorhof, rötlich, nur klein hinter dem Lungenarterienstamm zu sehen. 4 Linke Kammer, rot, im Bild rechts. 5 Aorta, der rote Bogen oben. 6 Lungenarterie, der blauviolette Stamm. 7 Lungenvenen, rote Äste rechts. 8 Hohlvene, violett, links oben. 9 Segelklappe rechts. 10 Segelklappe links. 11 Taschenklappe der Lungenarterie. 12 Taschenklappe der Aorta."
         caption: "Das Herz im Modell. Die Farben zeigen nur, was zusammengehört: Rot steht für Blut mit viel Sauerstoff, Blauviolett für Blut mit wenig. Echtes Blut ist nie blau. Die Wand ist durchsichtig, die Klappen sind cremefarben."
         legend: true
         model: models/herz.glb
@@ -65,10 +65,9 @@ blocks:
           - { marker: "5", x: 49.7, y: 19.2, text: Aorta, node: Aorta }
           - { marker: "6", x: 55.5, y: 36.2, text: Lungenarterie, node: Lungenarterie }
           - { marker: "7", x: 68.5, y: 48.4, text: Lungenvenen, node: Lungenvenen }
-          - { marker: "8", x: 40.1, y: 21.4, text: Obere Hohlvene, node: Obere_Hohlvene }
-          - { marker: "9", x: 41, y: 82.5, text: Untere Hohlvene, node: Untere_Hohlvene }
+          - { marker: "8", x: 40.1, y: 21.4, text: Hohlvene, node: Obere_Hohlvene }
           - {
-              marker: "10",
+              marker: "9",
               x: 45.7,
               y: 55.7,
               text: Segelklappe rechts,
@@ -76,7 +75,7 @@ blocks:
               at: Punkt_Segelklappe_rechts,
             }
           - {
-              marker: "11",
+              marker: "10",
               x: 58.7,
               y: 54,
               text: Segelklappe links,
@@ -84,7 +83,7 @@ blocks:
               at: Punkt_Segelklappe_links,
             }
           - {
-              marker: "12",
+              marker: "11",
               x: 55.5,
               y: 44.3,
               text: Taschenklappe Lungenarterie,
@@ -92,7 +91,7 @@ blocks:
               at: Punkt_Taschenklappe_Lungenarterie,
             }
           - {
-              marker: "13",
+              marker: "12",
               x: 49.3,
               y: 50.1,
               text: Taschenklappe Aorta,
@@ -136,6 +135,12 @@ blocks:
       - type: definition
         term: Scheidewand
         explanation: Die Scheidewand ist die Wand mitten im Herzen. Sie trennt die rechte von der linken Hälfte.
+      - type: definition
+        term: Herzmuskel
+        explanation: Der Herzmuskel ist die Muskelwand des Herzens. Er zieht sich zusammen und pumpt so das Blut.
+      - type: definition
+        term: Segelklappe und Taschenklappe
+        explanation: Segelklappen liegen zwischen Vorhof und Kammer, Taschenklappen zwischen Kammer und Arterie. Beide lassen das Blut nur in eine Richtung fließen.
       - type: definition
         term: Aorta
         explanation: Die Aorta ist die größte Arterie. Sie führt das Blut aus der linken Kammer in den Körper.

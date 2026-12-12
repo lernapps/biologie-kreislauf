@@ -30,7 +30,7 @@ blocks:
         legend: true
         labels:
           - { marker: "1", x: 51.3, y: 40.5, text: Lungenbläschen }
-          - { marker: "2", x: 79.7, y: 72.1, text: Kapillare }
+          - { marker: "2", x: 37.5, y: 38, text: Kapillare }
           - { marker: "3", x: 52.2, y: 57, text: Sauerstoff-Teilchen }
           - { marker: "4", x: 33.4, y: 56.5, text: Kohlenstoffdioxid-Teilchen }
         source: eigene Zeichnung

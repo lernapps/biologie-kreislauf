@@ -23,4 +23,4 @@ blocks:
         correct: false
         info: Die Zelle verbraucht beides laufend. Darum muss das Blut immer neuen Nachschub bringen.
     right: Richtig. Daran knüpft die letzte Seite an.
-    wrong: Lies noch einmal, was die Zelle mit Sauerstoff und Nährstoffen macht.
+    wrong: Lies noch einmal die Erinnerung auf dieser Seite, was die Zelle mit Sauerstoff und Nährstoffen macht.

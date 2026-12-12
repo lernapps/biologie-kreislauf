@@ -91,6 +91,15 @@ blocks:
         term: Arterie
         explanation: Eine Arterie ist ein Blutgefäß, das Blut vom Herzen wegführt. Es sagt nichts darüber, wie viel Sauerstoff das Blut hat.
       - type: definition
+        term: Hohlvene
+        explanation: Die Hohlvene ist die große Vene, die das Blut vom Körper zum rechten Vorhof bringt.
+      - type: definition
+        term: Lungenarterie
+        explanation: Die Lungenarterie führt das Blut aus der rechten Kammer zur Lunge.
+      - type: definition
+        term: Lungenvene
+        explanation: Die Lungenvenen bringen das Blut mit viel Sauerstoff von der Lunge zum linken Vorhof.
+      - type: definition
         term: Vene
         explanation: Eine Vene ist ein Blutgefäß, das Blut zum Herzen hinführt. Venen haben Klappen.
       - type: definition

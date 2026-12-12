@@ -13,7 +13,7 @@ blocks:
         text: |
           Zum Schluss des Sporttags setzen sich die Kinder auf die Bank. Frau Berg hat eine Stoppuhr und sagt: „Fühlt euren
           Puls, und dann hüpfen wir und fühlen noch einmal.“ Das Sauerstoff-Teilchen schaut von Mias Schulter zu. So haben wir es gezeichnet, damit du es siehst. In Wirklichkeit reist es im Blut.
-          Nach dieser Seite kannst du Puls und Atemfrequenz in Ruhe und bei Anstrengung messen und erklären, warum sie sich
+          Nach dieser Seite kannst du Puls und Atemfrequenz (die Atemzüge pro Minute) in Ruhe und bei Anstrengung messen und erklären, warum sie sich
           ändern. Dafür brauchst du, was Blut und Herz tun, und wozu die Zellen Sauerstoff und Nährstoffe brauchen.
       - type: figure
         image: images/klasse-6b-puls.svg
@@ -32,13 +32,13 @@ blocks:
           - type: text
             text: |
               **Vermutung:** Was geschieht mit deinem Puls und deiner Atmung, wenn du dich anstrengst? Schreib sie auf.
-              **Variable:** die Anstrengung. **Kontrolle:** die Messung in Ruhe, bevor du dich bewegst.
+              **Variable:** das, was du änderst, hier die Anstrengung. **Kontrolle:** die Messung ohne diese Änderung, hier in Ruhe, bevor du dich bewegst.
 
               1. Setz dich ruhig hin, mindestens zwei Minuten. Leg Zeige- und Mittelfinger auf die Innenseite des
                  Handgelenks, unter dem Daumen. Nimm nicht den Daumen selbst, in ihm spürst du den eigenen Puls.
               2. Zähle 15 Sekunden lang die Schläge und rechne mal 4. Das ist dein Puls in Ruhe. Zähle dann in 30 Sekunden
                  deine Atemzüge und rechne mal 2.
-              3. Hüpfe oder laufe etwa eine Minute locker auf der Stelle. Miss danach sofort wieder.
+              3. Hüpfe oder laufe etwa zwei Minuten locker auf der Stelle. Miss danach sofort wieder.
               4. Schreib das **Ergebnis** auf. Miss noch ein paar Mal, bis dein Puls wieder wie am Anfang ist.
 
               Sicherheit: Bewege dich nur leicht und nur so, wie die Lehrkraft es sagt. Wem schwindelig wird, der hört auf und
@@ -103,6 +103,12 @@ blocks:
       - type: definition
         term: Atemfrequenz
         explanation: Die Atemfrequenz ist die Zahl der Atemzüge pro Minute.
+      - type: definition
+        term: Variable
+        explanation: Die Variable ist das, was man bei einem Versuch ändert, zum Beispiel die Anstrengung.
+      - type: definition
+        term: Kontrolle
+        explanation: Die Kontrolle ist die Messung ohne die Änderung. Mit ihr vergleicht man das Ergebnis.
       - type: definition
         term: Belastung
         explanation: Eine Belastung ist eine Anstrengung des Körpers, zum Beispiel beim Laufen oder Hüpfen.
@@ -224,7 +230,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Das Sauerstoff-Teilchen hat es geschafft: Es ist in einer Muskelzelle in Mias Bein angekommen und trifft dort das Nährstoff-Teilchen. Mit dem Sauerstoff holt die Zelle Energie aus dem Nährstoff. Du hast den Weg von der Atmung bis zur Muskelzelle begleitet. Du kannst jetzt:
+          Das Sauerstoff-Teilchen hat es geschafft: Es ist in einer Muskelzelle in Mias Bein angekommen, und das Nährstoff-Teilchen ist auch da. Mit dem Sauerstoff holt die Zelle Energie aus dem Nährstoff. Du hast den Weg von der Atmung bis zur Muskelzelle begleitet. Du kannst jetzt:
           - den Weg der Luft bis in die Lungenbläschen beschreiben und den Gasaustausch erklären,
           - erklären, warum Rauch Lunge und Kreislauf schadet,
           - erklären, warum Lunge und Darm viel Oberfläche auf wenig Raum haben,

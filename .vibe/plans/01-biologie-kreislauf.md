@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 1
 failedChecks: { checks-pass: 6 }
 ---
@@ -57,6 +57,14 @@ Recap: Kapitel 1 `verdauungsorgane` (Darmzotte); Kapitel 2 `verdauungsorgane`, `
 **Quellen (geöffnet; Einzelheiten, Widersprüche und Ungeprüftes in `.vibe/research/fakten.md`):** Klexikon (Lunge, Atmung, Blut, Herz, Blutkreislauf, Puls), DKFZ, rauchfrei-info.de (BIÖG), Lungeninformationsdienst, lernhelfer, Elsevier, ADAC/dm (Ruhepuls), Wikipedia nur Zahlen. Bilder: `.vibe/research/bilderliste.md`.
 
 **Ungeprüft:** Länderlehrpläne, Herzwanddicke in mm, Pulswelle und Kapillarwand als Beleg, Erholungszeit des Pulses bei Kindern, Sicherheit Kalkwasser (nicht in der App; Spiegelversuch statt dessen), Fehlvorstellungen nur aus Klasse-8-Studie und Lehrererfahrung; Commons-Lizenzen großteils nur über Klexikon-Spiegel gelesen (je Datei vor dem Einbau auf Commons prüfen); Smithsonian 3D 403.
+
+**Prüfungen in Code (Funde und was daraus wurde):**
+- Musterseite (Lernende und Fachprüfer): Lücken in Bau→Grund→Aufgabe, Fachfehler (Wanddicke, Druck, linker Flügel), 6 von 8 Übungen trivial → Seite geteilt (Textmenge), Übungen durch Fälle, Daten und Vorhersagen ersetzt, Lungenmodell-Status korrigiert.
+- Ganze App, erste Runde: Übergänge und Geschichte (Personen einführen, Teilchen „wollen“ nicht, Ort für das Rauchen-Gespräch), Glossar-Lücken, Diagramm bei 360 px, Zahlen (70 ml nur Erwachsene, Atemfrequenz 17 bis 25, Wand der Blut-Luft-Schranke), triviale Übungen (aufgenommen, bild-deuten, stoff-wirkung, filter, kiemen, lunge-darm, teilchen-mitfahrt, blaues-blut, kontrolle, kette), Filter ohne Seitentext, Herzhälften im Schema unbeschriftet → alles eingearbeitet.
+- Zweite Runde (Neumessung): Fachfehler Venenklappen („lange stehen“), Teer-Kausalität vorsichtiger, Lungenflügel „elastisch“, Urteil Fakt/Wertung, Blutdruck/Variable/Kontrolle im Glossar, Zahlen angeglichen, Herz-Marker von 13 auf 12 → eingearbeitet. Nicht eingearbeitet (bewusst): Teil der „trivialen“ Übungen (Zuordnungen und Wiedergabe als Aufwärmaufgaben, bestandteile, bau-prinzip, wege-zuordnen); striktes Maß des Fachprüfers: nur etwa 35 bis 53 % der Übungen wirklich nicht trivial, nach Aufgabenform etwa 50 %.
+- Nicht behoben, weil Plattform: Wiederholungsseiten zeigen „biologie/verdauungsorgane (externe Seite, Lernlandkarte)“ als Text (Laufzeit); Rückmeldungen bei Zuordnung und Ordnen nennen keinen Grund (Laufzeit); SVG-Bilder bleiben im Dunkelmodus hell.
+- 3D mit CPU-Drosselung (6-fach, Software-GL): Lunge lädt in etwa 12 s, Herz in etwa 6 s; ungeprüft: echte Schul-Tablets.
+- Z-Anatomy geprüft und zurückgestellt (Lizenz „CC BY-SA 4.0 vor 2027, danach NC-SA“, FAQ-Aussage zu Code); Dateien in `.vibe/research/lunge-z/`.
 
 ## Explore
 
@@ -214,14 +222,14 @@ page, which a link. -->
 - [x] Seite `herz-und-blutkreislauf`: 3D-Herz (BodyParts3D, Klappen mit at:), Komponente Herz-Reise, rot/blauer Doppelkreislauf (Fable), Arterie/Vene/Kapillare, Tabelle Struktur und Funktion
 - [x] Seite `koerperliche-belastung`: Versuch Puls messen (Anleitung), Komponente PulsDiagramm mit erfundenen Werten, Rückblick, Tabelle Struktur und Funktion
 - [x] Content-Guide `app-content` und Nachweise (LICENSE, LICENSE-CONTENT.md, README, Medienübersicht, Modell-Nachweise) abschließen; Ebenen-ids und Farben des Körperumrisses dem Orchestrator melden
-- [ ] Eigenschaftsprüfung aller Übungen per Skript (falsche Antworten aus der richtigen abgeleitet, Position der richtigen Option, Länge, Wörter der Frage); Seiten bei 360 und 1280 px; 3D in vier Drehungen und mit CPU-Drosselung; Prüfer Lernende und Fachprüfer über Musterseite und ganze App mit den Fragen aus Nachtrag 4 und 7
+- [x] Eigenschaftsprüfung aller Übungen per Skript (falsche Antworten aus der richtigen abgeleitet, Position der richtigen Option, Länge, Wörter der Frage); Seiten bei 360 und 1280 px; 3D in vier Drehungen und mit CPU-Drosselung; Prüfer Lernende und Fachprüfer über Musterseite und ganze App mit den Fragen aus Nachtrag 4 und 7
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 

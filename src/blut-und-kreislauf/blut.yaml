@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was im Blut steckt und was es transportiert
+description: "Beschreiben, woraus Blut besteht, und erklären, wie es Nährstoffe, Sauerstoff und Kohlenstoffdioxid im Körper transportiert."
+competencies: [blut]
+scope: |
+  Blut besteht aus dem flüssigen, gelblichen Blutplasma und aus Blutzellen. Das Plasma ist vor allem Wasser und transportiert Nährstoffe, Kohlenstoffdioxid und Wärme. Die roten Blutkörperchen sind in der Mitte eingedellte Scheiben ohne Zellkern. Sie enthalten Hämoglobin, einen roten, eisenhaltigen Farbstoff, der Sauerstoff bindet, und bringen den Sauerstoff aus der Lunge zu allen Zellen. Blut mit Sauerstoff ist hellrot, Blut mit weniger Sauerstoff dunkler rot. Blut ist nie blau, Adern wirken nur durch die Haut bläulich. Die weißen Blutkörperchen sind größer und haben einen Zellkern. Sie dienen der Abwehr, die in dieser App nicht behandelt wird. Die Blutplättchen sind sehr kleine Zellbruchstücke und verschließen Wunden. Erwachsene haben etwa 5 l Blut.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Das Sauerstoff-Teilchen ist aus der Lunge ins Blut gekommen. Dort trifft es das goldbraune **Nährstoff-Teilchen**,
+          das aus Jonas Pausenbrot stammt und im Dünndarm ins Blut gegangen ist. Beide wollen zur Muskelzelle. Nach dieser
+          Seite kannst du beschreiben, woraus Blut besteht, und erklären, wie es Nährstoffe, Sauerstoff und
+          Kohlenstoffdioxid im Körper transportiert.
+      - type: figure
+        image: images/klasse-6b-blut.svg
+        alt: Ein breiter Blutstrom in einem Gefäß. Ein blaues Sauerstoff-Teilchen sitzt auf einem roten Blutkörperchen, ein goldbraunes Nährstoff-Teilchen schwimmt daneben in der hellen Flüssigkeit. Beide lächeln sich an.
+        caption: Die zwei Teilchen im Blut. Schau, wo jedes mitfährt.
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: einstieg
+    title: Erst genau hinsehen
+    blocks:
+      - type: text
+        text: |
+          Das Bild zeigt einen kleinen Ausschnitt aus einem Blutgefäß, stark vergrößert. Blut sieht aus der Ferne rot und
+          gleichmäßig aus. Schau genau hin: Wie viele verschiedene Sorten von Teilen kannst du zählen? Du musst nichts
+          eingeben. Die Antwort steht gleich im Text.
+      - type: labelled-figure
+        image: images/blut-bestandteile.svg
+        alt: "Ein Ausschnitt aus einem Blutgefäß. 1 Blutplasma, die helle gelbliche Flüssigkeit. 2 rote Blutkörperchen, die vielen eingedellten roten Scheiben. 3 weiße Blutkörperchen, die größeren rundlichen Zellen mit Zellkern. 4 Blutplättchen, die sehr kleinen orangen Teile."
+        caption: "Blut unter dem Mikroskop (gezeichnet). Die Teile sind unterschiedlich groß: Die roten Blutkörperchen sind etwa 7,5 µm groß, das ist weniger als ein Zehntel Millimeter."
+        legend: true
+        labels:
+          - { marker: "1", x: 78, y: 49, text: Blutplasma }
+          - { marker: "2", x: 47.3, y: 59.7, text: Rote Blutkörperchen }
+          - { marker: "3", x: 23.4, y: 35, text: Weiße Blutkörperchen }
+          - { marker: "4", x: 58, y: 35.4, text: Blutplättchen }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: erklaerung
+    title: "Die Teile des Blutes: Bau und Aufgabe"
+    blocks:
+      - type: text
+        text: |
+          Blut besteht aus einer Flüssigkeit und aus Zellen, die darin schwimmen. Ein Erwachsener hat etwa 5 l Blut. Zu jedem
+          Teil steht hier: Bau → Aufgabe, weil …
+          - **Blutplasma:** eine gelbliche Flüssigkeit, vor allem Wasser → transportiert Nährstoffe, Kohlenstoffdioxid und
+            Wärme, weil sich diese Stoffe in der Flüssigkeit mitnehmen lassen. Dort fährt das Nährstoff-Teilchen mit.
+          - **Rote Blutkörperchen:** kleine Scheiben, in der Mitte eingedellt, ohne Zellkern, voll mit **Hämoglobin**, einem
+            roten, eisenhaltigen Farbstoff → bringen Sauerstoff aus der Lunge zu allen Zellen, weil sich der Sauerstoff am
+            Hämoglobin festhält. Weil der Zellkern fehlt, ist viel Platz für Hämoglobin, und die Delle macht die Scheibe
+            biegsam, sodass sie auch durch sehr enge Gefäße passt. In einem Tropfen Blut von der Größe eines Stecknadelkopfs
+            sind etwa fünf Millionen rote Blutkörperchen. Das Sauerstoff-Teilchen sitzt auf einem von ihnen.
+          - **Weiße Blutkörperchen:** größer und rundlich, mit Zellkern → schützen den Körper vor Krankheitserregern. Wie die
+            Abwehr genau abläuft, gehört nicht in diese App.
+          - **Blutplättchen:** sehr kleine Zellbruchstücke → verschließen Wunden, weil sie sich bei einer Verletzung an der
+            Wunde zusammenlagern und das Blut dort gerinnt. Es entsteht ein Schorf.
+      - type: text
+        text: |
+          Das Blut ist so ein Lieferdienst. Es nimmt Sauerstoff in der Lunge auf und bringt ihn zu allen Zellen. Es nimmt
+          Nährstoffe im Dünndarm auf und bringt sie auch dorthin. Auf dem Rückweg holt es Kohlenstoffdioxid von den Zellen
+          und bringt es zur Lunge. Dort wird es ausgeatmet. Blut mit viel Sauerstoff ist hellrot, Blut mit weniger
+          Sauerstoff ist dunkler rot. Blut ist nie blau. Adern sehen nur durch die Haut bläulich aus.
+      - type: definition
+        term: Blutplasma
+        explanation: Das Blutplasma ist die gelbliche Flüssigkeit im Blut, vor allem Wasser. In ihr schwimmen die Blutzellen.
+      - type: definition
+        term: Rote Blutkörperchen
+        explanation: Rote Blutkörperchen sind eingedellte rote Scheiben im Blut. Sie tragen den Sauerstoff.
+      - type: definition
+        term: Hämoglobin
+        explanation: Hämoglobin ist der rote, eisenhaltige Farbstoff in den roten Blutkörperchen. Er hält den Sauerstoff fest.
+      - type: definition
+        term: Blutplättchen
+        explanation: Blutplättchen sind sehr kleine Zellbruchstücke im Blut. Sie helfen, Wunden zu verschließen.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Das Blut ist nicht nur ein Sauerstofftransporter. Es bringt auch Nährstoffe zu den Zellen, holt Kohlenstoffdioxid ab
+              und verteilt Wärme.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: bestandteile
+        text: Welcher Teil des Blutes macht was? Ordne zu.
+        pairs:
+          - left: Rote Blutkörperchen
+            right: tragen den Sauerstoff an das Hämoglobin gebunden
+          - left: Blutplasma
+            right: ist die Flüssigkeit, in der Nährstoffe mitfahren
+          - left: Blutplättchen
+            right: lagern sich an einer Wunde zusammen
+          - left: Weiße Blutkörperchen
+            right: schützen vor Krankheitserregern
+        distractors:
+          - machen das Blut flüssig
+        explanation: Jeder Teil des Blutes hat seine Aufgabe. Rote tragen Sauerstoff, Plasma die Nährstoffe, Plättchen verschließen Wunden, weiße schützen.
+      - type: single-choice
+        id: teilchen-mitfahrt
+        text: "Die zwei kleinen Figuren reisen mit dem Blut. Wo fährt jede mit?"
+        options:
+          - text: Beide schwimmen frei in der gelblichen Flüssigkeit zwischen den Blutzellen.
+            correct: false
+            info: Die goldbraune Figur schwimmt in der Flüssigkeit, aber der Sauerstoff hält sich am Hämoglobin der roten Blutkörperchen fest.
+          - text: Beide sitzen auf je einem roten Blutkörperchen und halten sich fest.
+            correct: false
+            info: Nur der Sauerstoff sitzt am Hämoglobin der roten Blutkörperchen. Nährstoffe schwimmen im Plasma.
+          - text: Die blaue sitzt auf einem roten Blutkörperchen, die goldbraune schwimmt.
+            correct: true
+            info: Der Sauerstoff wird am Hämoglobin festgehalten. Nährstoffe fahren in der Flüssigkeit, dem Plasma, mit.
+          - text: Die goldbraune sitzt auf einem Blutplättchen, die blaue schwimmt im Plasma.
+            correct: false
+            info: Die Blutplättchen sind für Wunden da. Mit dem Transport haben sie nichts zu tun.
+        explanation: Rote Blutkörperchen tragen den Sauerstoff, das Plasma trägt die Nährstoffe.
+      - type: single-choice
+        id: hoehe
+        text: "Ein Mensch hat zu wenig Hämoglobin im Blut. Er ist schnell müde und bekommt schon bei leichter Anstrengung Atemnot. Wie kommt das?"
+        options:
+          - text: Sein Blut kann weniger Sauerstoff zu den Zellen bringen.
+            correct: true
+            info: Das Hämoglobin hält den Sauerstoff fest. Ist weniger da, kommt weniger Sauerstoff in den Muskeln an.
+          - text: Seine Lunge nimmt weniger Luft auf als die anderer.
+            correct: false
+            info: Die Lunge kann normal arbeiten. Es fehlt am Träger im Blut, nicht an der Luft.
+          - text: Sein Blut ist zu dünn und läuft deshalb zu schnell durch die Gefäße.
+            correct: false
+            info: Es geht nicht um Tempo oder Dünne, sondern um den Träger für den Sauerstoff.
+          - text: Sein Plasma kann das Kohlenstoffdioxid nicht mehr aufnehmen.
+            correct: false
+            info: Das Kohlenstoffdioxid ist nicht das Problem. Es fehlt Sauerstoff in den Zellen.
+        explanation: Ohne genug Hämoglobin trägt das Blut weniger Sauerstoff. Die Muskeln bekommen zu wenig und ermüden schnell.
+      - type: single-choice
+        id: schnittwunde
+        text: "Selin schürft sich beim Sport das Knie auf, und es blutet etwas. Nach einigen Minuten hört es von selbst auf. Was ist geschehen?"
+        options:
+          - text: Die roten Blutkörperchen haben die Wunde zugenäht.
+            correct: false
+            info: Rote Blutkörperchen tragen Sauerstoff. Für die Wunde sind die Blutplättchen da.
+          - text: Die weißen Blutkörperchen haben die Wunde verschlossen und gerinnen dabei.
+            correct: false
+            info: Weiße Blutkörperchen schützen vor Keimen. Verschließen und Gerinnen übernehmen die Blutplättchen.
+          - text: Das Blutplasma ist verdunstet, und das Blut ist deshalb weg.
+            correct: false
+            info: Dann bliebe die Wunde offen. Gestillt wird die Blutung durch den Verschluss der Wunde.
+          - text: Blutplättchen lagerten sich an der Wunde an, das Blut gerann dort.
+            correct: true
+            info: Die Plättchen und das geronnene Blut bilden einen Pfropf. Später wird daraus ein Schorf.
+        explanation: Blutplättchen verschließen kleine Wunden, und das Blut gerinnt dort.
+      - type: true-false
+        id: blaues-blut
+        text: "Das Blut in den Adern ist blau, weil es seinen Sauerstoff schon abgegeben hat."
+        answer: false
+        explanation: Blut ist nie blau. Mit weniger Sauerstoff ist es nur dunkler rot. Adern sehen durch die Haut nur bläulich aus.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Die Teilchen sitzen im Blut. Doch das Blut bleibt nicht von selbst in Bewegung. Auf der nächsten Seite siehst du, wie das
+          Herz es durch den Körper pumpt.

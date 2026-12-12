@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 0
-failedChecks: { checks-pass: 4 }
+prePushFailures: 1
+failedChecks: { checks-pass: 6 }
 ---
 
 # Plan: biologie-kreislauf, first version
@@ -204,8 +204,9 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, die übrigen Seiten folgen dem Muster (Teilung in zwei Seiten inklusive). 3D-Lunge: Z-Anatomy prüfen (Lungenflügel mit Lappen, linker kleiner mit Herzbucht); wenn nicht vorhanden, bleibt die Hülle mit Hinweis im Bildtext. Ebenen-ids, Farben, Muster angenommen. Textmenge: Hinweis darf bleiben, lange Erklärungen als Liste Teil: Bau → Aufgabe, weil unter Zwischenüberschriften. Aufgaben nur abhaken, wenn sie wirklich gelaufen sind. Nach der nächsten Seite misst der Fachprüfer die Übungen beider Musterseiten neu.
 - [ ] Wiederholungsseiten `start` je Kapitel (Recap verdauungsorgane; Recap zellatmung) und `chapter.yaml` beider Kapitel mit Selbsteinschätzung, `app.yaml` mit Tutor-Regeln und scope
 - [ ] Seite `rauchen`: Erklärung (Rauch, Flimmerhärchen, Teer, Kohlenmonoxid, Nikotin), Schema (Fable), Fall mit Urteil (open-task), Hilfsangebot, Tabelle Struktur und Funktion
 - [ ] Seite `oberflaechenvergroesserung`: Komponente FlaechenModell, Vergleich Lunge/Darmzotte/Handtuch, Rechenaufgaben mit typischen Fehlwerten, Tabelle Struktur und Funktion

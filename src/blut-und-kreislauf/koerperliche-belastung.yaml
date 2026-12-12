@@ -1,0 +1,226 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Puls und Atmung bei Anstrengung
+description: "Puls und Atemfrequenz in Ruhe und bei Belastung messen und die Unterschiede mit dem Bedarf der Zellen an Sauerstoff und Nährstoffen erklären."
+competencies: [koerperliche-belastung]
+scope: |
+  Den Puls fühlt man am Handgelenk oder am Hals: Bei jedem Herzschlag drückt das Herz Blut in die Arterien, und ihre Wand dehnt sich kurz. Man zählt zum Beispiel 15 Sekunden und rechnet mal 4. Kinder haben in Ruhe etwa 70 bis 110 Schläge pro Minute, von Kind zu Kind verschieden. Die Atemfrequenz in Ruhe liegt bei Kindern bei etwa 15 bis 25 Atemzügen pro Minute. Bei Anstrengung steigen Puls und Atemfrequenz. Die Muskelzellen arbeiten mehr, holen mit Sauerstoff mehr Energie aus Nährstoffen und geben mehr Kohlenstoffdioxid ab. Das Blut muss mehr Sauerstoff und Nährstoffe bringen und mehr Kohlenstoffdioxid abholen, darum schlägt das Herz schneller, und die Atmung wird schneller und tiefer. Nach der Anstrengung sinkt der Puls wieder. Wer regelmäßig trainiert, hat oft einen niedrigeren Ruhepuls, weil das Herz pro Schlag mehr Blut pumpt.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Zum Schluss des Sporttags setzen sich die Kinder auf die Bank. Frau Berg hat eine Stoppuhr und sagt: „Fühlt euren
+          Puls, und dann hüpfen wir und fühlen noch einmal.“ Das Sauerstoff-Teilchen sitzt auf Mias Schulter und schaut zu.
+          Nach dieser Seite kannst du Puls und Atemfrequenz in Ruhe und bei Anstrengung messen und erklären, warum sie sich
+          ändern. Dafür brauchst du, was Blut und Herz tun, und wozu die Zellen Sauerstoff und Nährstoffe brauchen.
+      - type: figure
+        image: images/klasse-6b-puls.svg
+        alt: Selin und Jona sitzen nebeneinander auf einer Bank, beide haben zwei Finger am Handgelenk. Frau Berg hält eine Stoppuhr hoch. Mia sitzt rechts daneben, ein blaues Sauerstoff-Teilchen sitzt auf ihrer Schulter.
+        caption: Pulsmessen beim Sporttag. Schau, wohin die Finger gelegt werden.
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: versuch
+    title: Puls und Atmung messen
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              **Vermutung:** Was geschieht mit deinem Puls und deiner Atmung, wenn du dich anstrengst? Schreib sie auf.
+              **Variable:** die Anstrengung. **Kontrolle:** die Messung in Ruhe, bevor du dich bewegst.
+
+              1. Setz dich ruhig hin, mindestens zwei Minuten. Leg Zeige- und Mittelfinger auf die Innenseite des
+                 Handgelenks, unter dem Daumen. Nimm nicht den Daumen selbst, in ihm spürst du den eigenen Puls.
+              2. Zähle 15 Sekunden lang die Schläge und rechne mal 4. Das ist dein Puls in Ruhe. Zähle dann in 30 Sekunden
+                 deine Atemzüge und rechne mal 2.
+              3. Hüpfe oder laufe etwa eine Minute locker auf der Stelle. Miss danach sofort wieder.
+              4. Schreib das **Ergebnis** auf. Miss noch ein paar Mal, bis dein Puls wieder wie am Anfang ist.
+
+              Sicherheit: Bewege dich nur leicht und nur so, wie die Lehrkraft es sagt. Wem schwindelig wird, der hört auf und
+              setzt sich. Es ist kein Wettbewerb, und niemand muss seine Werte nennen oder vergleichen.
+      - type: figure
+        image: images/pulstasten.svg
+        alt: Eine Zeichnung eines Unterarms mit der Hand nach oben. Zwei Finger der anderen Hand liegen auf der Innenseite des Handgelenks, kleine Wellenlinien deuten das Klopfen an.
+        caption: So fühlst du deinen Puls am Handgelenk. Zwei Finger, nicht der Daumen.
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: erklaerung
+    title: Warum Puls und Atmung steigen
+    blocks:
+      - type: text
+        text: |
+          Was du am Handgelenk fühlst, ist der **Puls**. Bei jedem Herzschlag drückt das Herz Blut in die Arterien, und ihre
+          Wand dehnt sich kurz. Ein Puls ist also ein Herzschlag. Kinder haben in Ruhe etwa 70 bis 110 Schläge pro Minute, von
+          Kind zu Kind verschieden. Die **Atemfrequenz** ist die Zahl der Atemzüge pro Minute. Sie liegt bei Kindern in Ruhe
+          bei etwa 15 bis 25.
+      - type: text
+        text: |
+          Das Diagramm zeigt zwei erfundene Kinder, A und B. Sie sitzen in Ruhe, bewegen sich zwei Minuten lang (von Minute
+          2 bis 4) und ruhen sich dann wieder aus. Der Kasten unter dem Bild zeigt dieselben Werte als Tabelle.
+      - type: vue-component
+        component: PulsDiagramm
+        props:
+          alt: "Ein Diagramm mit zwei Linien. Beide Pulse liegen in Ruhe bei etwa 70 bis 85, steigen während der Bewegung auf etwa 140 bis 150 und sinken danach in sechs Minuten wieder auf den Ruhewert. Kind A hat in Ruhe den höheren Puls und erholt sich langsamer als Kind B."
+          points: { data: pulsmessung }
+          nameA: Kind A
+          nameB: Kind B
+          phases:
+            - { id: ruhe, label: Ruhe, from: 0, to: 2 }
+            - { id: belastung, label: Bewegung, from: 2, to: 4 }
+            - { id: erholung, label: Erholung, from: 4, to: 10 }
+          minuteAxis: Zeit in Minuten
+          pulseAxis: Puls pro Minute
+          tableLabel: Werte als Tabelle zeigen
+          minuteColumn: Minute
+        nojs: |
+          Ein Diagramm mit dem Puls zweier erfundener Kinder über zehn Minuten. In Ruhe (Minute 0 bis 2) hat Kind A etwa 84 und Kind B etwa 72 Schläge pro Minute. Bei der Bewegung (Minute 2 bis 4) steigt der Puls bis auf 150 und 142. In der Erholung (Minute 4 bis 10) sinkt er wieder: Kind A erreicht seinen Ruhewert bei etwa Minute 9, Kind B schon bei Minute 8.
+      - type: text
+        text: |
+          Der Puls steigt, weil die Muskelzellen mehr arbeiten. Zu jedem Schritt der Kette steht hier: Ursache → Wirkung,
+          weil …
+          - **Muskelzellen:** Bei Anstrengung arbeiten sie mehr → sie holen mit Sauerstoff mehr Energie aus Nährstoffen,
+            weil sie für die Arbeit mehr Energie brauchen. Dabei entsteht auch mehr Kohlenstoffdioxid.
+          - **Blut:** muss mehr bringen und abholen → mehr Sauerstoff und Nährstoffe hin, mehr Kohlenstoffdioxid weg, weil
+            die Zellen nicht auf Vorrat arbeiten.
+          - **Herz:** schlägt schneller → pumpt in jeder Minute mehr Blut durch den Körper, weil so mehr Sauerstoff und
+            Nährstoffe pro Minute bei den Muskeln ankommen.
+          - **Atmung:** wird schneller und tiefer → mehr Sauerstoff aus der Luft ins Blut, mehr Kohlenstoffdioxid hinaus,
+            weil das Blut in der Lunge mehr aufnehmen soll, wenn mehr davon gebraucht wird.
+      - type: text
+        text: |
+          Nach der Anstrengung brauchen die Zellen wieder weniger, und der Puls sinkt. Wer regelmäßig trainiert, hat oft einen
+          niedrigeren Ruhepuls, weil das Herz kräftiger ist und mit jedem Schlag mehr Blut pumpt. Es braucht dann weniger
+          Schläge für dieselbe Menge Blut.
+      - type: definition
+        term: Puls
+        explanation: Der Puls ist das Klopfen, das du an einer Arterie fühlst, zum Beispiel am Handgelenk. Es kommt bei jedem Herzschlag.
+      - type: definition
+        term: Atemfrequenz
+        explanation: Die Atemfrequenz ist die Zahl der Atemzüge pro Minute.
+      - type: definition
+        term: Belastung
+        explanation: Eine Belastung ist eine Anstrengung des Körpers, zum Beispiel beim Laufen oder Hüpfen.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Puls und Atmung steigen nicht, weil Herz und Lunge „müde“ werden. Sie steigen, weil die Zellen mehr Sauerstoff und
+              Nährstoffe brauchen.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: generated
+        id: puls-berechnen
+        given:
+          n: { int: [17, 38] }
+        task:
+          text: "Jona zählt auf der Bank 15 Sekunden lang seine Pulsschläge und kommt auf {{n}}. Wie hoch ist sein Puls pro Minute?"
+        answer:
+          value: "n * 4"
+          compare: { number: { format: integer, unit: Schläge pro Minute } }
+        mistakes:
+          - value: "n * 2"
+            message: "Du hast mit 30 Sekunden gerechnet. 15 Sekunden sind ein Viertel einer Minute, also mal 4."
+          - value: "n"
+            message: "Das sind die Schläge in 15 Sekunden. Rechne noch auf eine ganze Minute um: eine Minute hat 4 mal 15 Sekunden."
+        hint: "Eine Minute hat 60 Sekunden. Wie oft passen 15 Sekunden hinein?"
+        steps:
+          - "In 15 Sekunden zählt Jona {{n}} Schläge. Eine Minute hat 4 mal 15 Sekunden, also rechnet er {{n}} mal 4."
+      - type: single-choice
+        id: kontrolle
+        text: "Selin will wissen, ob Hüpfen ihren Puls erhöht. Was ist bei diesem Versuch die Kontrolle?"
+        options:
+          - text: Das Hüpfen selbst, eine Minute lang.
+            correct: false
+            info: Das Hüpfen ist die Variable, also das, was Selin ändert. Die Kontrolle ist die Messung ohne diese Änderung.
+          - text: Ihr Puls im Sitzen, vor jeder Bewegung.
+            correct: true
+            info: Die Kontrolle ist der Vergleichswert ohne Änderung. Nur so sieht Selin, dass das Hüpfen den Puls verändert hat.
+          - text: Der Puls ihrer Freundin nach dem Hüpfen.
+            correct: false
+            info: Das wäre ein anderer Mensch mit anderem Puls. Ein Vergleich gelingt nur mit denselben Bedingungen bei derselben Person.
+          - text: Die Zahl ihrer Atemzüge nach dem Hüpfen.
+            correct: false
+            info: Das ist ein weiteres Ergebnis, aber keine Kontrolle. Eine Kontrolle misst dasselbe ohne die Änderung.
+        explanation: Die Kontrolle zeigt, wie es ohne die geänderte Bedingung aussieht. Hier ist es der Puls im Sitzen.
+      - type: single-choice
+        id: ruhepuls-kind-b
+        text: "Im Diagramm hat Kind B in Ruhe einen niedrigeren Puls als Kind A. Was ist eine mögliche Erklärung?"
+        options:
+          - text: Die Zellen von Kind B brauchen in Ruhe viel weniger Sauerstoff.
+            correct: false
+            info: Der Bedarf in Ruhe ist bei beiden ähnlich. Der Unterschied liegt eher am Herzen als am Bedarf.
+          - text: Kind B hat weniger Blut im Körper, darum schlägt das Herz langsamer.
+            correct: false
+            info: Weniger Blut würde das Herz eher schneller schlagen lassen. Der Unterschied ist kein Mangel.
+          - text: Sein Herz pumpt je Schlag mehr Blut und muss seltener schlagen.
+            correct: true
+            info: Ein kräftiges Herz schafft mit weniger Schlägen dieselbe Menge Blut. Das ist bei Training oft so.
+          - text: Kind B atmet mehr Sauerstoff ein, darum muss das Herz weniger arbeiten.
+            correct: false
+            info: Mehr Atmen verschiebt das Problem nicht. Das Herz pumpt Blut, es hat mit der Luft direkt nichts zu tun.
+        explanation: Ein trainiertes Herz pumpt mit jedem Schlag mehr Blut. Es muss darum in Ruhe seltener schlagen.
+      - type: single-choice
+        id: erholung-lesen
+        text: "Wann liegt der Puls von Kind A nach der Bewegung zum ersten Mal wieder höchstens 5 Schläge über seinem Ruhewert von 84?"
+        options:
+          - text: bei Minute 6
+            correct: false
+            info: Bei Minute 6 hat Kind A noch einen Puls von 108, also weit mehr als 89.
+          - text: bei Minute 8
+            correct: true
+            info: Bei Minute 8 hat Kind A 88. Das sind 4 über dem Ruhewert. Bei Minute 7 waren es noch 96.
+          - text: bei Minute 7
+            correct: false
+            info: Bei Minute 7 hat Kind A 96, also 12 über dem Ruhewert. Das ist noch zu viel.
+          - text: bei Minute 9
+            correct: false
+            info: Bei Minute 9 stimmt es auch, aber da ist es nicht zum ersten Mal. Schon bei Minute 8 ist der Puls im Bereich.
+        explanation: Bei Minute 7 sind es 96, bei Minute 8 sind es 88. Erst bei Minute 8 liegt Kind A höchstens 5 über seinem Ruhewert.
+      - type: ordering
+        id: kette
+        text: "Bring die Kette in die richtige Reihenfolge: Was geschieht nacheinander, wenn du dich anstrengst?"
+        items:
+          - Die Muskelzellen arbeiten mehr
+          - Sie brauchen mehr Sauerstoff und Nährstoffe
+          - Herz und Atmung werden schneller
+          - Das Blut bringt mehr Sauerstoff und Nährstoffe zu den Muskeln
+        explanation: Der Bedarf der Muskelzellen löst die Kette aus. Herz und Atmung antworten darauf.
+      - type: single-choice
+        id: herz-allein
+        text: "Angenommen, bei Anstrengung würde nur das Herz schneller schlagen, die Atmung aber gleich bleiben. Was wäre wahrscheinlich die Folge?"
+        options:
+          - text: Alles wäre gut, denn das Herz bringt den Sauerstoff in die Muskeln.
+            correct: false
+            info: Das Herz pumpt nur das Blut. Den Sauerstoff muss die Lunge ins Blut bringen.
+          - text: Die Muskeln bekämen mehr Sauerstoff, weil das Blut schneller durch den Körper strömt.
+            correct: false
+            info: Schnelleres Blut bringt nur dann mehr Sauerstoff, wenn die Lunge genug in das Blut gibt. Dafür muss die Atmung mithalten.
+          - text: Das Herz müsste sofort wieder langsamer schlagen, weil die Lunge es dabei ausbremst.
+            correct: false
+            info: Die Lunge bremst das Herz nicht. Herz und Atmung antworten beide auf den Bedarf der Zellen.
+          - text: Das Blut käme rasch vorbei, aber die Bläschen bekämen zu wenig frische Luft.
+            correct: true
+            info: Der Gasaustausch hängt auch von frischer Luft ab. Atmet man nicht schneller, bleibt der Nachschub knapp.
+        explanation: Beide müssen mithalten. Das Herz bringt das Blut, die Atmung bringt den Sauerstoff ins Blut.
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: |
+          Du hast Mias Sporttag von der Atmung bis zur Muskelzelle begleitet. Du kannst jetzt:
+          - den Weg der Luft bis in die Lungenbläschen beschreiben und den Gasaustausch erklären,
+          - erklären, warum Rauch Lunge und Kreislauf schadet,
+          - erklären, warum Lunge und Darm viel Oberfläche auf wenig Raum haben,
+          - sagen, woraus Blut besteht, und den Weg des Blutes durch Herz und Körper beschreiben,
+          - Puls und Atmung messen und erklären, warum sie bei Anstrengung steigen.

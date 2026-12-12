@@ -1,0 +1,183 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gefäße und der doppelte Kreislauf
+description: "Den Weg des Blutes durch Körper- und Lungenkreislauf mit Arterien, Venen und Kapillaren verfolgen."
+competencies: [herz-und-blutkreislauf]
+scope: |
+  Arterien führen das Blut vom Herzen weg, Venen zum Herzen hin. Das sagt nichts über den Sauerstoff: Die Lungenarterie führt Blut mit wenig Sauerstoff, die Lungenvenen führen Blut mit viel Sauerstoff. Die Arterienwand ist dick und elastisch, die Venenwand dünner mit Klappen, die Kapillaren sind winzige Gefäße mit hauchdünner Wand, in denen Stoffe ausgetauscht werden. Das Blut fließt in einem doppelten Kreislauf: Aus der linken Kammer über die Aorta in den Körper, über die Hohlvene zum rechten Vorhof, in die rechte Kammer, über die Lungenarterie in die Lunge, über die Lungenvenen in den linken Vorhof. Ein Umlauf dauert etwa eine Minute.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Das Herz hat das Blut in Bewegung gesetzt. Nach dieser Seite kannst du den Weg des Blutes durch Körper und Lunge
+          verfolgen und sagen, wie Arterien, Venen und Kapillaren gebaut sind und wozu sie dienen. Dafür brauchst du das
+          Herz mit seinen vier Räumen von der letzten Seite.
+  - type: section
+    id: gefaesse
+    title: "Die Gefäße: Bau und Aufgabe"
+    blocks:
+      - type: text
+        text: |
+          Das Blut fließt in Röhren, den **Blutgefäßen**. Merke dir: Arterie und Vene sagen, in welche Richtung das Blut fließt,
+          nicht, wie viel Sauerstoff es hat.
+      - type: labelled-figure
+        image: images/blutgefaesse.svg
+        alt: "Drei Gefäße im Quer- und Längsschnitt. 1 Arterie, links, mit dicker Wand aus mehreren Schichten und enger Öffnung. 2 Vene, in der Mitte, mit dünner Wand, weiter Öffnung und im Längsschnitt einer Taschenklappe. 3 Kapillare, rechts, so eng, dass die roten Blutkörperchen einzeln hindurchpassen. Ein Pfeil zeigt in jedem Längsschnitt die Fließrichtung."
+        caption: "Drei Sorten von Blutgefäßen. Die Pfeile zeigen, wohin das Blut fließt. Die Farben sagen hier nichts über den Sauerstoff."
+        legend: true
+        labels:
+          - { marker: "1", x: 17, y: 27, text: Arterie }
+          - { marker: "2", x: 52, y: 27, text: Vene }
+          - { marker: "3", x: 85, y: 27, text: Kapillare }
+          - { marker: "4", x: 52, y: 72, text: Venenklappe }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          - **Arterien:** führen das Blut **vom Herzen weg**. Ihre Wand ist dick, mit Muskeln und elastischen Fasern → hält den
+            Druck aus und dehnt sich bei jedem Herzschlag kurz, weil das Herz das Blut stoßweise hineindrückt. Das spürst du als
+            Puls.
+          - **Venen:** führen das Blut **zum Herzen hin**. Ihre Wand ist dünner, und innen sitzen Klappen → bringen das Blut
+            zurück, weil dort wenig Druck herrscht. Die Klappen lassen es nur Richtung Herz fließen, und bewegte Muskeln
+            drücken die Venen zusammen und schieben das Blut weiter.
+          - **Kapillaren:** winzige Gefäße, so eng, dass die roten Blutkörperchen einzeln hindurchmüssen, mit hauchdünner
+            Wand → hier geben sie Sauerstoff und Nährstoffe ab und nehmen Kohlenstoffdioxid auf, weil die dünne Wand die Stoffe
+            durchlässt und die engen Röhren das Blut nah an die Zellen bringen.
+  - type: section
+    id: kreislauf
+    title: Der doppelte Kreislauf
+    blocks:
+      - type: text
+        text: |
+          Das Blut fließt nicht einmal durch den Körper und ist dann weg. Es fließt im **Kreis**. Dieser Kreis hat zwei
+          Schleifen, die sich im Herzen treffen: einmal durch die Lunge und einmal durch den Körper. Darum spricht man vom
+          **doppelten Kreislauf**. Folge den Pfeilen im Bild: Dicke durchgezogene Linien sind Blut mit viel Sauerstoff, gestrichelte
+          Linien Blut mit wenig.
+      - type: labelled-figure
+        image: images/doppelkreislauf.svg
+        alt: "Das Schema des doppelten Kreislaufs. In der Mitte das Herz mit linker und rechter Hälfte. 1 Lunge, links im Bild. 2 Körper mit Kopf und Muskel, rechts im Bild. 3 Lungenarterie, gestrichelt, vom Herzen zur Lunge. 4 Lungenvenen, durchgezogen, von der Lunge zum Herzen. 5 Aorta, durchgezogen, vom Herzen zum Körper. 6 Hohlvene, gestrichelt, vom Körper zum Herzen."
+        caption: Der Weg des Blutes. Durchgezogen ist Blut mit viel Sauerstoff, gestrichelt Blut mit wenig. Die Pfeile zeigen die Fließrichtung.
+        legend: true
+        labels:
+          - { marker: "1", x: 14, y: 52, text: Lunge }
+          - { marker: "2", x: 84, y: 52, text: Körper }
+          - { marker: "3", x: 32, y: 72, text: Lungenarterie }
+          - { marker: "4", x: 34, y: 22, text: Lungenvenen }
+          - { marker: "5", x: 69, y: 59, text: Aorta }
+          - { marker: "6", x: 44, y: 14, text: Hohlvene }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Der Weg des Blutes: Aus der linken Kammer pumpt das Herz das Blut mit viel Sauerstoff in die **Aorta**. Sie verzweigt
+          sich in immer kleinere Arterien und Kapillaren bis zu den Zellen. Dort gibt das Blut Sauerstoff und Nährstoffe ab. Über
+          Venen und die Hohlvene fließt es mit wenig Sauerstoff zum rechten Vorhof und in die rechte Kammer. Von dort pumpt das
+          Herz es durch die **Lungenarterie** in die Lunge. Dort nimmt es Sauerstoff auf und gibt Kohlenstoffdioxid ab. Über die
+          Lungenvenen kommt es in den linken Vorhof zurück. Ein Umlauf dauert etwa eine Minute.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Der Name einer Arterie oder Vene sagt, in welche Richtung das Blut fließt. Wie viel Sauerstoff es hat, ist eine
+              andere Frage.
+      - type: definition
+        term: Arterie
+        explanation: Eine Arterie ist ein Blutgefäß, das Blut vom Herzen wegführt. Es sagt nichts darüber, wie viel Sauerstoff das Blut hat.
+      - type: definition
+        term: Vene
+        explanation: Eine Vene ist ein Blutgefäß, das Blut zum Herzen hinführt. Venen haben Klappen.
+      - type: definition
+        term: Körperkreislauf
+        explanation: Der Körperkreislauf ist der Weg des Blutes von der linken Herzkammer durch den Körper zum rechten Vorhof.
+      - type: definition
+        term: Lungenkreislauf
+        explanation: Der Lungenkreislauf ist der Weg des Blutes von der rechten Herzkammer durch die Lunge zum linken Vorhof.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: lungenarterie
+        text: "Die Lungenarterie führt Blut mit wenig Sauerstoff. Warum heißt sie trotzdem Arterie?"
+        options:
+          - text: Arterien sind die Gefäße, in denen das Blut hell ist.
+            correct: false
+            info: Die Farbe oder der Sauerstoff sagen nichts über den Namen. Eine Arterie führt das Blut vom Herzen weg.
+          - text: Sie bringt das Blut vom Herzen weg, nur diese Richtung zählt.
+            correct: true
+            info: Arterie bedeutet Richtung vom Herzen weg. Die Lungenarterie führt aus der rechten Kammer zur Lunge.
+          - text: Ihre Wand ist so dünn wie die einer Vene.
+            correct: false
+            info: Auch Arterien haben dicke Wände. Der Name kommt von der Richtung, nicht von der Wand.
+          - text: Sie liegt am nächsten an der Lunge und führt darum Sauerstoff.
+            correct: false
+            info: Die Lungenarterie führt Blut mit wenig Sauerstoff zur Lunge. Dort nimmt es erst welchen auf.
+        explanation: Arterien führen vom Herzen weg, Venen zum Herzen hin. Das sagt nichts über den Sauerstoff.
+      - type: single-choice
+        id: venenklappen
+        text: "Wenn du lange stehst, sammelt sich das Blut in den Beinen nicht einfach unten. Was sorgt dafür, dass es in den Beinvenen nach oben zum Herzen fließt?"
+        options:
+          - text: Die Venenwände sind sehr kräftig und pumpen das Blut selbst nach oben.
+            correct: false
+            info: Venen pumpen nicht. Sie haben nur dünne Wände. Das Blut wird von bewegten Muskeln weitergeschoben.
+          - text: Das Herz saugt das gesamte Blut allein mit voller Kraft von oben an.
+            correct: false
+            info: Das Herz pumpt, es saugt nicht allein. In den Venen sorgen Klappen und die Muskeln dafür, dass das Blut nach oben kommt.
+          - text: Klappen lassen es nur Richtung Herz, und Muskeln schieben es weiter.
+            correct: true
+            info: Die Klappen wirken wie Einwegtüren, und bewegte Muskeln drücken die Venen zusammen. So geht das Blut nur nach oben.
+          - text: Die Schwerkraft hilft dem Blut in den Beinvenen nach oben.
+            correct: false
+            info: Die Schwerkraft zieht nach unten. Klappen und Muskeln arbeiten dagegen.
+        explanation: Klappen und Muskelbewegung halten das Blut in den Beinvenen auf dem Weg nach oben.
+      - type: single-choice
+        id: lungenvene
+        text: "Im Bild des Kreislaufs führt eine Vene von der Lunge zum Herzen. Was stimmt für das Blut in dieser Lungenvene?"
+        material:
+          - type: figure
+            image: images/doppelkreislauf.svg
+            alt: "Das Schema des doppelten Kreislaufs mit dem Herzen in der Mitte, der Lunge links und dem Körper rechts. Dicke durchgezogene Pfeile zeigen Blut mit viel Sauerstoff, gestrichelte Pfeile Blut mit wenig Sauerstoff."
+            caption: Der doppelte Kreislauf. Durchgezogen ist Blut mit viel Sauerstoff, gestrichelt Blut mit wenig.
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        options:
+          - text: Es hat wenig Sauerstoff, so wie das Blut der Körpervenen.
+            correct: false
+            info: Das gilt für die Venen des Körpers. Die Lungenvenen kommen aus der Lunge, wo das Blut Sauerstoff aufgenommen hat.
+          - text: Es fließt vom Herzen weg, denn es kommt aus der Lunge.
+            correct: false
+            info: Aus der Lunge kommend fließt es zum Herzen hin. Eine Vene führt zum Herzen.
+          - text: Es hat viel Kohlenstoffdioxid, das es in der Lunge aufgenommen hat.
+            correct: false
+            info: In der Lunge gibt das Blut Kohlenstoffdioxid ab. Es nimmt dort Sauerstoff auf.
+          - text: Es hat viel Sauerstoff, der dort ins Blut kam.
+            correct: true
+            info: Die Lunge hat dem Blut Sauerstoff gegeben. Eine Vene führt zum Herzen hin, hier zum linken Vorhof.
+        explanation: Die Lungenvene führt Blut mit viel Sauerstoff zum Herzen. Arterie und Vene sagen nur die Richtung.
+      - type: ordering
+        id: weg-des-blutes
+        text: "Das Blut verlässt das Herz aus der linken Kammer. In welcher Reihenfolge fließt es durch den Kreislauf? Beginne mit der linken Kammer."
+        items:
+          - Linke Kammer
+          - Aorta
+          - Körper mit den Kapillaren
+          - Hohlvene
+          - Rechte Kammer
+          - Lungenarterie
+          - Lunge
+          - Lungenvenen
+        explanation: Aus der linken Kammer geht es in den Körper, zurück zum rechten Vorhof, durch die rechte Kammer in die Lunge und über die Lungenvenen wieder zur linken Seite.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Die beiden Teilchen sind einmal um den ganzen Kreislauf gefahren. Jetzt bringt das Blut sie zur Muskelzelle. Wie viel
+          sie dort brauchen, hängt davon ab, wie sehr sich der Muskel anstrengt. Das zeigt die letzte Seite.

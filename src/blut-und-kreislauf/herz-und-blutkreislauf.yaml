@@ -1,0 +1,232 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Herz als Pumpe
+description: "Den Bau des Herzens beschreiben: Vorhöfe, Kammern, Scheidewand, Klappen und große Gefäße."
+competencies: [herz-und-blutkreislauf]
+scope: |
+  Das Herz ist ein Hohlmuskel, etwa so groß wie die Faust. Es hat vier Räume: zwei Vorhöfe, die das Blut aufnehmen, und zwei Kammern, die es kräftig hinauspumpen. Eine Scheidewand trennt die rechte von der linken Hälfte, darum mischen sich sauerstoffarmes und sauerstoffreiches Blut nicht. Vier Herzklappen wirken wie Ventile und lassen das Blut nur in eine Richtung fließen. Die linke Kammer hat die dickere Wand, weil sie das Blut durch den ganzen Körper drücken muss. Das Herz arbeitet damit wie zwei Pumpen. Die Gefäße und den Weg des Blutes zeigt die nächste Seite.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Das Sauerstoff-Teilchen und das Nährstoff-Teilchen fahren im Blut, aber das Blut bleibt nicht von allein in Bewegung.
+          Nach dieser Seite kannst du den Bau des Herzens beschreiben und erklären, wie es als Pumpe arbeitet.
+  - type: section
+    id: einstieg
+    title: Erst die Faust ballen
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Balle eine Hand zur Faust. So groß ist ungefähr dein Herz. Es sitzt in der Mitte der Brust, etwas nach links
+              geneigt, geschützt hinter dem Brustbein und den Rippen. Leg die Hand auf deine Brust und spür, ob du etwas
+              klopfen fühlst. Du musst niemandem sagen, was du gespürt hast.
+      - type: vue-component
+        component: Koerperumriss
+        props:
+          alt: Der Umriss eines Menschen von vorn. Je nach Schalter sind die Lunge mit Luftröhre und das Herz mit den großen Gefäßen eingezeichnet.
+          legend: Was soll der Umriss zeigen?
+          layers:
+            - { id: atmung, label: Lunge und Atemwege }
+            - { id: kreislauf, label: Herz und Gefäße }
+          shown: [atmung, kreislauf]
+          status: "Im Umriss siehst du gerade: {layers}."
+          none: nur den Umriss
+        nojs: |
+          Der Umriss eines Menschen von vorn. In der Mitte der Brust liegt das Herz, die Spitze zeigt etwas nach links unten. Es liegt zwischen den beiden Lungenflügeln. Von ihm gehen große Gefäße nach oben, nach unten, zu den Armen und zu den Beinen.
+      - type: text
+        text: |
+          Im Umriss liegt das Herz zwischen den beiden Lungenflügeln. Schalte die Lunge aus, dann siehst du die Gefäße besser.
+          Die Gefäße verzweigen sich bis in Arme und Beine, damit das Blut überall hinkommt.
+  - type: section
+    id: erklaerung
+    title: "Das Herz: Bau und Aufgabe"
+    blocks:
+      - type: text
+        text: |
+          Das Herz ist eine Pumpe. Es ist kein Hohlraum aus Knochen, sondern ein Muskel. Im Modell siehst du die Räume und
+          Klappen. Die Herzwand ist durchsichtig, damit du hineinsehen kannst. Die Klappen liegen zwischen den Räumen und sind verdeckt: Blende im Modell die Räume aus, dann siehst du sie. „Rechts“ und „links“ meint die Seiten des
+          Körpers: Die rechte Herzhälfte liegt im Bild links.
+      - type: labelled-figure
+        image: images/modell-herz.png
+        alt: "Das Herz von vorn, die Wand durchsichtig. 1 Rechter Vorhof, im Bild links oben, violett. 2 Rechte Kammer, im Bild links unten, dunkelviolett. 3 Linker Vorhof, rötlich, nur klein hinter dem Lungenarterienstamm zu sehen. 4 Linke Kammer, rot, im Bild rechts. 5 Aorta, der rote Bogen oben. 6 Lungenarterie, der blauviolette Stamm. 7 Lungenvenen, rote Äste rechts. 8 Hohlvene, violett, links oben. 9 Segelklappe rechts. 10 Segelklappe links. 11 Taschenklappe der Lungenarterie. 12 Taschenklappe der Aorta."
+        caption: "Das Herz im Modell. Die Farben zeigen nur, was zusammengehört: Rot steht für Blut mit viel Sauerstoff, Blauviolett für Blut mit wenig. Echtes Blut ist nie blau. Die Wand ist durchsichtig, die Klappen sind cremefarben."
+        legend: true
+        model: models/herz.glb
+        labels:
+          - { marker: "1", x: 37.4, y: 50, text: Rechter Vorhof, node: Rechter_Vorhof }
+          - { marker: "2", x: 52.6, y: 71, text: Rechte Kammer, node: Rechte_Kammer }
+          - { marker: "3", x: 61.4, y: 41.7, text: Linker Vorhof, node: Linker_Vorhof }
+          - { marker: "4", x: 66.2, y: 63.3, text: Linke Kammer, node: Linke_Kammer }
+          - { marker: "5", x: 49.7, y: 19.2, text: Aorta, node: Aorta }
+          - { marker: "6", x: 55.5, y: 36.2, text: Lungenarterie, node: Lungenarterie }
+          - { marker: "7", x: 68.5, y: 48.4, text: Lungenvenen, node: Lungenvenen }
+          - { marker: "8", x: 40.1, y: 21.4, text: Hohlvene, node: Obere_Hohlvene }
+          - {
+              marker: "9",
+              x: 45.7,
+              y: 55.7,
+              text: Segelklappe rechts,
+              node: Segelklappe_rechts,
+              at: Punkt_Segelklappe_rechts,
+            }
+          - {
+              marker: "10",
+              x: 58.7,
+              y: 54,
+              text: Segelklappe links,
+              node: Segelklappe_links,
+              at: Punkt_Segelklappe_links,
+            }
+          - {
+              marker: "11",
+              x: 55.5,
+              y: 44.3,
+              text: Taschenklappe Lungenarterie,
+              node: Taschenklappe_Lungenarterie,
+              at: Punkt_Taschenklappe_Lungenarterie,
+            }
+          - {
+              marker: "12",
+              x: 49.3,
+              y: 50.1,
+              text: Taschenklappe Aorta,
+              node: Taschenklappe_Aorta,
+              at: Punkt_Taschenklappe_Aorta,
+            }
+        source: "BodyParts3D, The Database Center for Life Science (DBCLS), https://lifesciencedb.jp/bp3d/; Bild aus dem 3D-Modell gerechnet, Modell bearbeitet (siehe Modell-Nachweis)"
+        author: DBCLS, BodyParts3D
+        licence: CC-BY-SA-4.0
+      - type: section
+        id: bau-des-herzens
+        title: "Die Teile des Herzens: Bau und Aufgabe"
+        blocks:
+          - type: text
+            text: |
+              - **Herzmuskel:** ein Hohlmuskel, etwa so groß wie deine Faust → pumpt Blut, weil er sich zusammenzieht und die Räume im Herzen dabei kleiner werden. Das Blut wird so hinausgedrückt. Er arbeitet dein Leben lang ohne lange Pause.
+              - **Vorhöfe (zwei):** kleinere Räume oben → nehmen das Blut aus Lunge und Körper auf und geben es an die Kammern weiter. Ihre Wand ist dünn, weil sie das Blut nur ein kurzes Stück in die Kammer schieben müssen.
+              - **Kammern (zwei):** größere Räume unten mit dicker Wand → pumpen das Blut mit Kraft aus dem Herzen, weil ihre dicke Wand aus viel Muskel besteht und weit hinausdrücken kann. Die linke Kammer hat die dickere Wand, weil sie das Blut durch den ganzen Körper
+                drücken muss. Die rechte pumpt es nur zur Lunge.
+              - **Scheidewand:** eine Wand mitten durchs Herz → trennt die rechte von der linken Hälfte, sodass sich Blut
+                mit wenig und mit viel Sauerstoff nicht mischen, weil sie keine Öffnung hat. So arbeitet das Herz wie zwei
+                Pumpen nebeneinander.
+              - **Herzklappen (vier):** Segelklappen (zwischen Vorhof und Kammer) und Taschenklappen (zwischen Kammer und Arterie), dünne Segel und Taschen →
+                lassen das Blut nur in eine Richtung fließen, wie Ventile, weil sie sich nur in Fließrichtung öffnen und beim
+                Zurückfließen zuschlagen.
+              - **Große Gefäße** (Arterie heißt: Gefäß vom Herzen weg, Vene: Gefäß zum Herzen hin): Hohlvenen bringen das Blut vom Körper zum rechten Vorhof, die Lungenarterie bringt es von der
+                rechten Kammer zur Lunge, die Lungenvenen bringen es von der Lunge zum linken Vorhof, und die Aorta bringt es von
+                der linken Kammer in den Körper.
+      - type: text
+        text: |
+          Dein Herz schlägt in Ruhe etwa 70 bis 110 Mal in der Minute, von Kind zu Kind verschieden. Bei einem Erwachsenen pumpt es mit jedem Schlag etwa 70 ml Blut.
+      - type: definition
+        term: Herz
+        explanation: Das Herz ist ein Hohlmuskel, der das Blut durch den Körper pumpt. Es hat zwei Vorhöfe und zwei Kammern.
+      - type: definition
+        term: Vorhof
+        explanation: Ein Vorhof ist einer der zwei kleineren Räume oben im Herzen. Er nimmt Blut auf und gibt es an die Kammer weiter.
+      - type: definition
+        term: Kammer
+        explanation: Eine Kammer ist einer der zwei großen Räume unten im Herzen. Sie pumpt das Blut mit Kraft aus dem Herzen.
+      - type: definition
+        term: Scheidewand
+        explanation: Die Scheidewand ist die Wand mitten im Herzen. Sie trennt die rechte von der linken Hälfte.
+      - type: definition
+        term: Herzmuskel
+        explanation: Der Herzmuskel ist die Muskelwand des Herzens. Er zieht sich zusammen und pumpt so das Blut.
+      - type: definition
+        term: Segelklappe und Taschenklappe
+        explanation: Segelklappen liegen zwischen Vorhof und Kammer, Taschenklappen zwischen Kammer und Arterie. Beide lassen das Blut nur in eine Richtung fließen.
+      - type: definition
+        term: Aorta
+        explanation: Die Aorta ist die größte Arterie. Sie führt das Blut aus der linken Kammer in den Körper.
+      - type: definition
+        term: Herzklappe
+        explanation: Eine Herzklappe ist ein Ventil im Herzen. Sie lässt das Blut nur in eine Richtung fließen.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: herz-benennen
+        text: Ordne jedem Teil des Herzens im Bild seinen Namen zu.
+        material:
+          - type: labelled-figure
+            image: images/modell-herz.png
+            alt: "Das Herz von vorn mit fünf nummerierten Teilen: 1 Rechter Vorhof, 2 Rechte Kammer, 4 Linke Kammer, 5 Aorta, 6 Lungenarterie."
+            caption: Das Herz mit fünf nummerierten Teilen.
+            legend: false
+            labels:
+              - { marker: "1", x: 37.4, y: 50, text: Rechter Vorhof }
+              - { marker: "2", x: 52.6, y: 71, text: Rechte Kammer }
+              - { marker: "4", x: 66.2, y: 63.3, text: Linke Kammer }
+              - { marker: "5", x: 49.7, y: 19.2, text: Aorta }
+              - { marker: "6", x: 55.5, y: 36.2, text: Lungenarterie }
+            source: "BodyParts3D, DBCLS, https://lifesciencedb.jp/bp3d/; Bild aus dem 3D-Modell gerechnet, Modell bearbeitet"
+            author: DBCLS, BodyParts3D
+            licence: CC-BY-SA-4.0
+        pairsFrom: material
+        explanation: Die Vorhöfe liegen oben, die Kammern unten. Die Aorta führt aus der linken Kammer in den Körper, die Lungenarterie aus der rechten zur Lunge.
+      - type: single-choice
+        id: klappe-undicht
+        text: "Eine Herzklappe zwischen Kammer und Arterie schließt nicht mehr richtig. Was geschieht wahrscheinlich?"
+        options:
+          - text: Das Herz hört auf zu schlagen, weil die Klappe der Taktgeber ist.
+            correct: false
+            info: Eine Klappe gibt keinen Takt vor. Sie lenkt nur den Fluss. Ist sie undicht, arbeitet das Herz weiter, aber weniger gut.
+          - text: Ein Teil des Blutes fließt zurück, und das Herz muss mehr arbeiten.
+            correct: true
+            info: Die Klappe soll das Zurückfließen verhindern. Fließt Blut zurück, muss das Herz mehr pumpen, damit genug im Körper ankommt.
+          - text: Es fließt mehr Blut in den Körper, weil nichts mehr den Weg bremst.
+            correct: false
+            info: Die Klappe bremst nicht, sie verhindert das Zurückfließen. Ohne sie geht ein Teil des Blutes zurück und fehlt im Körper.
+          - text: Das Blut fließt im Herzen in die andere Richtung, aber das Herz arbeitet wie vorher.
+            correct: false
+            info: Nur ein Teil des Blutes fließt zurück. Das Herz muss darum mehr arbeiten, es arbeitet nicht wie vorher.
+        explanation: Die Klappen halten das Blut auf seinem Weg. Eine undichte Klappe lässt Blut zurück, das Herz muss mehr pumpen.
+      - type: single-choice
+        id: scheidewand-loch
+        text: "Bei manchen Menschen hat die Scheidewand zwischen den Kammern von Geburt an ein kleines Loch. Was bedeutet das für das Blut?"
+        options:
+          - text: Blut kann auf die andere Herzseite fließen und sich mischen.
+            correct: true
+            info: Die Scheidewand trennt die beiden Seiten. Mit einem Loch fließt Blut hinüber, und das belastet das Herz.
+          - text: Das Blut fließt dann schneller und kräftiger durch den ganzen Körper.
+            correct: false
+            info: Das Loch macht das Blut nicht schneller. Es lässt Blut von einer Seite auf die andere.
+          - text: Die Kammern können kein Blut mehr richtig aufnehmen und füllen.
+            correct: false
+            info: Aufnehmen können sie es weiter. Das Loch ändert nur, wohin ein Teil fließt.
+          - text: Die Lunge bekommt dann gar kein Blut mehr aus dem Herzen.
+            correct: false
+            info: Die Lunge bekommt weiter Blut aus der rechten Kammer. Ein Teil geht nur einen anderen Weg.
+        explanation: Die Scheidewand hält die beiden Seiten des Herzens getrennt. Ein Loch lässt Blut hinüberfließen.
+      - type: single-choice
+        id: linke-wand
+        text: "Bei einem Menschen ist das Blut über Jahre schwer durch den Körper zu drücken, zum Beispiel wegen sehr enger Gefäße. Was geschieht wahrscheinlich mit der Wand seiner linken Kammer?"
+        options:
+          - text: Sie wird dünner, weil sie sich schont.
+            correct: false
+            info: Ein Muskel, der mehr arbeiten muss, wird kräftiger und nicht dünner. Das kennst du vom Arm oder Bein.
+          - text: Sie bleibt gleich, denn die Herzwand wächst nicht mit.
+            correct: false
+            info: Herzmuskel passt sich an, wie andere Muskeln. Bei mehr Arbeit wird er kräftiger.
+          - text: Sie wird dicker, wie ein Muskel, der viel arbeiten muss.
+            correct: true
+            info: Die linke Kammer drückt das Blut durch den Körper. Muss sie mehr Kraft aufbringen, wird ihre Wand dicker.
+          - text: Die rechte Kammer übernimmt die Arbeit, und die linke wird kleiner.
+            correct: false
+            info: Die rechte Kammer pumpt nur zur Lunge. Sie kann die Arbeit der linken nicht übernehmen.
+        explanation: Die Wand einer Kammer ist so dick, wie es ihre Arbeit verlangt. Mehr Arbeit macht sie dicker.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Das Herz pumpt das Blut in Röhren durch den ganzen Körper. Wie diese Röhren gebaut sind und welchen Weg das Blut
+          nimmt, zeigt die nächste Seite.

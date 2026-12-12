@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Kurz wiederholen, wie die Nahrung durch die Verdauungsorgane wandert.
+recap: biologie/verdauungsorgane
+scope: |
+  Diese Seite wiederholt, was aus der Verdauung gebraucht wird: Die Nahrung wandert durch Mund, Speiseröhre, Magen, Dünndarm und Dickdarm. Im Dünndarm gehen die Nährstoffe ins Blut über. Die Innenwand des Dünndarms hat viele kleine Falten, die Darmzotten. Sie machen die Fläche groß, durch die Nährstoffe aufgenommen werden. Auf der Seite zur Oberflächenvergrößerung werden sie mit den Lungenbläschen verglichen.
+blocks:
+  - type: text
+    text: |
+      Auf einer der nächsten Seiten vergleichst du die Lunge mit dem Darm. Dafür brauchst du, was du über die Verdauungsorgane weißt. Kannst du das schon? Ich kann den Weg der Nahrung durch die Verdauungsorgane beschreiben und erklären, was in jedem Organ geschieht.
+
+      Zur Erinnerung: Die Nahrung wandert durch Mund, Speiseröhre, Magen, Dünndarm und Dickdarm. Im Dünndarm gehen die Nährstoffe ins Blut über. Seine Innenwand hat viele kleine Finger, die Darmzotten.
+  - type: self-test
+    question: Wo gehen die Nährstoffe aus dem Essen ins Blut über?
+    options:
+      - text: im Magen
+        correct: false
+        info: Im Magen wird die Nahrung nur durchgeknetet und mit Magensaft gemischt. Die Nährstoffe gehen erst später ins Blut über.
+      - text: im Dünndarm
+        correct: true
+        info: Der Dünndarm ist lang, und seine Innenwand hat viele Darmzotten. Durch sie gehen die Nährstoffe ins Blut.
+      - text: im Dickdarm
+        correct: false
+        info: Im Dickdarm wird dem Rest der Nahrung vor allem Wasser entzogen.
+    right: Genau, der Dünndarm nimmt die Nährstoffe auf.
+    wrong: Lies noch einmal die Erinnerung auf dieser Seite, wo die Nährstoffe ins Blut kommen.

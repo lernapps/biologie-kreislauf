@@ -1,0 +1,77 @@
+<!-- Eigene Zeichnung, CC BY-SA 4.0, Oliver Jägle. Unten rechts ist Platz für das Lizenzzeichen frei. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img">
+  <title>Sporttag: Selin und Jona sitzen auf einer Bank und fühlen ihren Puls, Frau Berg hält eine Stoppuhr hoch, neben ihnen sitzt Mia mit dem Sauerstoff-Teilchen auf der Schulter</title>
+  <desc>Sportplatz mit Rasen, roter Laufbahn, hellem Sandplatz und Pylonen. Links steht Frau Berg und hält eine Stoppuhr ohne Ziffern hoch. Auf einer Holzbank sitzen Selin im orangen und Jona im grünen Shirt nebeneinander. Beide halten einen Unterarm hoch und legen zwei Finger der anderen Hand an das Handgelenk. Etwas weiter rechts auf der Bank sitzt Mia im gelben Shirt. Auf ihrer Schulter sitzt das kleine blaue Sauerstoff-Teilchen und lächelt.</desc>
+  <defs>
+    <g id="kind-jona" stroke="#333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M14 168 C8 120 22 88 50 84 C78 88 92 120 86 168 C70 178 30 178 14 168 Z" fill="#2f9e5b"/>
+      <path d="M37 90 Q50 101 63 90" fill="none" stroke="#17603a" stroke-width="3"/>
+      <ellipse cx="50" cy="52" rx="30" ry="32" fill="#f3d2b3"/>
+      <path d="M19 52 Q13 14 50 11 Q87 14 81 52 Q79 37 67 30 Q48 39 31 32 Q22 38 19 52 Z" fill="#a9843c"/>
+      <circle cx="40" cy="56" r="3" fill="#222"/><circle cx="60" cy="56" r="3" fill="#222"/>
+      <path d="M41 68 Q50 76 59 68" fill="none"/>
+    </g>
+    <g id="kind-selin" stroke="#333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M14 168 C8 120 22 88 50 84 C78 88 92 120 86 168 C70 178 30 178 14 168 Z" fill="#e8782e"/>
+      <path d="M37 90 Q50 101 63 90" fill="none" stroke="#9c4310" stroke-width="3"/>
+      <ellipse cx="89" cy="66" rx="9" ry="25" transform="rotate(-14 89 66)" fill="#222"/>
+      <ellipse cx="50" cy="52" rx="30" ry="32" fill="#d9a67a"/>
+      <path d="M19 56 Q11 14 50 11 Q89 14 81 56 Q80 36 62 25 Q50 21 44 26 Q27 33 19 56 Z" fill="#222"/>
+      <circle cx="84" cy="43" r="4.5" fill="#f2d24b"/>
+      <circle cx="40" cy="56" r="3" fill="#222"/><circle cx="60" cy="56" r="3" fill="#222"/>
+      <path d="M42 68 Q50 75 58 68" fill="none"/>
+    </g>
+    <g id="kind-mia" stroke="#333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M14 168 C8 120 22 88 50 84 C78 88 92 120 86 168 C70 178 30 178 14 168 Z" fill="#e8c21f"/>
+      <path d="M37 90 Q50 101 63 90" fill="none" stroke="#8f7400" stroke-width="3"/>
+      <ellipse cx="50" cy="52" rx="30" ry="32" fill="#f6dcc3"/>
+      <path d="M18 60 Q7 52 15 41 Q7 28 21 22 Q22 7 38 12 Q49 1 61 11 Q77 6 80 22 Q93 28 85 41 Q93 52 82 60 Q85 46 76 40 Q66 34 50 35 Q34 34 24 40 Q15 46 18 60 Z" fill="#c8452a"/>
+      <path d="M17 36 Q50 20 83 36 L84 44 Q50 28 16 44 Z" fill="#2a8f9d"/>
+      <circle cx="40" cy="56" r="3" fill="#222"/><circle cx="60" cy="56" r="3" fill="#222"/>
+      <g fill="#a85a2a" stroke="none"><circle cx="44" cy="63" r="1.4"/><circle cx="50" cy="65" r="1.4"/><circle cx="56" cy="63" r="1.4"/></g>
+      <path d="M42 70 Q50 77 58 70" fill="none"/>
+    </g>
+    <g id="lehrerin-berg" stroke="#333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M14 168 C8 120 22 88 50 84 C78 88 92 120 86 168 C70 178 30 178 14 168 Z" fill="#2c4a7c"/>
+      <path d="M50 96 L50 174" fill="none" stroke="#c9d6ea"/>
+      <path d="M32 94 L50 128 L68 94" fill="none" stroke="#f2d24b" stroke-width="2.5"/>
+      <rect x="53" y="125" width="11" height="6" rx="1.5" fill="#e9e9e9"/><circle cx="50" cy="132" r="6.5" fill="#e9e9e9"/>
+      <ellipse cx="50" cy="52" rx="30" ry="32" fill="#8a5a3c"/>
+      <path d="M19 50 Q13 12 50 10 Q87 12 81 50 Q78 33 64 27 Q50 23 36 27 Q22 33 19 50 Z" fill="#c4c4c4"/>
+      <circle cx="39" cy="56" r="8.5" fill="#fff" fill-opacity=".5" stroke="#222"/><circle cx="61" cy="56" r="8.5" fill="#fff" fill-opacity=".5" stroke="#222"/><path d="M47.5 56 L52.5 56 M30.5 55 L21 52 M69.5 55 L79 52" fill="none" stroke="#222"/>
+      <circle cx="39" cy="56" r="2.6" fill="#222" stroke="none"/><circle cx="61" cy="56" r="2.6" fill="#222" stroke="none"/>
+      <path d="M41 70 Q50 80 59 70 Z" fill="#fff" stroke="#222"/>
+    </g>
+    <g id="teilchen-sauerstoff" stroke="#1f4e7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="18" cy="16" rx="16" ry="14.5" fill="#5aa9e6"/>
+      <path d="M7 11 Q9 5.5 15 4.5" fill="none" stroke="#fff" stroke-width="2.4"/>
+      <circle cx="13" cy="15" r="2.2" fill="#222" stroke="none"/><circle cx="23" cy="15" r="2.2" fill="#222" stroke="none"/>
+      <path d="M13 21 Q18 26 23 21" fill="none" stroke="#222" stroke-width="1.6"/>
+    </g>
+    <g id="pylon" stroke="#333" stroke-width="2" stroke-linejoin="round">
+      <path d="M-14 0 L14 0 L14 -5 L-14 -5 Z" fill="#f07a1c"/>
+      <path d="M-10 -5 L-3 -36 L3 -36 L10 -5 Z" fill="#f07a1c"/>
+      <path d="M-7.3 -17 L7.3 -17 L5.6 -24.5 L-5.6 -24.5 Z" fill="#fff" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <!-- Hintergrund wie klasse-6b-atmen.svg -->
+  <rect width="640" height="340" fill="#cfe8f5"/>
+  <path d="M0 62 Q320 44 640 60 L640 124 L0 124 Z" fill="#7cc05f"/>
+  <path d="M0 62 Q320 44 640 60" fill="none" stroke="#3f7a2c" stroke-width="2"/>
+  <rect y="118" width="640" height="56" fill="#cf6a45"/>
+  <path d="M0 118 H640 M0 174 H640" stroke="#7a3219" stroke-width="2"/>
+  <path d="M0 136.5 H640 M0 155.5 H640" stroke="#fff" stroke-width="2" stroke-opacity=".85"/>
+  <rect y="175" width="640" height="165" fill="#efe6c8"/>
+  <use href="#pylon" transform="translate(34,150) scale(.8)"/>
+  <use href="#pylon" transform="translate(600,150) scale(.8)"/>
+  <g fill="#000" fill-opacity="0.13"><ellipse cx="88" cy="318" rx="46" ry="6"/><ellipse cx="372" cy="328" rx="196" ry="6"/></g>
+  <g id="bank-hinten" stroke="#333" stroke-width="2" stroke-linejoin="round"><path d="M196 236 h12 v56 h-12 Z M536 236 h12 v56 h-12 Z" fill="#a9713f"/><rect x="180" y="228" width="384" height="20" rx="3" fill="#c08850"/></g>
+  <use href="#lehrerin-berg" transform="translate(40,152) scale(.92)"/>
+  <g id="stoppuhr-arm" stroke="#333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M112 258 L146 218" stroke-width="16"/><path d="M112 258 L146 218" stroke="#2c4a7c" stroke-width="12"/><ellipse cx="151" cy="210" rx="9" ry="8" fill="#8a5a3c"/><rect x="147" y="162" width="8" height="9" rx="1.5" fill="#bdbdbd"/><path d="M162 170 l5 -5" stroke-width="4"/><circle cx="151" cy="188" r="18" fill="#fff" stroke-width="2.5"/><circle cx="151" cy="188" r="18" fill="none" stroke="#d33a2c" stroke-width="1.5" stroke-dasharray="1.5 7.92" transform="rotate(-92 151 188)"/><path d="M151 173 v4 M151 199 v4 M136 188 h4 M162 188 h4" stroke-width="1.8"/><path d="M151 188 L159 178" stroke="#d33a2c" stroke-width="2.4"/><circle cx="151" cy="188" r="2" fill="#333"/></g>
+  <use href="#kind-selin" transform="translate(206,160) scale(.8)"/><g transform="translate(206,160) scale(.8)" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 112 Q13 134 28 152 M78 112 Q89 132 78 146" fill="none" stroke="#9c4310" stroke-width="3"/><path d="M29 151 L40 122" stroke-width="13" fill="none"/><path d="M29 151 L40 122" stroke="#d9a67a" stroke-width="9" fill="none"/><ellipse cx="43" cy="110" rx="7" ry="9" transform="rotate(18 43 110)" fill="#d9a67a"/><path d="M77 146 L60 130" stroke-width="13" fill="none"/><path d="M77 146 L60 130" stroke="#d9a67a" stroke-width="9" fill="none"/><path d="M54 124 L41 120 M54 129 L42 126" stroke-width="7.5" fill="none"/><ellipse cx="57" cy="127" rx="7.5" ry="7" fill="#d9a67a"/><path d="M54 124 L41 120 M54 129 L42 126" stroke="#d9a67a" stroke-width="3.8" fill="none"/></g>
+  <use href="#kind-jona" transform="translate(302,160) scale(.8)"/><g transform="translate(302,160) scale(.8)" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 112 Q13 134 28 152 M78 112 Q89 132 78 146" fill="none" stroke="#17603a" stroke-width="3"/><path d="M29 151 L40 122" stroke-width="13" fill="none"/><path d="M29 151 L40 122" stroke="#f3d2b3" stroke-width="9" fill="none"/><ellipse cx="43" cy="110" rx="7" ry="9" transform="rotate(18 43 110)" fill="#f3d2b3"/><path d="M77 146 L60 130" stroke-width="13" fill="none"/><path d="M77 146 L60 130" stroke="#f3d2b3" stroke-width="9" fill="none"/><path d="M54 124 L41 120 M54 129 L42 126" stroke-width="7.5" fill="none"/><ellipse cx="57" cy="127" rx="7.5" ry="7" fill="#f3d2b3"/><path d="M54 124 L41 120 M54 129 L42 126" stroke="#f3d2b3" stroke-width="3.8" fill="none"/></g>
+  <use href="#kind-mia" transform="translate(446,160) scale(.8)"/>
+  <use href="#teilchen-sauerstoff" transform="translate(503,216) scale(.8)"/>
+  <g id="bank-vorn" stroke="#333" stroke-width="2" stroke-linejoin="round"><path d="M198 302 h12 v24 h-12 Z M534 302 h12 v24 h-12 Z" fill="#a9713f"/><rect x="172" y="286" width="400" height="18" rx="3" fill="#c08850"/><path d="M176 295 H568" stroke-width="1.2" stroke="#7a4e22" fill="none"/></g>
+  <use href="#pylon" transform="translate(604,294) scale(.9)"/>
+</svg>

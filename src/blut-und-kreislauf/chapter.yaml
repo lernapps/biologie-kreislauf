@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Blut, Herz und Kreislauf
+summary: |
+  Das Sauerstoff-Teilchen ist im Blut angekommen. Hier trifft es das Nährstoff-Teilchen, und beide fahren mit dem Herzen
+  als Pumpe durch den Körper bis in die Muskelzelle. Am Ende misst die Klasse 6b den Puls und erklärt, warum er bei
+  Anstrengung steigt.
+pages: [start, blut, herz-und-blutkreislauf, kreislauf, koerperliche-belastung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /blut-und-kreislauf/blut/#bestandteile
+        - /blut-und-kreislauf/blut/#hoehe
+        - /blut-und-kreislauf/blut/#plaettchen-fehlen
+    - exercises:
+        - /blut-und-kreislauf/herz-und-blutkreislauf/#herz-benennen
+        - /blut-und-kreislauf/herz-und-blutkreislauf/#scheidewand-loch
+        - /blut-und-kreislauf/herz-und-blutkreislauf/#linke-wand
+    - exercises:
+        - /blut-und-kreislauf/kreislauf/#lungenarterie
+        - /blut-und-kreislauf/kreislauf/#venenklappen
+        - /blut-und-kreislauf/kreislauf/#weg-des-blutes
+    - exercises:
+        - /blut-und-kreislauf/koerperliche-belastung/#puls-berechnen
+        - /blut-und-kreislauf/koerperliche-belastung/#puls-berechnen
+        - /blut-und-kreislauf/koerperliche-belastung/#kontrolle
+        - /blut-und-kreislauf/koerperliche-belastung/#herz-allein

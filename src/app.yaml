@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: biologie/mensch
+title: Atmung, Blut und Kreislauf
+intro: |
+  Wie kommt die Luft in deinen Körper, und wie kommt der Sauerstoff aus der Luft bis in jeden Muskel? In dieser App begleitest du die Klasse 6b beim Sporttag: Jona, Selin und Mia (alle elf Jahre alt) und ihre Lehrerin Frau Berg.  Zwei kleine Figuren reisen
+  mit: ein blaues **Sauerstoff-Teilchen** aus der Luft und ein goldbraunes **Nährstoff-Teilchen** aus dem Pausenbrot.
+  Du erkundest Lunge, Blut und Herz, misst Puls und Atmung und erklärst, warum Rauchen schadet. Ein Körperumriss zeigt
+  dir, wo im Körper die Lunge, das Herz und die Gefäße liegen. Für die Klassen 5 und 6.
+languages: [de]
+tasks:
+  start: first
+chapters: [atmen, blut-und-kreislauf]
+tutor:
+  rules: |
+    Sprich nie über das Rauchverhalten des Kindes, seiner Familie oder seiner Freunde und frag nicht danach. Bewerte keine Person, die raucht. Erkläre nur, was Rauch in Lunge und Kreislauf bewirkt, sachlich und ohne Angst zu machen. Fragt ein Kind nach eigener Sucht, Krankheit oder eigenem Körper, sage freundlich, dass das am besten mit den Eltern, der Lehrkraft oder einer Ärztin oder einem Arzt besprochen wird; Hilfe beim Aufhören gibt es zum Beispiel auf rauchfrei-info.de. Puls und Atemfrequenz messen die Kinder nur in leichter Bewegung; zeige keine Pflicht, Werte zu nennen. Die Werte der Übungen sind erfunden.
+sources:
+  - title: Klexikon, Lunge
+    url: https://klexikon.zum.de/wiki/Lunge
+  - title: Klexikon, Blut
+    url: https://klexikon.zum.de/wiki/Blut
+  - title: Klexikon, Herz
+    url: https://klexikon.zum.de/wiki/Herz
+  - title: Lungeninformationsdienst, Atmung (Helmholtz Munich)
+    url: https://www.lungeninformationsdienst.de/praevention/atmung-was-ist-das/
+  - title: Deutsches Krebsforschungszentrum, Nikotin (Merkblatt)
+    url: https://www.dkfz.de/de/rauchertelefon/download/FzR_Nikotin.pdf
+  - title: BIÖG, Rauchfrei-Info
+    url: https://www.rauchfrei-info.de/
+  - title: Wikipedia, Erythrozyt (nur Fakten zu Form und Zellkern)
+    url: https://de.wikipedia.org/wiki/Erythrozyt
+  - title: DocCheck Flexikon, Erythrozyt
+    url: https://flexikon.doccheck.com/de/Erythrozyt
+  - title: DAK, Nikotin
+    url: https://www.dak.de/dak/gesundheit/psychische-gesundheit/sucht/tabak-und-nikotin/nikotin-wirkung-folgen-gefahren_155428
+scope:
+  text: |
+    Die App führt in die Atmung, das Blut, das Herz und den Kreislauf des Menschen ein. Sie erklärt den Weg der Atemluft bis
+    in die Lungenbläschen, den Gasaustausch, die Oberflächenvergrößerung an Lunge und Darm, die Bestandteile und Aufgaben
+    des Blutes, den Bau des Herzens, den doppelten Kreislauf und warum Puls und Atmung bei Anstrengung steigen. Rauchen
+    kommt als Schaden an Lunge und Kreislauf vor. Eine Klasse 6b mit Jona, Selin, Mia und Frau Berg und zwei kleinen
+    Teilchen tragen die Geschichte. Wo ein Urteil gefragt ist, zählen die Gründe: Was ist ein Fakt, was eine Wertung,
+    was spricht dafür und dagegen.
+  out:
+    - "Ernährung und Verdauung"
+    - "die Zellatmung als Vorgang in der Zelle"
+    - "Sucht als Vorgang im Gehirn"
+    - "die Abwehr im Blut und Krankheiten"

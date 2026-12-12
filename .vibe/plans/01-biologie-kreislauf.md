@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -132,8 +132,9 @@ Recap: Kapitel 1 `verdauungsorgane` (Darmzotte); Kapitel 2 `verdauungsorgane`, `
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja. Musterseite atmung-und-gasaustausch gut (Körperumriss, Lungenmodell, 3D-Lunge). Figuren und Teilchen beim ersten Auftritt einführen, App muss ohne #410 verständlich sein. Komponenten in Reihenfolge der Seiten bauen, FlaechenModell nur wenn Bedienung wirklich nötig. Plan-Aufgaben nur mit lernapps plan ändern; Vorfall in die Retrospektive.
 
 ### Content method
 

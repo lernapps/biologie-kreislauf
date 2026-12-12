@@ -32,6 +32,7 @@ Lernende der Klassen 5-6 verfolgen mit zwei Figuren (Sauerstoff-Teilchen und Nä
 - Vorhandenes vor Neuem (Nachtrag 3): Lunge, Alveolen, Herz, Blutbestandteile, Doppelkreislauf, Darmzotte, Venenklappe aus freien Zeichnungen (`.vibe/research/bilderliste.md`), Beschriftung über `labelled-figure`. Fable zeichnet nur: Gasaustausch in der Alveole, Lungenmodell Ein-/Ausatmen, Handtuch/Papier-Vergleich, klar rot/blauer Doppelkreislauf, Pulstasten (kein Foto), Sauerstoff-Teilchen, sachliches Raucherlunge-Schema. Grund: keine brauchbare freie Vorlage (englisch, zu dicht, Ekelbild, Baby statt Kind). Geprüfte Vorlagen: siehe Bilderliste.
 - 3D aus BodyParts3D (Nachtrag 6): Herz und Lunge mit Bronchien, vereinfacht. Lizenz laut Archivseite CC BY 4.0 (nicht CC BY-SA 2.1 JP): beim Bau neu prüfen und so nachweisen.
 - Versuch Puls messen: Anleitung mit Sicherheitshinweis; die Übung nutzt erfundene Werte.
+- `scope` ja: die App hat eine `open-task` (Urteil am Fall Rauchen), das Tutor-Urteil braucht den Umfang; `scope` steht in `src/app.yaml` und auf jeder Seite.
 - (guess) Zahlen gerundet: Ruhepuls „etwa 70 bis 100 pro Minute“ (Klexikon 100-150 zu hoch), Lungenbläschen „etwa 300 Millionen“, Fläche „rund 100 m²“ (Quellen 70-140 m²).
 
 ## Notes
@@ -195,13 +196,13 @@ page, which a link. -->
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite K1 `atmung-und-gasaustausch` komplett (Ziel, Einstieg, Erklärung mit Lungenbild, Lungenmodell, 3D-Lunge, Merke, vier bis sechs Übungen mit neuem Fall) und dafür: Körperumriss aus #410 kopieren mit Ebene atmung, Sauerstoff-Teilchen, Lungenzeichnungen (Fable), 3D-Lunge, Tabelle Struktur und Funktion der Seite
+- [x] Musterseite K1 `atmung-und-gasaustausch` komplett (Ziel, Einstieg, Erklärung mit Lungenbild, Lungenmodell, 3D-Lunge, Merke, vier bis sechs Übungen mit neuem Fall) und dafür: Körperumriss aus #410 kopieren mit Ebene atmung, Sauerstoff-Teilchen, Lungenzeichnungen (Fable), 3D-Lunge, Tabelle Struktur und Funktion der Seite
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.

@@ -1,0 +1,316 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Atmung und Gasaustausch
+description: "Den Weg der Atemluft bis in die Lungenbläschen beschreiben und erklären, wie dort Sauerstoff ins Blut kommt."
+competencies: [atmung-und-gasaustausch]
+scope: |
+  Die Atemluft nimmt einen festen Weg: Nase oder Mund, Luftröhre, zwei Bronchien, immer feinere Verzweigungen und am Ende die Lungenbläschen. Die Luftröhre wird von Knorpelspangen offen gehalten. Schleim und Flimmerhärchen fangen Staub ab und schieben ihn Richtung Mund. Die Lunge hat keine Muskeln. Beim Einatmen zieht sich das Zwerchfell zusammen und senkt sich, die Rippenmuskeln heben den Brustkorb, der Brustraum wird größer, und die Luft strömt ein. Beim Ausatmen erschlaffen die Muskeln, der Brustraum wird kleiner, und die Luft strömt hinaus. In den etwa 300 Millionen Lungenbläschen ist die Wand hauchdünn, und ein Netz feiner Blutgefäße, die Kapillaren, umgibt sie. Sauerstoff geht aus der Luft ins Blut, Kohlenstoffdioxid aus dem Blut in die Luft (Gasaustausch). Einatemluft hat etwa 21 % Sauerstoff und etwa 0,04 % Kohlenstoffdioxid, Ausatemluft etwa 17 % Sauerstoff und etwa 4 % Kohlenstoffdioxid.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Die Klasse 6b hat beim Sporttag den Staffellauf gemacht. Mia kommt als Letzte ins Ziel und ist völlig außer Atem.
+          Ein kleines blaues **Sauerstoff-Teilchen** schwebt in ihre Richtung. Es reist ab jetzt durch diese App mit. Nach
+          dieser Seite kannst du seinen Weg von der Nase bis ins Blut beschreiben und erklären, wie dort Sauerstoff ins Blut
+          kommt.
+      - type: figure
+        image: images/klasse-6b-atmen.svg
+        alt: Mia steht vornübergebeugt auf dem Sportplatz, die Hände auf den Knien, und atmet schwer. Jona und Selin stehen neben ihr, Frau Berg mit der Trillerpfeife etwas weiter links. Ein kleines blaues Sauerstoff-Teilchen schwebt zu Mias Gesicht.
+        caption: Mia nach dem Staffellauf. Schau, wo das blaue Sauerstoff-Teilchen hinfliegt.
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: einstieg
+    title: Erst beobachten, dann erklären
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Leg eine Hand flach auf deinen Brustkorb. Atme ruhig ein und aus und spüre, was sich bewegt. Atme dann einmal
+              ganz tief ein. Was merkst du an deiner Hand? Du musst niemandem sagen, was du gespürt hast.
+      - type: text
+        text: |
+          Der Umriss zeigt einen Menschen von vorn. Mit den Schaltern blendest du die Lunge und das Skelett ein und aus.
+          Schau, wo die Lunge im Körper liegt und was sie umgibt.
+      - type: vue-component
+        component: Koerperumriss
+        props:
+          alt: Der Umriss eines Menschen von vorn. Je nach Schalter sind das Skelett und die Lunge mit Luftröhre und Bronchien eingezeichnet.
+          legend: Was soll der Umriss zeigen?
+          layers:
+            - { id: skelett, label: Skelett }
+            - { id: atmung, label: Lunge und Atemwege }
+          shown: [atmung]
+          status: "Im Umriss siehst du gerade: {layers}."
+          none: nur den Umriss
+        nojs: |
+          Der Umriss eines Menschen von vorn. Die Lunge liegt im Brustkorb, die beiden Lungenflügel rechts und links neben
+          dem Herzen. Von oben führt die Luftröhre hinein. Das Skelett schützt sie mit den Rippen.
+  - type: section
+    id: erklaerung
+    title: Der Weg der Luft
+    blocks:
+      - type: text
+        text: |
+          Die Atemluft nimmt immer denselben Weg. Sie strömt durch Nase oder Mund in die **Luftröhre**. Die Luftröhre teilt
+          sich in zwei **Bronchien**, eine für jeden Lungenflügel. Die Bronchien verzweigen sich immer feiner, wie ein Baum,
+          bis sie in winzigen **Lungenbläschen** enden. Zu jedem Teil steht hier: Bau → Aufgabe, weil …
+      - type: labelled-figure
+        image: images/modell-lunge.png
+        alt: "Die Lunge von vorn, durchsichtig rosa, mit dem blauen Bronchialbaum darin. 1 Luftröhre, das Rohr in der Mitte oben. 2 Hauptbronchus rechts, der Ast zur rechten Lunge, im Bild links. 3 Hauptbronchus links, der Ast zur linken Lunge, im Bild rechts. 4 Lungenflügel rechts, der große rosa Flügel links im Bild. 5 Lungenflügel links, der Flügel rechts im Bild. 6 Zwerchfell, die rotbraune Kuppel unter den Lungenflügeln."
+        caption: "Die Atemwege im Modell. Die Lungenflügel sind vereinfacht und durchsichtig, damit du den Baum der Bronchien siehst. Auf den Knopf im Bild drücken, dann kannst du das Modell drehen und Teile ausblenden."
+        legend: true
+        model: models/lunge.glb
+        labels:
+          - { marker: "1", x: 49.2, y: 20.6, text: Luftröhre, node: Luftroehre }
+          - { marker: "2", x: 43.8, y: 48.3, text: Hauptbronchus rechts, node: Hauptbronchus_rechts }
+          - { marker: "3", x: 57.1, y: 46.9, text: Hauptbronchus links, node: Hauptbronchus_links }
+          - { marker: "4", x: 31.5, y: 56.3, text: Lungenflügel rechts, node: Lunge_rechts }
+          - { marker: "5", x: 59.2, y: 31.8, text: Lungenflügel links, node: Lunge_links }
+          - { marker: "6", x: 49, y: 78.8, text: Zwerchfell, node: Zwerchfell }
+        source: "BodyParts3D, The Database Center for Life Science (DBCLS), https://lifesciencedb.jp/bp3d/; Bild aus dem 3D-Modell gerechnet, Modell bearbeitet (siehe Modell-Nachweis)"
+        author: DBCLS, BodyParts3D
+        licence: CC-BY-SA-4.0
+      - type: section
+        id: bau-der-atemwege
+        title: "Die Teile der Atemwege: Bau und Aufgabe"
+        blocks:
+          - type: text
+            text: |
+              - **Luftröhre:** ein Rohr mit Knorpelspangen in der Wand → leitet die Luft zur Lunge, weil die Spangen die
+                Röhre offen halten. Ein weicher Schlauch würde beim Einatmen zusammenfallen.
+              - **Schleim und Flimmerhärchen:** Die Innenwand der Luftröhre und der Bronchien ist feucht und hat winzige
+                Härchen → Staub und Keime bleiben im Schleim hängen, und die Härchen schieben den Schleim Richtung Mund,
+                weil sie sich im Takt bewegen. Dort wird er abgehustet oder verschluckt.
+              - **Bronchien:** Zweige, die sich immer weiter teilen → verteilen die Luft in alle Teile der Lunge, weil jeder
+                Zweig zu einem anderen Stück Lunge führt.
+              - **Lungenflügel:** weiches, schwammiges Gewebe aus Bronchien und Lungenbläschen. Der linke ist etwas kleiner,
+                weil das Herz Platz braucht. Die Lunge hat keine Muskeln und kann sich nicht von selbst aufblasen.
+  - type: section
+    id: einatmen
+    title: Wie die Luft in die Lunge kommt
+    blocks:
+      - type: text
+        text: |
+          Weil die Lunge keine Muskeln hat, arbeiten andere Teile für sie. Das **Zwerchfell** ist ein großer, flacher
+          Muskel unter der Lunge. Er trennt den Brustraum vom Bauchraum. Beim Einatmen zieht sich das Zwerchfell zusammen
+          und senkt sich, und die Rippenmuskeln heben den Brustkorb. Der Brustraum wird größer, in der Lunge sinkt der
+          Druck, und von außen strömt Luft nach. Beim Ausatmen erschlaffen die Muskeln, der Brustraum wird kleiner, und
+          die Luft strömt hinaus.
+      - type: text
+        text: |
+          Das Lungenmodell zeigt das mit einer Flasche. Der Ballon im Inneren ist die Lunge, die Gummihaut unten das
+          Zwerchfell. Zieh den Regler nach unten: Die Haut senkt sich, und du siehst, was mit dem Ballon geschieht. Das
+          Modell hat keine Rippen und kein Rippenfell, und der Ballon ist nicht im Brustkorb festgeklebt wie die Lunge.
+      - type: vue-component
+        component: Lungenmodell
+        props:
+          alt: "Eine durchsichtige Flasche mit einem Röhrchen oben. Im Inneren hängt ein Luftballon am Röhrchen, unten ist die Flasche mit einer Gummihaut verschlossen, an der ein Knopf zum Ziehen sitzt."
+          slider: Gummihaut ziehen
+          breatheIn: Einatmen
+          breatheOut: Ausatmen
+          status: "Im Modell siehst du gerade: {zustand}."
+          states:
+            start: Die Gummihaut ist entspannt, und der Ballon ist klein
+            half: Die Gummihaut ist halb nach unten gezogen, und der Ballon wird größer
+            full: Die Gummihaut ist ganz nach unten gezogen, und der Ballon ist groß
+        nojs: |
+          Das Lungenmodell besteht aus einer Flasche, einem Röhrchen, einem Ballon und einer Gummihaut. Der Ballon steht
+          für die Lunge, die Gummihaut für das Zwerchfell. Zieht man die Gummihaut nach unten, wird der Raum in der Flasche
+          größer, und Luft strömt durch das Röhrchen in den Ballon. Lässt man sie los, wird der Raum kleiner, und die Luft
+          strömt wieder hinaus.
+  - type: section
+    id: gasaustausch
+    title: Was in den Lungenbläschen geschieht
+    blocks:
+      - type: text
+        text: |
+          Die Lungenbläschen sind winzige Blasen, jede etwa 0,2 mm groß. Es gibt etwa 300 Millionen. Ihre Wand ist
+          hauchdünn, höchstens ein Tausendstel Millimeter. Um jedes Bläschen liegt ein Netz aus feinsten Blutgefäßen, den
+          **Kapillaren**. Auch ihre Wand ist hauchdünn. Das Blut kommt aus dem Körper in die Lunge. Im Körper hat es
+          Sauerstoff abgegeben und Kohlenstoffdioxid aufgenommen.
+      - type: labelled-figure
+        image: images/alveole-gasaustausch.svg
+        alt: "Ein Lungenbläschen mit einem Netz feiner Blutgefäße. 1 Lungenbläschen, die große helle Blase. 2 Kapillare, das feine Blutgefäß um die Blase. 3 Sauerstoff-Teilchen, die blauen Kreise, die aus der Blase in das Gefäß wandern. 4 Kohlenstoffdioxid-Teilchen, die grauen Rauten, die aus dem Gefäß in die Blase wandern."
+        caption: "Gasaustausch im Lungenbläschen. Folge den Pfeilen: Welche Teilchen gehen wohin?"
+        legend: true
+        labels:
+          - { marker: "1", x: 51.3, y: 40.5, text: Lungenbläschen }
+          - { marker: "2", x: 79.7, y: 72.1, text: Kapillare }
+          - { marker: "3", x: 52.2, y: 57, text: Sauerstoff-Teilchen }
+          - { marker: "4", x: 33.4, y: 56.5, text: Kohlenstoffdioxid-Teilchen }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Zwischen Luft und Blut liegen nur zwei hauchdünne Wände. Darum ist der Weg für die kleinen Teilchen kurz. In der
+          Luft des Bläschens gibt es viel Sauerstoff, im ankommenden Blut wenig. Die Sauerstoff-Teilchen wandern von
+          selbst dorthin, wo weniger von ihnen sind: ins Blut. Mit dem Kohlenstoffdioxid ist es umgekehrt. Es wandert aus
+          dem Blut in die Luft des Bläschens und wird ausgeatmet. Diesen **Gasaustausch** siehst du auch an den Zahlen der Luft.
+      - type: note
+        title: Was in der Luft steckt, etwa in Prozent
+        blocks:
+          - type: text
+            text: |
+              - **Einatemluft:** etwa 21 % Sauerstoff und etwa 0,04 % Kohlenstoffdioxid
+              - **Ausatemluft:** etwa 17 % Sauerstoff und etwa 4 % Kohlenstoffdioxid
+      - type: definition
+        term: Luftröhre
+        explanation: Die Luftröhre ist das Rohr, das die Luft vom Mund und von der Nase zur Lunge führt. Knorpelspangen halten sie offen.
+      - type: definition
+        term: Bronchien
+        explanation: Die Bronchien sind die Äste der Luftröhre. Sie verzweigen sich immer feiner und enden in den Lungenbläschen.
+      - type: definition
+        term: Lungenbläschen
+        explanation: Lungenbläschen sind winzige Blasen mit hauchdünner Wand am Ende der Bronchien. Hier geht Sauerstoff ins Blut.
+      - type: definition
+        term: Zwerchfell
+        explanation: Das Zwerchfell ist ein großer, flacher Muskel zwischen Brustraum und Bauchraum. Er hilft beim Einatmen.
+      - type: definition
+        term: Kapillare
+        explanation: Eine Kapillare ist ein sehr feines Blutgefäß mit hauchdünner Wand. Durch sie wird Sauerstoff aufgenommen oder abgegeben.
+      - type: definition
+        term: Gasaustausch
+        explanation: Beim Gasaustausch geht Sauerstoff aus der Luft ins Blut und Kohlenstoffdioxid aus dem Blut in die Luft.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Luft ist ein Gemisch aus mehreren Gasen. Beim Atmen ändern sich nur die Anteile der Gase: Der Körper nimmt
+              einen Teil des Sauerstoffs auf und gibt Kohlenstoffdioxid ab.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: lunge-benennen
+        text: Ordne jedem Teil der Atemwege im Bild seinen Namen zu.
+        material:
+          - type: labelled-figure
+            image: images/modell-lunge.png
+            alt: "Die Lunge von vorn mit vier nummerierten Teilen: 1 Luftröhre, 2 Hauptbronchus rechts, 4 Lungenflügel rechts, 6 Zwerchfell."
+            caption: Die Atemwege mit vier nummerierten Teilen.
+            legend: false
+            labels:
+              - { marker: "1", x: 49.2, y: 20.6, text: Luftröhre }
+              - { marker: "2", x: 43.8, y: 48.3, text: Hauptbronchus rechts }
+              - { marker: "4", x: 31.5, y: 56.3, text: Lungenflügel rechts }
+              - { marker: "6", x: 49, y: 78.8, text: Zwerchfell }
+            source: "BodyParts3D, DBCLS, https://lifesciencedb.jp/bp3d/; Bild aus dem 3D-Modell gerechnet, Modell bearbeitet"
+            author: DBCLS, BodyParts3D
+            licence: CC-BY-SA-4.0
+        pairsFrom: material
+        explanation: Die Luftröhre führt die Luft hinein und teilt sich in die Bronchien. Das Zwerchfell liegt als Kuppel unter den Lungenflügeln.
+      - type: matching
+        id: bau-zu-aufgabe
+        text: Welcher Teil macht was? Ordne zu.
+        pairs:
+          - left: Knorpelspangen der Luftröhre
+            right: halten das Rohr offen
+          - left: Flimmerhärchen
+            right: schieben den Schleim mit dem Staub Richtung Mund
+          - left: Zwerchfell
+            right: senkt sich und macht den Brustraum größer
+          - left: Wand der Lungenbläschen
+            right: lässt Sauerstoff und Kohlenstoffdioxid hindurch
+        distractors:
+          - pumpt Blut durch die Lunge
+          - speichert Luft für später
+        explanation: Jeder Teil hat die Form, die zu seiner Aufgabe passt. Die Spangen stützen, die Härchen bewegen Schleim, das Zwerchfell zieht und die dünne Wand lässt Gase durch.
+      - type: single-choice
+        id: lungenmodell-deuten
+        text: "Im Lungenmodell ziehst du an der Gummihaut, und der Ballon im Inneren wird größer. Wie kommt das?"
+        options:
+          - text: Die gespannte Haut presst Luft durch das Röhrchen in den Ballon.
+            correct: false
+            info: Die Haut presst nichts hinein. Im Modell und im Körper wird nicht gedrückt, sondern der Raum geändert.
+          - text: Der Ballon hat einen eigenen Muskel, der ihn von selbst aufzieht.
+            correct: false
+            info: Weder der Ballon noch die Lunge hat einen Muskel. Auch die echte Lunge kann sich nicht selbst aufblasen.
+          - text: Die Flasche bekommt mehr Platz, darum strömt Luft von außen nach.
+            correct: true
+            info: Genau. Die Haut senkt sich, der Raum wird größer, und die Luft strömt von außen nach.
+          - text: Die Haut zieht die Luft aus der Flasche in den Ballon hinein.
+            correct: false
+            info: Die Luft in der Flasche bleibt in der Flasche. Es strömt Luft von außen durch das Röhrchen in den Ballon.
+        explanation: Wird der Raum größer, strömt Luft nach. Beim Atmen wird der Brustraum durch Zwerchfell und Rippen größer.
+      - type: single-choice
+        id: atemspende
+        text: "Bei der Atemspende (Mund-zu-Mund-Beatmung) bläst eine Helferin ihre Ausatemluft in die Lunge eines Menschen, der nicht mehr atmet. Warum kann das helfen?"
+        options:
+          - text: Sie besteht fast ganz aus Sauerstoff, weil der Körper kaum welchen aus der Luft nimmt.
+            correct: false
+            info: Ausatemluft hat etwa 4 % Kohlenstoffdioxid und etwa 17 % Sauerstoff. Sie besteht nicht aus reinem Sauerstoff.
+          - text: Die Luft der Helferin pumpt mit ihrem Druck das Blut durch die Lunge.
+            correct: false
+            info: Luft pumpt kein Blut. Das Blut wird vom Herzen bewegt, die Luft bringt den Sauerstoff in die Lunge.
+          - text: Das Aufblasen reicht schon, denn in der Luft steckt gar kein Sauerstoff.
+            correct: false
+            info: Allein das Aufblasen bringt nichts. Es kommt darauf an, dass Sauerstoff in die Lungenbläschen gelangt.
+          - text: Es steckt noch Sauerstoff darin, der in den Lungenbläschen ins Blut übergehen kann.
+            correct: true
+            info: Der Körper nimmt nur einen Teil des Sauerstoffs auf. In der Ausatemluft sind noch etwa 17 % davon.
+        explanation: Ausatemluft enthält noch etwa 17 % Sauerstoff. Das reicht, damit Sauerstoff ins Blut übergehen kann.
+      - type: single-choice
+        id: luftroehre-ohne-spangen
+        text: "Ein Staubsaugerschlauch aus weichem Gummi fällt zusammen, wenn man kräftig daran saugt. Warum passiert das der Luftröhre beim kräftigen Einatmen nicht?"
+        options:
+          - text: Sie besteht aus Muskeln, die sich beim Einatmen von selbst weiten.
+            correct: false
+            info: In der Wand liegen Knorpelspangen, die immer stützen. Muskeln, die sich beim Einatmen weiten, gibt es dort nicht.
+          - text: In ihrer Wand liegen feste Knorpelspangen, die das Rohr stützen.
+            correct: true
+            info: Die Spangen stützen die Wand wie die Ringe eines Gartenschlauchs. Dadurch bleibt der Weg für die Luft frei.
+          - text: Die einströmende Luft bläst sie wie einen Schlauch von innen auf.
+            correct: false
+            info: Beim Einatmen sinkt der Druck in der Röhre. Würde nichts stützen, zöge die Wand sich eher zusammen.
+          - text: Die Flimmerhärchen drücken die Wand nach außen und halten sie offen.
+            correct: false
+            info: Die Flimmerhärchen schieben Schleim Richtung Mund. Das Rohr offen halten die Knorpelspangen.
+        explanation: Knorpelspangen halten die Luftröhre offen, weil sie fest sind und trotzdem etwas nachgeben.
+      - type: single-choice
+        id: dickere-wand
+        text: "Bei einer Krankheit wird die Wand zwischen den Lungenbläschen und den Kapillaren dicker. Was ist wahrscheinlich die Folge?"
+        options:
+          - text: Weniger Sauerstoff kommt ins Blut, weil der Weg für die Teilchen länger wird.
+            correct: true
+            info: Je dicker die Wand, desto länger der Weg. Dann wandern weniger Teilchen in derselben Zeit hindurch.
+          - text: Mehr Sauerstoff kommt ins Blut, weil die Wand besser schützt.
+            correct: false
+            info: Die Wand muss nichts schützen, sie soll Gase durchlassen. Dick bremst den Austausch.
+          - text: Es ändert sich nichts, weil Gase durch dicke Wände genauso schnell kommen wie durch dünne.
+            correct: false
+            info: Durch eine dickere Wand wandern die Teilchen langsamer. Eine hauchdünne Wand ist deshalb wichtig.
+          - text: Das Kohlenstoffdioxid bleibt in der Luft und geht gar nicht ins Blut, aber der Sauerstoff geht frei.
+            correct: false
+            info: Beide Gase müssen durch dieselbe Wand. Wird sie dicker, wird beides gebremst.
+        explanation: Bei einer dicken Wand ist der Weg länger. Es kommt weniger Sauerstoff ins Blut.
+      - type: true-false
+        id: lunge-saugt
+        text: "Die Lunge hat Muskeln und zieht damit die Luft selbst ein."
+        answer: false
+        explanation: Die Lunge hat keine Muskeln. Zwerchfell und Rippenmuskeln machen den Brustraum größer, und dann strömt die Luft ein.
+      - type: ordering
+        id: weg-der-luft
+        text: In welcher Reihenfolge strömt die Atemluft durch den Körper? Beginne mit dem ersten Teil.
+        items:
+          - Nase oder Mund
+          - Luftröhre
+          - Bronchien
+          - Lungenbläschen
+        explanation: Die Luft strömt von außen immer weiter nach innen, und die Wege werden dabei feiner.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Mia atmet wieder ruhiger. Das Sauerstoff-Teilchen ist in einem Lungenbläschen angekommen und geht ins Blut über.
+          Im Rauch einer Zigarette stecken aber Stoffe, die diesen Weg stören. Das ist das Thema der nächsten Seite.

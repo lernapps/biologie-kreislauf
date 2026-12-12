@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Kurz wiederholen, wofür die Zellen Sauerstoff und Nährstoffe brauchen.
+recap: biologie/zellatmung
+scope: |
+  Diese Seite wiederholt die Zellatmung nur so weit, wie das Kapitel sie braucht: Die Zellen holen mit Sauerstoff Energie aus den Nährstoffen. Dabei entstehen Kohlenstoffdioxid und Wasser. Die Wortgleichung lautet: Traubenzucker + Sauerstoff → Kohlenstoffdioxid + Wasser, dabei wird Energie frei. Je mehr ein Muskel arbeitet, desto mehr Sauerstoff und Nährstoffe braucht er. Wie das im Einzelnen in der Zelle abläuft, gehört nicht in diese App.
+blocks:
+  - type: text
+    text: |
+      Auf der letzten Seite dieses Kapitels brauchst du den Baustein **Zellatmung**: Ich kann die Zellatmung als
+      Wortgleichung angeben und erklären, wozu Zellen Sauerstoff und Nährstoffe brauchen.
+  - type: self-test
+    question: Wozu braucht eine Muskelzelle Sauerstoff und Nährstoffe?
+    options:
+      - text: Mit dem Sauerstoff holt die Zelle Energie aus den Nährstoffen.
+        correct: true
+        info: Das ist die Zellatmung. Die Energie braucht der Muskel zum Arbeiten.
+      - text: Der Sauerstoff wird in der Zelle zu Nährstoffen umgebaut.
+        correct: false
+        info: Sauerstoff ist kein Baustoff für Nährstoffe. Er hilft dabei, Energie aus den Nährstoffen frei zu machen.
+      - text: Die Zelle speichert beides nur für später, ohne es zu verbrauchen.
+        correct: false
+        info: Die Zelle verbraucht beides laufend. Darum muss das Blut immer neuen Nachschub bringen.
+    right: Richtig. Daran knüpft die letzte Seite an.
+    wrong: Lies noch einmal, was die Zelle mit Sauerstoff und Nährstoffen macht.

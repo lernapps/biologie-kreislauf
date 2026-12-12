@@ -178,3 +178,13 @@ Empfehlung: BodyParts3D ist der einzige Weg, der sauber belegt ist (Download-URL
 - Z-Anatomy (Lizenz, Download), NIH 3D (Eintraege), Smithsonian 3D (403): nicht geprueft.
 - BodyParts3D: ZIP nicht geladen/entpackt, OBJ-Namen aus der Teileliste, nicht aus dem Paket.
 - Ausgeschlossen (nicht gesucht/verwendet): Brustraum-lunge-herz-leber-br01/br02.jpg (Praeparat-Fotos, CC BY-SA 4.0, evtl. verstoerend), Vein_art_near.png, Radial_pulse.jpg (Menschenfotos).
+
+## Lizenzen auf der Commons-Dateiseite geprüft (2026-12-12, Web-Fetch-Agent, alle HTTP 200)
+| Datei | Lizenz | Urheber | Beschriftung | Größe | Direktlink |
+|---|---|---|---|---|---|
+| Lungs_diagram_simple.svg | CC BY 2.5 | Patrick J. Lynch | unklar | 483×581 | https://upload.wikimedia.org/wikipedia/commons/9/9e/Lungs_diagram_simple.svg |
+| Bronchial_anatomy.jpg | CC BY 2.5 | Patrick J. Lynch | englisch/lateinisch | 2646×2048 | https://upload.wikimedia.org/wikipedia/commons/0/0f/Bronchial_anatomy.jpg |
+| Heart_diagram-de.svg | CC BY-SA 3.0 | Mr.Average (nach ZooFari) | deutsch | 893×703 | https://upload.wikimedia.org/wikipedia/commons/6/68/Heart_diagram-de.svg |
+| Blutgefäss_&_Blutbestandteile.svg | CC0 | A.Spielhoff | deutsch laut Beschreibung | 512×152 | https://upload.wikimedia.org/wikipedia/commons/d/d4/Blutgef%C3%A4ss_%26_Blutbestandteile.svg |
+| Venous_valve.svg | gemeinfrei (Selbsterklärung) | Was a bee / ZooFari | unklar | 346×203 | https://upload.wikimedia.org/wikipedia/commons/4/4a/Venous_valve.svg |
+| Blutkreislauf_Mensch_vereinfacht.jpg | CC BY-SA 4.0 | Beat Ruest (EXIF: Thomas Wickert) | unklar | 544×685 | https://upload.wikimedia.org/wikipedia/commons/0/02/Blutkreislauf_Mensch_vereinfacht.jpg |

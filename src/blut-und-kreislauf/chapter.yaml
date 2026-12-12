@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Blut, Herz und Kreislauf
+summary: |
+  Das Sauerstoff-Teilchen ist im Blut angekommen. Hier trifft es das Nährstoff-Teilchen, und beide fahren mit dem Herzen
+  als Pumpe durch den Körper bis in die Muskelzelle. Am Ende misst die Klasse 6b den Puls und erklärt, warum er bei
+  Anstrengung steigt.
+pages: [start]

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Atmen und Gasaustausch
+summary: |
+  Mia ist nach dem Staffellauf außer Atem. Was geschieht mit der Luft, die sie einatmet? In diesem Kapitel folgst du dem
+  Sauerstoff-Teilchen durch Mund, Luftröhre und Bronchien bis in die Lungenbläschen, erfährst, was Rauch dort anrichtet,
+  und siehst, warum Lunge und Darm so viel Oberfläche auf so wenig Raum haben.
+pages: [start, atmung-und-gasaustausch]

@@ -1,0 +1,12 @@
+# Erfundene Pulswerte zweier erfundener Kinder (Schläge pro Minute) vor, während und nach einer kurzen Anstrengung.
+- { minute: 0, pulseA: 84, pulseB: 72 }
+- { minute: 1, pulseA: 84, pulseB: 72 }
+- { minute: 2, pulseA: 85, pulseB: 73 }
+- { minute: 3, pulseA: 140, pulseB: 130 }
+- { minute: 4, pulseA: 150, pulseB: 142 }
+- { minute: 5, pulseA: 125, pulseB: 112 }
+- { minute: 6, pulseA: 108, pulseB: 90 }
+- { minute: 7, pulseA: 96, pulseB: 78 }
+- { minute: 8, pulseA: 88, pulseB: 73 }
+- { minute: 9, pulseA: 85, pulseB: 72 }
+- { minute: 10, pulseA: 84, pulseB: 72 }

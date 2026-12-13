@@ -1,0 +1,187 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was Rauch in Lunge und Kreislauf anrichtet
+description: "Beschreiben, wie Rauchen Lunge und Kreislauf schädigt und warum Nikotin abhängig macht, und am Fall ein eigenes Urteil begründen."
+competencies: [rauchen]
+scope: |
+  Zigarettenrauch ist ein Gemisch aus vielen Stoffen, von denen viele giftig sind und etwa 90 Krebs auslösen oder im Verdacht stehen. Teer ist eine klebrige dunkle Masse, die sich in den Atemwegen und auf der Wand der Lungenbläschen absetzt. Giftstoffe im Rauch schädigen die Flimmerhärchen: Der Schleim mit dem Staub wird nicht mehr nach oben geschoben, und der Körper versucht, ihn abzuhusten. Kohlenmonoxid ist ein farbloses, giftiges Gas. Es geht ins Blut und bindet sich an die Blutzellen, die den Sauerstoff tragen, sodass das Blut weniger Sauerstoff transportiert. Nikotin ist der Hauptwirkstoff. Es wirkt nach wenigen Sekunden im Gehirn und macht sehr schnell abhängig. Es lässt auch Puls und Blutdruck (der Druck, mit dem das Blut gegen die Gefäßwand drückt) steigen und belastet so Herz und Gefäße. Der Filter einer Zigarette hält Teer kaum zurück. Auch wer den Rauch nur miteinatmet, nimmt die Stoffe auf (Passivrauchen). Hilfe beim Aufhören gibt es auf rauchfrei-info.de und am Telefon unter 0 800 8 31 31 31. Wie Sucht im Gehirn entsteht, gehört nicht zu dieser App.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          In der Pause auf dem Schulhof erzählt Jona Frau Berg, dass sein Onkel Tom seit vielen Jahren raucht. Er hustet viel und will aufhören. Jona fragt: „Was macht der Rauch eigentlich in seiner Lunge?“ Nach dieser Seite kannst du beschreiben, wie Rauchen Lunge und Kreislauf schädigt und warum Nikotin
+          abhängig macht. Am Ende bildest du dir ein eigenes Urteil und begründest es.
+  - type: section
+    id: einstieg
+    title: Erst genau hinsehen
+    blocks:
+      - type: text
+        text: |
+          Das Bild zeigt einen Schnitt durch die Wand eines Atemwegs, wie du ihn von der Seite „Der Weg der Luft“ kennst: unten die Wand mit den winzigen Härchen, darüber der Schleim und die Luft. Links ist der Atemweg ohne Rauch, rechts mit Rauch.
+          Vergleiche die beiden Hälften und schau, was anders ist.
+      - type: labelled-figure
+        image: images/rauchen-atemweg.svg
+        alt: "Zwei Schnitte durch die Wand eines Atemwegs. Links ohne Rauch, rechts mit Rauch. 1 Flimmerhärchen ohne Rauch, aufrechte Härchen links unten. 2 Schleim ohne Rauch, die helle Schicht darüber. 3 Staubkörnchen im Schleim. 4 Pfeil, der zeigt, wohin der Schleim geschoben wird, nämlich Richtung Mund. 5 Flimmerhärchen mit Rauch, kurze geknickte Härchen rechts unten. 6 Teer, dunkle Flecken."
+        caption: Der Atemweg ohne und mit Rauch. Der Pfeil zeigt, wohin der Schleim geschoben wird. Im Körper führt dieser Weg nach oben zum Mund, im Bild zeigt der Pfeil nach rechts. Vergleiche die Härchen, den Schleim und die dunklen Flecken.
+        legend: true
+        labels:
+          - { marker: "1", x: 23, y: 66, text: Flimmerhärchen ohne Rauch }
+          - { marker: "2", x: 41, y: 59, text: Schleim ohne Rauch }
+          - { marker: "3", x: 20, y: 60, text: Staubkörnchen im Schleim }
+          - { marker: "4", x: 25, y: 49, text: "Pfeil, Richtung Mund" }
+          - { marker: "5", x: 73, y: 68, text: Flimmerhärchen mit Rauch }
+          - { marker: "6", x: 64, y: 55, text: Teer }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: erklaerung
+    title: Was im Rauch steckt und was er bewirkt
+    blocks:
+      - type: text
+        text: |
+          Zigarettenrauch ist ein Gemisch aus vielen Stoffen. Viele sind giftig, und etwa 90 können Krebs auslösen oder
+          stehen im Verdacht, es zu tun. Vier Wirkungen sind für diese Seite wichtig. Zu jeder steht hier: Stoff → Wirkung, weil …
+          - **Teer:** eine klebrige, dunkle Masse → setzt sich in den Atemwegen und auf der Wand der Lungenbläschen ab,
+            weil er klebt. Dort sitzt er zwischen Luft und Blut. Der Gasaustausch geht nur durch die Wand, darum kann
+            weniger Sauerstoff ins Blut kommen. Teer verklebt auch die Flimmerhärchen.
+          - **Giftstoffe, die die Flimmerhärchen treffen:** Der Rauch schädigt die Härchen, die sonst den Schleim mit dem Staub Richtung Mund schieben → das Fließband steht, weil die Härchen nicht mehr schlagen. Schleim und Staub bleiben
+            in den Atemwegen. Der Körper will sie loswerden und hustet.
+          - **Kohlenmonoxid:** ein farbloses, giftiges Gas → geht in der Lunge ins Blut und bindet sich an die Blutzellen,
+            die den Sauerstoff tragen. Es hält sich dort fest, darum bleibt weniger Platz für Sauerstoff, und das Blut
+            bringt weniger zu den Zellen. Diese Blutzellen lernst du im nächsten Kapitel genauer kennen.
+          - **Nikotin:** der Hauptwirkstoff im Tabak → kommt nach wenigen Sekunden im Gehirn an und löst dort ein angenehmes Gefühl aus. Lässt es nach, will der Körper mehr. Darum macht Nikotin sehr schnell abhängig, und Aufhören ist schwer. Wie Sucht im Gehirn entsteht, lernst du später. Rauchen belastet auch Herz und Blutgefäße: Puls und Blutdruck steigen, und mit der Zeit werden die Gefäße geschädigt. Herz und Gefäße lernst du im nächsten Kapitel genauer kennen.
+
+          Ein Filter am Ende der Zigarette hält den Teer kaum zurück, und das Kohlenmonoxid geht hindurch. Rauchen mit Filter schadet also trotzdem.
+      - type: text
+        text: |
+          Wer lange raucht, hat oft eine dauerhaft geschädigte Lunge. Dann können Lungenbläschen kaputtgehen und zu großen
+          Blasen verschmelzen. Zusammen haben sie viel weniger Wand als viele kleine, und der Gasaustausch wird schlechter.
+          Auch wer neben Rauchenden sitzt, atmet die Stoffe mit ein. Man nennt das Passivrauchen, und es ist für Kinder
+          besonders schädlich. Wer aufhören möchte, bekommt Hilfe: auf rauchfrei-info.de und am kostenlosen Beratungstelefon
+          0 800 8 31 31 31.
+      - type: definition
+        term: Teer
+        explanation: Teer ist eine klebrige, dunkle Masse im Zigarettenrauch. Sie setzt sich in den Atemwegen und Lungenbläschen ab.
+      - type: definition
+        term: Kohlenmonoxid
+        explanation: Kohlenmonoxid ist ein farbloses, giftiges Gas im Rauch. Es nimmt im Blut den Platz des Sauerstoffs weg.
+      - type: definition
+        term: Blutdruck
+        explanation: Der Blutdruck ist der Druck, mit dem das Blut gegen die Wand der Gefäße drückt.
+      - type: definition
+        term: Nikotin
+        explanation: Nikotin ist der Hauptwirkstoff im Tabak. Es macht sehr schnell abhängig und lässt Puls und Blutdruck steigen.
+      - type: definition
+        term: Flimmerhärchen
+        explanation: Flimmerhärchen sind winzige Härchen in den Atemwegen. Sie schieben Schleim mit Staub Richtung Mund.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Rauchen schadet nicht nur der Lunge. Der Rauch geht auch ins Blut und belastet Herz und Gefäße. Bei einem Urteil hilft es, Fakten und Wertungen zu trennen. Ein **Fakt** lässt sich prüfen oder messen. Eine **Wertung** ist, wie jemand etwas findet.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: stoff-wirkung
+        text: Zu jeder Beobachtung gehört eine Ursache im Rauch. Ordne zu.
+        pairs:
+          - left: Ein Mensch hustet viel Schleim ab.
+            right: Die Flimmerhärchen sind geschädigt.
+          - left: Das Blut trägt trotz gesunder Lunge weniger Sauerstoff.
+            right: Kohlenmonoxid sitzt an den Blutzellen.
+          - left: Ohne Zigarette wird jemand unruhig und will eine.
+            right: Nikotin hat abhängig gemacht.
+          - left: Die Wand der Lungenbläschen ist dunkel belegt.
+            right: Teer hat sich abgesetzt.
+        distractors:
+          - Das Zwerchfell ist gelähmt.
+        explanation: Jede Beobachtung hat eine eigene Ursache im Rauch. Die Härchen, das Kohlenmonoxid, das Nikotin und der Teer wirken verschieden.
+      - type: single-choice
+        id: husten
+        text: "Jonas Onkel Tom raucht seit Jahren und hustet viel. Welche Erklärung passt?"
+        options:
+          - text: Der Rauch verbrennt die Lunge, und der Husten kommt von den Brandstellen.
+            correct: false
+            info: Rauch verbrennt die Lunge nicht. Er schädigt die Härchen, und der Schleim bleibt liegen.
+          - text: Der Teer verklebt das Zwerchfell, und es zuckt beim Atmen.
+            correct: false
+            info: Teer setzt sich in den Atemwegen und Bläschen ab. Husten ist eine Abwehr der Atemwege gegen Schleim und Reiz.
+          - text: Die Härchen schaffen den Schleim nicht fort, der Körper will ihn los.
+            correct: true
+            info: Der Rauch schädigt die Flimmerhärchen. Schleim und Staub bleiben liegen, und Husten ist die Abwehr des Körpers.
+          - text: Die Lunge hat sich an den Rauch gewöhnt und hustet zur Übung.
+            correct: false
+            info: Eine Gewöhnung gibt es hier nicht. Der Husten zeigt, dass die Atemwege mit dem Schleim nicht fertig werden.
+        explanation: Wo die Härchen nicht mehr arbeiten, bleibt Schleim liegen, und der Körper hustet ihn aus.
+      - type: single-choice
+        id: staffellauf
+        text: "Zwei Erwachsene laufen gleich schnell dieselbe Strecke und sind etwa gleich fit. Eine raucht seit Jahren, der andere nie. Wer ist wahrscheinlich früher außer Atem, und warum?"
+        options:
+          - text: Der Nichtraucher, denn sein Blut trägt mehr Sauerstoff und verbraucht ihn schneller.
+            correct: false
+            info: Wer nicht raucht, hat mehr freien Platz für Sauerstoff im Blut. Dass er ihn schneller verbraucht, stimmt nicht.
+          - text: "Die Raucherin: Ihr Blut trägt weniger Sauerstoff, und Teer behindert die Bläschen."
+            correct: true
+            info: Weniger Sauerstoff im Blut und eine verschmutzte Wand der Lungenbläschen machen den Gasaustausch schlechter. Der Körper muss schneller atmen.
+          - text: Beide gleich, denn gleich schnelles Laufen braucht gleich viel Luft.
+            correct: false
+            info: Der Bedarf ist gleich, aber das Rauchen schränkt ein, wie viel Sauerstoff der Körper aufnehmen und weitergeben kann.
+          - text: Der Nichtraucher, weil seine Flimmerhärchen mehr Schleim zu schieben haben.
+            correct: false
+            info: Bei Nichtrauchenden arbeiten die Härchen gut. Es bleibt kaum Schleim liegen.
+        explanation: Beim Rauchen sinkt der Sauerstoff, den das Blut tragen kann, und der Gasaustausch wird schlechter. Wer raucht, ist bei gleicher Anstrengung früher außer Atem.
+      - type: single-choice
+        id: filter
+        text: "Eine Werbung sagt: „Mit Filter kommt kaum Schädliches in die Lunge.“ Was stimmt?"
+        options:
+          - text: Teer bleibt kaum hängen, und Kohlenmonoxid geht hindurch.
+            correct: true
+            info: Filter fangen nur wenig. Teer und Kohlenmonoxid kommen trotzdem in Lunge und Blut.
+          - text: Der Filter hält den Rauch ganz zurück, und es bleibt Nikotin übrig.
+            correct: false
+            info: Der Filter hält den Rauch nicht zurück. Teer kommt zum großen Teil durch, Kohlenmonoxid ganz.
+          - text: Mit Filter schadet Rauchen vor allem Kindern.
+            correct: false
+            info: Rauch schadet jedem Menschen, mit und ohne Filter.
+          - text: Der Filter macht den Rauch kühl, darum schadet er der Lunge nicht.
+            correct: false
+            info: Kühl oder warm ändert nichts an den Stoffen im Rauch, auch nicht an Teer und Kohlenmonoxid.
+        explanation: Ein Filter schützt kaum. Teer und Kohlenmonoxid gehen trotzdem in den Körper.
+      - type: open-task
+        id: urteil
+        task: |
+          Onkel Tom raucht seit vielen Jahren und überlegt aufzuhören. Er sagt: „Beim Rauchen entspanne ich mich, und aufhören
+          ist anstrengend.“ Jona sagt: „Aber du hustest so viel.“ Schreibe zwei bis vier Sätze. Welche Fakten über Rauch
+          und Lunge sprechen dafür aufzuhören? Was macht es schwer oder spricht dagegen? Wie würdest du entscheiden, und
+          warum?
+        points:
+          - {
+              text: "Du nennst mindestens einen Fakt über die Wirkung von Rauch (zum Beispiel Teer, die Härchen, Kohlenmonoxid).",
+              source: /atmen/rauchen/#erklaerung,
+            }
+          - {
+              text: "Du trennst Fakt und Wertung: Dass sich Onkel Tom beim Rauchen entspannt, ist seine Empfindung und sagt nichts darüber, was der Rauch in der Lunge anrichtet.",
+              source: /atmen/rauchen/#erklaerung,
+            }
+          - {
+              text: "Du nennst, warum Aufhören schwer ist (Nikotin macht abhängig) und wo es Hilfe gibt.",
+              source: /atmen/rauchen/#erklaerung,
+            }
+          - { text: "Du begründest dein Urteil mit weil oder darum.", kind: form }
+        solution: |
+          Dafür spricht: Der Rauch schädigt die Flimmerhärchen, Teer setzt sich in der Lunge ab, und Kohlenmonoxid nimmt im Blut den Platz des Sauerstoffs weg. Das sind Fakten über den Körper. Dass sich Onkel Tom beim Rauchen entspannt, ist seine Empfindung. Sie sagt nichts darüber, was der Rauch in der Lunge anrichtet. Aufhören ist schwer, weil Nikotin schnell abhängig macht. Dagegen hilft Unterstützung, zum Beispiel am Beratungstelefon oder auf rauchfrei-info.de. Eine gute Antwort entscheidet sich und begründet sie mit den Fakten. Es gibt nicht nur eine richtige Entscheidung, aber die Gründe sollen zu den Fakten passen.
+        hint: Überlege zuerst, was im Körper geschieht, und dann, was Onkel Tom fühlt. Das sind zwei verschiedene Dinge.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Frau Berg lächelt Jona zu: Mit Hilfe kann Onkel Tom aufhören. Auf der nächsten Seite siehst du, warum die Lunge so
+          viel Wand auf wenig Raum hat. Dafür vergleichst du sie mit dem Darm.

@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+# Entwurf des Katalogeintrags für lernapps/apps, Datei entries/biologie-kreislauf.yaml.
+# `commit`: volle Id des Squash-Commits auf main nach dem Merge (git rev-parse HEAD), erst dann eintragen.
+title: Atmung, Blut und Kreislauf
+subject: biologie
+grades: [5, 6]
+summary: >-
+  Du folgst einem Sauerstoff-Teilchen von der Luft in die Lunge, ins Blut und bis in die Muskelzelle. Du erklärst
+  Atmung, Gasaustausch, Blut, Herz und Kreislauf, siehst Lunge und Herz in 3D, misst Puls und Atmung und überlegst,
+  warum Rauchen schadet. Mit vielen Aufgaben und Rückmeldung zu jedem Fehler.
+url: https://lernapps.net/biologie-kreislauf/
+strand: biologie/mensch
+keywords:
+  [
+    Atmung,
+    Lunge,
+    Gasaustausch,
+    Blut,
+    Herz,
+    Kreislauf,
+    Puls,
+    Rauchen,
+    Lungenbläschen,
+    Oberflächenvergrößerung,
+    Atemfrequenz,
+  ]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-kreislauf
+commit: "<volle 40-stellige Commit-Id nach dem Merge auf main>"
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  thirdPartyNote: ""
+  checked: false

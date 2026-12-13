@@ -1,0 +1,191 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Viel Fläche auf wenig Raum
+description: "An Lungenbläschen und Darmzotten erklären, warum eine große Oberfläche den Stoffaustausch verbessert."
+competencies: [oberflaechenvergroesserung]
+scope: |
+  Stoffe gehen nur durch eine Fläche aus einem Raum in einen anderen, zum Beispiel durch die Wand der Lungenbläschen oder die Darmwand. Je größer die Fläche, desto mehr Stoff kann in derselben Zeit hindurch. Die Lunge hat etwa 300 Millionen Lungenbläschen. Zusammen haben sie eine Fläche von rund 100 m², viele Dutzend Quadratmeter bis über 100 m²; die Schätzungen schwanken. Das passt in den Brustkorb, weil viele kleine Blasen viel Wand auf wenig Raum haben. Der Dünndarm ist drei bis fünf Meter lang. Seine Innenwand hat Falten und winzige fingerförmige Ausstülpungen, die Darmzotten, und dadurch viel mehr Fläche als ein glattes Rohr. In jeder Zotte liegt ein Netz aus Blutgefäßen, das die Nährstoffe aufnimmt. Teilt man einen Würfel in kleinere Würfel, bleibt die Stoffmenge gleich, aber die Gesamtfläche wächst. Dieses Prinzip heißt Oberflächenvergrößerung.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Selin hat eine Frage: „Die Lunge passt doch in den Brustkorb. Wie schafft sie es, genug Sauerstoff ins Blut zu bringen?“ Nach dieser Seite kannst du an Lungenbläschen und Darmzotten erklären, warum eine große
+          Oberfläche den Stoffaustausch verbessert. Du brauchst dafür, was du über die Lungenbläschen und den Dünndarm
+          weißt.
+  - type: section
+    id: einstieg
+    title: Erst ausprobieren
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Leg ein Blatt Papier flach auf den Tisch und daneben ein zweites, gleich großes, das du zerknüllt hast. Wie viel Platz auf dem Tisch braucht jedes? Streich das zerknüllte Blatt danach wieder glatt: Ist es kleiner geworden?
+      - type: figure
+        image: images/papier-flaeche.svg
+        alt: Zwei gleiche Schachteln. In der linken liegt ein Blatt Papier flach, in der rechten ein zerknülltes Blatt. Darunter zeigen zwei gleich große Rechtecke, dass es dasselbe Blatt ist.
+        caption: Dasselbe Blatt in zwei gleichen Schachteln, von der Seite gesehen. Links liegt es flach und ist nur ein dünner Strich, rechts ist es zerknüllt. Unten zeigt das Gleichheitszeichen, dass es dieselbe Papierfläche ist. Schau, wie viel Platz es jeweils braucht.
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: erklaerung
+    title: Fläche ist, wo etwas ausgetauscht wird
+    blocks:
+      - type: text
+        text: |
+          Sauerstoff geht durch die Wand der Lungenbläschen ins Blut, und Nährstoffe gehen durch die Darmwand ins Blut.
+          Stoffe gehen immer **durch eine Fläche** hindurch. Je größer die Fläche, desto mehr Stoff kommt in derselben Zeit
+          hindurch, so wie mehr Leute durch ein breites Tor passen als durch ein schmales. Man nennt die Fläche eines Körpers oder Organs, durch die Stoffe hinein- oder hinausgehen, seine **Oberfläche**. Bei Lunge und Darm ist das die Innenwand. Wenn ein Organ viel Oberfläche auf wenig Raum hat, spricht man von
+          **Oberflächenvergrößerung**. Zu jedem Beispiel steht hier: Bau → Aufgabe, weil …
+          - **Lungenbläschen:** etwa 300 Millionen winzige Blasen → viel Fläche für den Gasaustausch, weil viele kleine
+            Blasen zusammen viel mehr Wand haben als ein einziger großer Sack. Ausgebreitet wäre die Wand aller Bläschen
+            rund 100 m² groß, so viel wie eine Wohnung. Die Zahl ist eine Schätzung und schwankt je nach Quelle.
+          - **Darmzotten:** Die Innenwand des Dünndarms hat Falten und winzige Finger, die Zotten → viel Fläche, um
+            Nährstoffe aufzunehmen, weil jeder Finger Wand dazu gibt. In jeder Zotte liegt ein Netz aus feinen
+            Blutgefäßen, das die Nährstoffe gleich abtransportiert. Der Dünndarm ist drei bis fünf Meter lang. Seine Innenfläche ist durch die Zotten viel größer als bei einem glatten Rohr.
+      - type: labelled-figure
+        image: images/darmzotte-schema.svg
+        alt: "Schnitt durch die Innenwand des Dünndarms. 1 Darmzotte, ein fingerförmiger Fortsatz der Wand. 2 Blutgefäß, das feine Gefäß im Inneren der Zotte. 3 Nährstoff-Teilchen, die goldbraunen Punkte, die aus der Darmhöhle in die Zotte wandern. 4 Darmhöhle, der Raum mit dem Nahrungsbrei zwischen den Zotten."
+        caption: "Darmzotten im Schnitt. Folge den Pfeilen der Nährstoff-Teilchen von der Darmhöhle ins Blut."
+        legend: true
+        labels:
+          - { marker: "1", x: 50, y: 19, text: Darmzotte }
+          - { marker: "2", x: 47, y: 55, text: Blutgefäß }
+          - { marker: "3", x: 35, y: 30, text: Nährstoff-Teilchen }
+          - { marker: "4", x: 65, y: 50, text: Darmhöhle }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Dass kleine Teile viel Fläche ergeben, kannst du an einem Würfel nachrechnen. Ein Würfel mit 2 cm Kante hat
+          sechs Seiten mit je 2 cm mal 2 cm, also 6 mal 4 cm², das sind 24 cm². Teilst du ihn in 8 Würfel mit 1 cm Kante, hat
+          jeder kleine Würfel 6 cm². Zusammen sind es 8 mal 6 cm², also 48 cm². Die Stoffmenge ist dieselbe geblieben, aber die
+          Fläche hat sich verdoppelt. Der Vergleich mit dem Papier passt nur zum Teil: Beim zerknüllten Blatt liegen die Falten
+          aufeinander, und dort kann nichts hindurch. In der Lunge ist jede Wand frei, auf der einen Seite von Luft, auf
+          der anderen von Blut umspült.
+      - type: definition
+        term: Oberfläche
+        explanation: Die Oberfläche ist die Fläche eines Körpers oder Organs, durch die Stoffe hinein- oder hinausgehen. Bei Lunge und Darm ist es die Innenwand.
+      - type: definition
+        term: Oberflächenvergrößerung
+        explanation: Bei einer Oberflächenvergrößerung hat ein Organ viel Fläche auf wenig Raum, zum Beispiel durch Blasen, Falten oder Zotten.
+      - type: definition
+        term: Darmzotte
+        explanation: Eine Darmzotte ist eine winzige fingerförmige Ausstülpung der Darmwand. Sie nimmt Nährstoffe auf und gibt sie ans Blut.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein großes Organ hat nicht automatisch viel Austauschfläche. Entscheidend ist, wie viel Wand durch Blasen, Falten oder
+              Finger auf wenig Raum Platz hat.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: generated
+        id: wuerfel-teilen
+        given:
+          a: { oneOf: [3, 4, 5] }
+        task:
+          text: "Ein Würfel hat {{a}} cm Kante. Du teilst ihn in lauter kleine Würfel mit 1 cm Kante. Wie groß ist die Oberfläche aller kleinen Würfel zusammen, in cm²?"
+        answer:
+          value: "6 * a * a * a"
+          compare: { number: { format: integer, unit: cm² } }
+        mistakes:
+          - value: "6 * a * a"
+            message: "Das ist die Oberfläche des großen Würfels. Gefragt ist die Fläche aller kleinen Würfel zusammen. Zähle erst, wie viele kleine Würfel es sind."
+          - value: "a * a * a"
+            message: "So viele kleine Würfel gibt es. Jeder hat aber sechs Seiten mit je 1 cm², also 6 cm². Multipliziere noch mit 6."
+        hint: "Wie viele kleine Würfel sind es, und wie groß ist die Oberfläche von einem? Ein Würfel mit 1 cm Kante hat 6 Seiten mit je 1 cm²."
+        steps:
+          - "Es gibt {{a}} mal {{a}} mal {{a}} kleine Würfel. Jeder hat 6 cm² Oberfläche, also sind es zusammen 6 mal diese Zahl."
+      - type: matching
+        id: bau-prinzip
+        text: Was gehört zusammen? Ordne zu, wie die Oberfläche groß wird.
+        pairs:
+          - left: Lunge
+            right: viele winzige Blasen mit dünner Wand
+          - left: Dünndarm
+            right: Falten mit winzigen Fingern in der Innenwand
+          - left: Zerknülltes Papier
+            right: dasselbe Blatt braucht zerknüllt weniger Platz
+        distractors:
+          - eine glatte, harte Wand ohne Falten
+        explanation: Blasen, Finger und Falten sind verschiedene Wege zum selben Ziel, viel Fläche auf wenig Raum.
+      - type: single-choice
+        id: kiemen
+        text: "Fische nehmen Sauerstoff aus dem Wasser auf. Ihre Kiemen bestehen aus sehr vielen dünnen Blättchen mit Blutgefäßen darin. Warum ist das für den Fisch von Vorteil?"
+        options:
+          - text: Sie halten das Wasser fest, damit der Fisch nicht austrocknet.
+            correct: false
+            info: Ein Fisch lebt im Wasser und trocknet nicht aus. Die Blättchen haben eine andere Aufgabe.
+          - text: Zusammen haben sie viel Fläche für den Austausch.
+            correct: true
+            info: Wie bei den Lungenbläschen gilt, dass mehr Fläche mehr Austausch bedeutet. Die Blättchen bringen viel Fläche auf wenig Raum.
+          - text: Das Blut fließt dadurch schneller durch den Körper des Fisches.
+            correct: false
+            info: Das Blut wird vom Herzen bewegt. Die Kiemenblättchen sind nur der Ort des Austauschs.
+          - text: Sie machen den Fisch schwerer, damit er nicht nach oben treibt.
+            correct: false
+            info: Mit Gewicht haben die Kiemen nichts zu tun. Es geht um den Austausch von Sauerstoff.
+        explanation: Auch Kiemen lösen das Problem durch Oberflächenvergrößerung. Viele Blättchen ergeben viel Fläche.
+      - type: single-choice
+        id: darm-glatt
+        text: "Angenommen, die Innenwand des Dünndarms wäre ganz glatt, ohne Falten und ohne Zotten. Was wäre wahrscheinlich die Folge?"
+        options:
+          - text: Die Aufnahme ins Blut bliebe gleich, denn die Nährstoffe gehen schon im Magen ins Blut.
+            correct: false
+            info: Im Magen werden die Nährstoffe nur weiter zerkleinert. Ins Blut gehen sie im Dünndarm, und dort entscheidet die Fläche.
+          - text: Weniger Nährstoffe gingen pro Zeit ins Blut, der Darm müsste viel länger sein.
+            correct: true
+            info: Weniger Fläche heißt weniger Aufnahme je Zeit. Ein glatter Darm müsste enorm lang sein, um gleich viel aufzunehmen.
+          - text: Es würden mehr Nährstoffe ins Blut gehen, weil nichts den Weg versperrt.
+            correct: false
+            info: Zotten stehen nicht im Weg. Sie vergrößern die Fläche, durch die die Nährstoffe gehen.
+          - text: Nichts würde sich ändern, denn der Darm ist drei bis fünf Meter lang.
+            correct: false
+            info: Die Länge allein reicht nicht. Entscheidend ist die gesamte Fläche der Wand, und die wäre ohne Zotten viel kleiner.
+        explanation: Ohne Zotten wäre die Aufnahmefläche viel kleiner. Es kämen weniger Nährstoffe pro Zeit ins Blut.
+      - type: multiple-choice
+        id: lunge-darm
+        text: "Lungenbläschen und Darmzotten sind sehr verschieden gebaut. Was haben beide gemeinsam? Wähle alle Aussagen, die stimmen."
+        options:
+          - text: Durch ihre Wand gehen Stoffe ins Blut.
+            correct: true
+            info: Beide sind Orte des Stoffaustauschs. In der Lunge geht Sauerstoff ins Blut, im Darm gehen Nährstoffe ins Blut.
+          - text: Sie bringen viel Fläche auf wenig Raum.
+            correct: true
+            info: Das ist die Oberflächenvergrößerung. Blasen in der Lunge, Falten und Finger im Darm.
+          - text: Beide müssen groß sein, damit genug Fläche da ist.
+            correct: false
+            info: Groß sein ist nicht nötig. Blasen, Falten und Finger bringen viel Fläche auf kleinem Raum unter.
+          - text: Ein Netz feiner Blutgefäße liegt an der Wand.
+            correct: true
+            info: Die Kapillaren nehmen die Stoffe auf und bringen sie weg.
+          - text: Beide nehmen die Nährstoffe des Essens auf.
+            correct: false
+            info: Nur die Darmzotten nehmen Nährstoffe auf. In den Lungenbläschen geht Sauerstoff ins Blut.
+        explanation: Beide haben eine dünne Wand mit viel Fläche und ein Netz aus Blutgefäßen. So geht Stoff schnell ins Blut.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Selin lächelt: Die Lunge passt in den Brustkorb, aber ihre Wand ist riesig. Im nächsten Kapitel verfolgst du das Blut mit seinen Teilchen weiter, und das Sauerstoff-Teilchen trifft ein anderes.
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: |
+          Du hast Mias Atemzug vom Mund bis ins Blut verfolgt. Du kannst jetzt:
+          - den Weg der Luft bis in die Lungenbläschen beschreiben und erklären, wie Sauerstoff ins Blut kommt,
+          - sagen, was Rauch in Lunge und Kreislauf anrichtet,
+          - erklären, warum Lunge und Darm viel Oberfläche auf wenig Raum haben.

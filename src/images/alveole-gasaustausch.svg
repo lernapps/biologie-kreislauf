@@ -1,0 +1,84 @@
+<!-- Eigene Zeichnung, CC BY-SA 4.0, Oliver Jägle. Unten rechts ist Platz für das Lizenzzeichen frei. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img">
+  <title>Gasaustausch am Lungenbläschen: Sauerstoff wandert aus dem Bläschen ins Blut, Kohlenstoffdioxid aus dem Blut ins Bläschen</title>
+  <desc>Vereinfachtes Schema. Links oben endet ein feiner Ast der Bronchien in einem Bündel runder Lungenbläschen. Im Vordergrund liegt ein großes, dünnwandiges, hellblaues Lungenbläschen. Ein Netz sehr feiner Blutgefäße umspinnt es. Das Blutgefäß kommt links unten dunkelrot-violett an und verlässt das Netz rechts hellrot. Blaue Kreise wandern aus dem Bläschen in das Gefäß, graue Rauten wandern aus dem Gefäß in das Bläschen; Pfeile zeigen die Richtungen. Ein Kreis rechts oben zeigt ein Stück der Wand vergrößert: zwei dünne Zellschichten liegen aneinander, die Teilchen wandern hindurch.</desc>
+  <defs>
+    <linearGradient id="blutverlauf" gradientUnits="userSpaceOnUse" x1="185" y1="0" x2="400" y2="0">
+      <stop offset="0" stop-color="#8c2f5a"/><stop offset="1" stop-color="#e0392b"/>
+    </linearGradient>
+    <clipPath id="lupe-ausschnitt"><circle cx="538" cy="100" r="82"/></clipPath>
+  </defs>
+  <rect width="640" height="400" fill="#f7f4ec"/>
+  <!-- Bronchiolen-Ende mit Bündel von Lungenbläschen -->
+  <g id="bronchiole">
+    <path d="M-10 22 Q95 40 150 118 L212 168 M150 118 L112 142 M146 112 L196 92" fill="none" stroke="#1f5f8b" stroke-width="34" stroke-linejoin="round"/>
+    <g fill="#dceefa" stroke="#1f5f8b" stroke-width="2.5">
+      <circle cx="222" cy="72" r="42"/><circle cx="92" cy="160" r="48"/><circle cx="128" cy="258" r="44"/><circle cx="60" cy="238" r="34"/>
+    </g>
+  </g>
+  <!-- das große Lungenbläschen im Vordergrund -->
+  <g id="alveole">
+    <circle cx="290" cy="230" r="124" fill="#dceefa" stroke="#1f5f8b" stroke-width="2.5"/>
+    <path d="M-10 22 Q95 40 150 118 L212 168 M150 118 L112 142 M146 112 L196 92" fill="none" stroke="#dceefa" stroke-width="29" stroke-linejoin="round"/>
+  </g>
+  <!-- Netz feiner Blutgefäße: links sauerstoffarm (dunkel, gestrichelte Mittellinie), rechts sauerstoffreich (hellrot) -->
+  <g id="kapillare" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g id="kapillare-eingang">
+      <path d="M8 396 C70 384 130 344 182 292" stroke="#3d1027" stroke-width="22"/>
+      <path d="M8 396 C70 384 130 344 182 292" stroke="#8c2f5a" stroke-width="17"/>
+    </g>
+    <g id="kapillare-ausgang">
+      <path d="M402 252 C470 262 540 318 650 316" stroke="#6e130c" stroke-width="22"/>
+      <path d="M402 252 C470 262 540 318 650 316" stroke="#e0392b" stroke-width="17"/>
+    </g>
+    <path d="M182 292 C150 180 250 100 320 118 C380 135 405 200 402 252 M182 292 C210 340 300 362 350 332 C385 308 400 280 402 252 M182 292 C220 230 280 182 330 190 C370 198 395 225 402 252 M182 292 C230 290 300 304 340 284 C370 270 390 258 402 252 M240 131 Q262 160 268 196 M352 132 Q366 164 358 197 M300 187 Q312 240 296 296 M366 204 Q378 238 360 273 M240 232 Q252 262 236 292 M262 300 Q258 326 268 349" stroke="#3d1027" stroke-width="10"/>
+    <path d="M182 292 C150 180 250 100 320 118 C380 135 405 200 402 252 M182 292 C210 340 300 362 350 332 C385 308 400 280 402 252 M182 292 C220 230 280 182 330 190 C370 198 395 225 402 252 M182 292 C230 290 300 304 340 284 C370 270 390 258 402 252 M240 131 Q262 160 268 196 M352 132 Q366 164 358 197 M300 187 Q312 240 296 296 M366 204 Q378 238 360 273 M240 232 Q252 262 236 292 M262 300 Q258 326 268 349" stroke="url(#blutverlauf)" stroke-width="6.5"/>
+    <path d="M52 344 L106.4 302.3" stroke="#3d1027" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M112 298 L109 305.6 L103.9 298.9 Z" fill="#3d1027"/>
+    <path d="M436 284 L493.8 314.7" stroke="#6e130c" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M500 318 L491.8 318.4 L495.8 311 Z" fill="#6e130c"/>
+  </g>
+  <!-- helle Höfe hinter den Teilchen, die im Gefäß liegen -->
+  <g fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">
+    <circle cx="402" cy="252" r="6.5"/><circle cx="456" cy="264" r="6.5"/><circle cx="540" cy="303" r="6.5"/><path d="M60 371.5 L66.5 378 L60 384.5 L53.5 378 Z"/><path d="M140 321.5 L146.5 328 L140 334.5 L133.5 328 Z"/><path d="M190 273 L198 281 L190 289 L182 281 Z"/>
+  </g>
+  <!-- Sauerstoff-Teilchen: blaue Kreise, wandern aus dem Bläschen ins Gefäß -->
+  <g id="teilchen-o2">
+    <g fill="#5aa9e6" stroke="#1f4e7a" stroke-width="2" paint-order="stroke">
+      <circle cx="292" cy="152" r="7"/><circle cx="270" cy="244" r="7"/><circle cx="334" cy="228" r="7"/><circle cx="318" cy="326" r="7"/><circle cx="382" cy="200" r="7"/><circle cx="402" cy="252" r="6.5"/><circle cx="456" cy="264" r="6.5"/><circle cx="540" cy="303" r="6.5"/>
+    </g>
+    <path d="M301 145 L313.3 131.2" stroke="#1f4e7a" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M318 126 L316.5 134 L310.2 128.4 Z" fill="#1f4e7a"/><path d="M343 232 L356.4 241.8" stroke="#1f4e7a" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M362 246 L353.9 245.2 L358.9 238.5 Z" fill="#1f4e7a"/><path d="M327 331 L339.2 333.6" stroke="#1f4e7a" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M346 335 L338.3 337.7 L340 329.4 Z" fill="#1f4e7a"/><path d="M267 253 L261.6 275.2" stroke="#1f4e7a" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M260 282 L257.6 274.2 L265.7 276.2 Z" fill="#1f4e7a"/>
+  </g>
+  <!-- Kohlenstoffdioxid-Teilchen: graue Rauten, wandern aus dem Gefäß ins Bläschen -->
+  <g id="teilchen-co2">
+    <g fill="#6b6b6b" stroke="#1c1c1c" stroke-width="2" stroke-linejoin="round">
+      <path d="M60 371.5 L66.5 378 L60 384.5 L53.5 378 Z"/><path d="M140 321.5 L146.5 328 L140 334.5 L133.5 328 Z"/><path d="M190 273 L198 281 L190 289 L182 281 Z"/><path d="M214 218 L222 226 L214 234 L206 226 Z"/><path d="M228 162 L236 170 L228 178 L220 170 Z"/><path d="M150 104 L158 112 L150 120 L142 112 Z"/>
+    </g>
+    <path d="M195 270 L205.2 246.4" stroke="#1c1c1c" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M208 240 L209.1 248.1 L201.4 244.8 Z" fill="#1c1c1c"/><path d="M218 162 L201.7 150.1" stroke="#1c1c1c" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M196 146 L204.1 146.7 L199.2 153.5 Z" fill="#1c1c1c"/><path d="M139 101 L112.6 71.2" stroke="#1c1c1c" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M108 66 L115.8 68.5 L109.5 74 Z" fill="#1c1c1c"/>
+  </g>
+  <!-- Vergrößerung eines Wandstücks -->
+  <g id="wand-vergroesserung">
+    <circle cx="392" cy="160" r="15" fill="none" stroke="#333" stroke-width="2.5"/>
+    <path d="M400 147 L466 61 M406 166 L464 136" fill="none" stroke="#333" stroke-width="1.800" stroke-dasharray="5 4"/>
+    <circle cx="538" cy="100" r="82" fill="#fff"/>
+    <g clip-path="url(#lupe-ausschnitt)">
+      <rect x="450" y="10" width="180" height="78" fill="#dceefa"/>
+      <rect x="450" y="118" width="180" height="70" fill="#f3a79d"/>
+      <!-- Wand des Bläschens: flache Zellen mit rundem Kern -->
+      <g fill="#a9d4f0" stroke="#1f5f8b" stroke-width="2">
+        <rect x="444" y="86" width="64" height="15" rx="7"/><rect x="508" y="86" width="64" height="15" rx="7"/><rect x="572" y="86" width="64" height="15" rx="7"/>
+      </g>
+      <g fill="#1f5f8b"><circle cx="476" cy="93.5" r="3"/><circle cx="540" cy="93.5" r="3"/><circle cx="604" cy="93.5" r="3"/></g>
+      <!-- Wand der Kapillare: flache Zellen, versetzt, mit länglichem Kern -->
+      <g fill="#f6cbd8" stroke="#8c2f5a" stroke-width="2">
+        <rect x="412" y="103" width="64" height="15" rx="7"/><rect x="476" y="103" width="64" height="15" rx="7"/><rect x="540" y="103" width="64" height="15" rx="7"/><rect x="604" y="103" width="64" height="15" rx="7"/>
+      </g>
+      <g fill="#8c2f5a"><rect x="501" y="108.5" width="14" height="4" rx="2"/><rect x="565" y="108.5" width="14" height="4" rx="2"/></g>
+      <!-- rotes Blutkörperchen -->
+      <ellipse cx="545" cy="158" rx="26" ry="11" fill="#e0392b" stroke="#6e130c" stroke-width="2"/><ellipse cx="545" cy="158" rx="11" ry="4" fill="#c22a1f"/>
+      <g fill="#5aa9e6" stroke="#1f4e7a" stroke-width="2"><circle cx="500" cy="50" r="9"/><circle cx="500" cy="102" r="9"/><circle cx="500" cy="142" r="9"/></g>
+      <path d="M500 63 L500 81" stroke="#1f4e7a" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M500 88 L495.8 81 L504.2 81 Z" fill="#1f4e7a"/><path d="M500 115 L500 123" stroke="#1f4e7a" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M500 130 L495.8 123 L504.2 123 Z" fill="#1f4e7a"/>
+      <g fill="#6b6b6b" stroke="#1c1c1c" stroke-width="2" stroke-linejoin="round"><path d="M580 130 L590 140 L580 150 L570 140 Z"/><path d="M580 92 L590 102 L580 112 L570 102 Z"/><path d="M580 42 L590 52 L580 62 L570 52 Z"/></g>
+      <path d="M580 128 L580 122" stroke="#1c1c1c" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M580 115 L584.2 122 L575.8 122 Z" fill="#1c1c1c"/><path d="M580 89 L580 73" stroke="#1c1c1c" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M580 66 L584.2 73 L575.8 73 Z" fill="#1c1c1c"/>
+    </g>
+    <circle cx="538" cy="100" r="82" fill="none" stroke="#333" stroke-width="3"/>
+  </g>
+</svg>

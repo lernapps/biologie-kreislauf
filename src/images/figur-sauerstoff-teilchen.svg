@@ -1,0 +1,17 @@
+<!-- Eigene Zeichnung, CC BY-SA 4.0, Oliver Jägle. Unten rechts ist Platz für das Lizenzzeichen frei. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img">
+  <title>Das Sauerstoff-Teilchen: ein blaues Bläschen mit zwei Punktaugen und einem Lächeln</title>
+  <desc>Eine kleine runde Figur in Hellblau mit dunkelblauem Umriss und einer hellen Glanzstelle oben links. Sie steht in der Geschichte für ein Teilchen Sauerstoff aus der Luft.</desc>
+  <defs>
+    <!-- Sauerstoff-Teilchen: blaues Bläschen mit Gesicht, 36 breit, 32 hoch -->
+    <g id="teilchen-sauerstoff" stroke="#1f4e7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="18" cy="16" rx="16" ry="14.5" fill="#5aa9e6"/>
+      <path d="M7 11 Q9 5.5 15 4.5" fill="none" stroke="#fff" stroke-width="2.4"/>
+      <circle cx="13" cy="15" r="2.2" fill="#222" stroke="none"/><circle cx="23" cy="15" r="2.2" fill="#222" stroke="none"/>
+      <path d="M13 21 Q18 26 23 21" fill="none" stroke="#222" stroke-width="1.6"/>
+    </g>
+  </defs>
+  <rect width="200" height="200" fill="#f4efe2"/>
+  <ellipse cx="96" cy="166" rx="46" ry="7" fill="#000" fill-opacity="0.13"/>
+  <use href="#teilchen-sauerstoff" transform="translate(24,22) scale(4)"/>
+</svg>

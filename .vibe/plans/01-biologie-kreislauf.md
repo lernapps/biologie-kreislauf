@@ -245,14 +245,15 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Mensch (über Orchestrator): Ja, veröffentlichen als erste Version
+- [x] (skipped: Veröffentlichen (Merge auf main) machen Mensch und Orchestrator, nicht diese Session) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: Push auf main ist nicht erlaubt; Plan liegt auf work, Merge macht der Orchestrator) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -262,6 +263,29 @@ page, which a link. -->
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+# Entwurf des Katalogeintrags für lernapps/apps, Datei entries/biologie-kreislauf.yaml.
+# `commit`: volle Id des Squash-Commits auf main nach dem Merge (git rev-parse HEAD), erst dann eintragen.
+title: Atmung, Blut und Kreislauf
+subject: biologie
+grades: [5, 6]
+summary: >-
+  Du folgst einem Sauerstoff-Teilchen von der Luft in die Lunge, ins Blut und bis in die Muskelzelle. Du erklärst
+  Atmung, Gasaustausch, Blut, Herz und Kreislauf, siehst Lunge und Herz in 3D, misst Puls und Atmung und überlegst,
+  warum Rauchen schadet. Mit vielen Aufgaben und Rückmeldung zu jedem Fehler.
+url: https://lernapps.net/biologie-kreislauf/
+strand: biologie/mensch
+keywords: [Atmung, Lunge, Gasaustausch, Blut, Herz, Kreislauf, Puls, Rauchen, Lungenbläschen, Oberflächenvergrößerung, Atemfrequenz]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-kreislauf
+commit: "<volle 40-stellige Commit-Id nach dem Merge auf main>"
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  thirdPartyNote: ""
+  checked: false
 ```
 
 ## Retrospective
@@ -270,12 +294,18 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Explore, Plan, Code und Commit bis zum Vorschau-PR erreicht. Checkpoints bestanden: Recherche, Plan, Musterseite, Veröffentlichen (Mensch über Orchestrator: ja, erste Version). Merge auf main, Katalogeintrag und Schließen des Issues liegen beim Menschen und Orchestrator; dieser Teil ist nicht von dieser Session gemacht (Aufgaben mit `plan skip` und Grund übersprungen).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Der Auftraggeber ist hier der Orchestrator (in der Rolle des Menschen). Nach der Planbestätigung: 4 Nachrichten, nämlich zum Checkpoint Musterseite (ja, Teilung der Seiten gut, Z-Anatomy prüfen), eine zu Nachtrag 8 (Bildquellen, kein Antwortbedarf), eine zum Checkpoint Veröffentlichen (Belege für die „weil“-Gründe, 3D-Lunge kleiner), und die Entscheidung des Menschen zum Veröffentlichen. Ziel höchstens 3 nur knapp verfehlt, weil die Entscheidung zu Z-Anatomy dazukam.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Zahlen gerundet und als Spannen („etwa 300 Millionen“, „rund 100 m²“, Ruhepuls „etwa 70 bis 110“, Atemfrequenz „17 bis 25“); die Quellen widersprechen sich, der Orchestrator bestätigte die Rundung.
+- Zwei Seiten statt einer für atmung-und-gasaustausch und herz-und-blutkreislauf (Textmenge), vom Orchestrator bestätigt.
+- Komponenten TeilchenReise und FlaechenModell nicht gebaut, weil `ordering` und `generated` dasselbe leisten.
+- Die 3D-Lunge hat berechnete Lungenflügel (BodyParts3D hat keine Oberfläche); Z-Anatomy wegen Lizenzdokumentation nicht verwendet.
+- „weil“-Gründe zu Delle der roten Blutkörperchen, Plättchen und Herzwand links erst am Ende mit Quellen belegt.
+- Plan-Pannen: Backticks in `plan add` gingen in der Shell verloren (Text eigener offener Aufgaben einmal von Hand korrigiert, was `plan-file` verbietet); eine Aufgabe (Lernenden-Prüfung der Musterseite) wurde abgehakt, bevor sie lief, und danach nachgeholt; mehrere Aufgaben wurden ohne Lesen der Aufgabentexte nacheinander abgehakt (inhaltlich waren sie getan).
+- Funde an Vorlage und Werkzeug, die ich nicht behoben habe: Wiederholungsseiten zeigen eine Karten-Kennung als Text; Rückmeldung bei Zuordnung und Ordnen ohne Grund; SVG-Bilder im Dunkelmodus hell; Doppelpunkte in YAML-Titeln erst im Build als Fehler; `plan add` und Backticks.

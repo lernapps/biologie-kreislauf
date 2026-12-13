@@ -4,7 +4,10 @@
 Schritt 1 (liest die .blend mit dem pip-Paket bpy, Skripte der Datei bleiben aus):
   python3 -I lunge_z_auslesen.py <bpy-Ordner> <Startup.blend> <teile.npz>
 Schritt 2:
-  python3 -I lunge_z_bauen.py <pylib> <teile.npz> <ziel.glb>     (pylib: numpy, fast-simplification)
+  python3 -I lunge_z_bauen.py <pylib> <teile.npz> <ziel.glb> [gross]   (pylib: numpy, fast-simplification)
+Ohne "gross": Fassung für die App (src/models/lunge.glb, etwa 25 000 Dreiecke; gespart wird zuerst an den
+Lappen und am Zwerchfell, der Bronchialbaum behält die meisten Dreiecke). Mit "gross": die erste Fassung
+(.vibe/research/lunge-z/lunge-z.glb, etwa 67 000 Dreiecke).
 
 Knoten: Luftroehre ("Trachea"), Hauptbronchus_rechts ("Right main bronchus"), Hauptbronchus_links
 ("Left main bronchus"), Bronchialbaum (alle übrigen Kurven der Sammlung "Bronchi": Zwischen-, Lappen- und
@@ -24,6 +27,18 @@ import fast_simplification
 
 NPZ, OUT = sys.argv[2], sys.argv[3]
 ZWERCHFELL_AB = 1.135  # m, Höhe im Datensatz
+GROSS = len(sys.argv) > 4 and sys.argv[4] == "gross"
+# Dreiecke je Teil: (App, gross); Lappen je Lappen
+ZIEL = {
+    "Luftroehre": (1600, 3500),
+    "Hauptbronchus_rechts": (288, 600),
+    "Hauptbronchus_links": (400, 600),
+    "Bronchialbaum": (16000, 30000),
+    "Zwerchfell": (1500, 7000),
+    "Lappen_rechts": (1100, 4500),
+    "Lappen_links": (1300, 6000),
+}
+ZIEL = {k: v[1 if GROSS else 0] for k, v in ZIEL.items()}
 
 
 def aufraeumen(v, f):
@@ -94,19 +109,19 @@ def main():
 
     fertig = {}
     for name, (v, f), ziel in (
-        ("Luftroehre", fuege(["Trachea"]), 3500),
-        ("Hauptbronchus_rechts", fuege(["Right main bronchus"]), 600),
-        ("Hauptbronchus_links", fuege(["Left main bronchus"]), 600),
-        ("Bronchialbaum", fuege(baum), 30000),
-        ("Zwerchfell", (zv, zf), 7000),
+        ("Luftroehre", fuege(["Trachea"]), ZIEL["Luftroehre"]),
+        ("Hauptbronchus_rechts", fuege(["Right main bronchus"]), ZIEL["Hauptbronchus_rechts"]),
+        ("Hauptbronchus_links", fuege(["Left main bronchus"]), ZIEL["Hauptbronchus_links"]),
+        ("Bronchialbaum", fuege(baum), ZIEL["Bronchialbaum"]),
+        ("Zwerchfell", (zv, zf), ZIEL["Zwerchfell"]),
     ):
         v, f = aufraeumen(v, f)
         v, f = aufraeumen(*vereinfache(v, f, ziel))
         if name != "Zwerchfell" and volumen(v, f) < 0:  # Röhren: Flächen nach außen drehen
             f = f[:, ::-1]
         fertig[name] = (v, f)
-    fertig["Lunge_rechts"] = fuege(lappen_r, 4500)
-    fertig["Lunge_links"] = fuege(lappen_l, 6000)
+    fertig["Lunge_rechts"] = fuege(lappen_r, ZIEL["Lappen_rechts"])
+    fertig["Lunge_links"] = fuege(lappen_l, ZIEL["Lappen_links"])
 
     stoffe = {
         "Atemweg": {"c": farbe("#9fb6c8"), "ds": True},

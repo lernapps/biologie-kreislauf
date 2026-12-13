@@ -16,11 +16,11 @@ const H = 900;
 // Marker: Knoten und gewünschte Stelle (Anteil der Knoten-Box: x von Körper-rechts nach links, y von unten nach oben)
 const MARKER = [
   ["Luftroehre", 0.5, 0.7],
-  ["Hauptbronchus_rechts", 0.45, 0.6],
-  ["Hauptbronchus_links", 0.55, 0.6],
-  ["Lunge_rechts", 0.3, 0.45],
-  ["Lunge_links", 0.3, 0.85],
-  ["Zwerchfell", 0.5, 0.42],
+  ["Hauptbronchus_rechts", 0.25, 0.35],
+  ["Hauptbronchus_links", 0.7, 0.35],
+  ["Lunge_rechts", 0.1, 0.62],
+  ["Lunge_links", 0.9, 0.62],
+  ["Zwerchfell", 0.5, 0.6],
   ["Bronchialbaum", 0.22, 0.42],
 ];
 
